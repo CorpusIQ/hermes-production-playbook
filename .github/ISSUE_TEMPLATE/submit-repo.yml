@@ -1,0 +1,32 @@
+name: Submit a repository
+description: Add a project to the Hermes production directory
+title: "[repo] owner/name"
+labels: ["directory"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does
+      description: One paragraph, fact not marketing. What it does and who it is for.
+      placeholder: A web workspace for a running agent, with chat, terminal and an inspector...
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Suggested category
+      description: Deployment, security, memory, skills, MCP, UI, orchestration, tools, or leave blank.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This project is maintained (a commit in the last 12 months)
+          required: true

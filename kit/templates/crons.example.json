@@ -1,0 +1,57 @@
+{
+  "_comment": "Example schedule. Every job declares the seven fields from playbook/03. A job missing any of them is a draft.",
+  "jobs": [
+    {
+      "name": "health-probe",
+      "cadence_minutes": 15,
+      "timeout_seconds": 30,
+      "output": "data/health/last.json",
+      "silence": "quiet_when_clean",
+      "idempotent": true,
+      "cost_ceiling_usd": 0,
+      "owner": "operator",
+      "command": "python3 kit/scripts/health_probe.py --schedule schedule.json --records runs.jsonl --quiet"
+    },
+    {
+      "name": "message-intake",
+      "cadence_minutes": 5,
+      "timeout_seconds": 120,
+      "output": "data/intake/triaged.jsonl",
+      "silence": "quiet_when_empty",
+      "idempotent": true,
+      "idempotency_key": "period",
+      "cost_ceiling_usd": 0.05,
+      "owner": "operator",
+      "lock": {
+        "path": "data/locks/intake.lock",
+        "stale_after_seconds": 600
+      }
+    },
+    {
+      "name": "daily-digest",
+      "cadence": "0 7 * * *",
+      "timezone": "America/Phoenix",
+      "timeout_seconds": 300,
+      "output": "data/reports/digest.html",
+      "silence": "always_sends",
+      "idempotent": true,
+      "idempotency_key": "date",
+      "cost_ceiling_usd": 0.4,
+      "owner": "operator",
+      "notes": "This is the human heartbeat. Sending even on a quiet day is the point."
+    },
+    {
+      "name": "nightly-consolidation",
+      "cadence": "0 2 * * *",
+      "timezone": "America/Phoenix",
+      "off_peak": true,
+      "timeout_seconds": 1800,
+      "output": "memory/consolidation.log",
+      "silence": "quiet_unless_write_refused",
+      "idempotent": true,
+      "cost_ceiling_usd": 1.5,
+      "owner": "operator",
+      "notes": "Never consolidate and act in the same cycle."
+    }
+  ]
+}
