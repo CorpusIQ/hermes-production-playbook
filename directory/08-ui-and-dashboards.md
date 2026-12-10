@@ -457,9 +457,9 @@ PRJ-001 ARGUS: General-purpose RISC-V SoC on sky130A. Ibex RV32IMC, APB bus, 8 F
 ### ruyi1024/hermes-chat
 `TypeScript` · [github.com/ruyi1024/hermes-chat](https://github.com/ruyi1024/hermes-chat)
 
-End-user web chat UI for [Hermes Agent](https://github.com/NousResearch/hermes-agent). See the [API Server docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/api-server).
+End-user web chat UI for [Hermes Agent](https://github.com/NousResearch/hermes-agent). See the [API Server docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/api-server)/hermes-agent.nousresearch.com/docs/user-guide/features/api-server).
 
-**Key capabilities:** End-user web chat UI for [Hermes Agent](https://github.com/NousResearch/hermes-agent). See the [API Server docs](https:/
+**Key capabilities:** End-user web chat UI for [Hermes Agent](https://github.com/NousResearch/hermes-agent). See the [API Server docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/api-server)
 
 ---
 
@@ -477,7 +477,7 @@ A Star Trek LCARS operator console for the Hermes agent - zero-dependency ES-mod
 
 Painless, interactive installer for the [Hermes agent](https://github.com/NousResearch/hermes-agent) and its [WebUI](https://github.com/nesquena/hermes-webui) on a [Mikrus](https://mikr.us) VPS - in the spirit of Mikrus's own `n8n_install`.
 
-**Key capabilities:** Painless, interactive installer for the [Hermes agent](https://github.com/NousResearch/hermes-agent) and its [WebUI](htt
+**Key capabilities:** Painless, interactive installer for the [Hermes agent](https://github.com/NousResearch/hermes-agent) and its [WebUI](https://github.com/nesquena/hermes-webui)
 
 ---
 
