@@ -1,0 +1,23 @@
+---
+title: "Outputs by Company Size - CorpusIQ Docs"
+description: "AI agent output examples segmented by company size - enterprise, mid-market, startup. Example outputs from Hermes deployments, organization size."
+last_updated: 2026-11-01
+canonical: "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/"
+robots: "index,follow"
+tags: ["hermes output", "ai output", "case study"]
+
+---
+
+# Outputs by Company Size
+
+Example outputs from Hermes Agent deployments, segmented by organization size.
+
+## Contents
+
+- [Enterprise](enterprise) - Large-scale deployment outputs
+- [Mid-Market](mid-market) - Growth-stage company use cases
+- [Startup](startup) - Early-stage and lean team examples
+
+---
+
+*← [Outputs Home](/hermes/outputs) | [Hermes Home](/hermes)*

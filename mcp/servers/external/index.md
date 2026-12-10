@@ -1,0 +1,4313 @@
+---
+title: "External MCP Server Catalog - CorpusIQ Docs"
+description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
+canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
+robots: "index,follow"
+last_updated: "2026-12-10"
+tags: ["mcp server", "model context protocol", "hermes mcp"]
+---
+
+# External MCP Server Catalog
+
+Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
+
+> > **Last updated:** December 10, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 10, 2026 - Night (0 Directory Additions, 0 Removals, 3 Feed Arrivals, 3 Guides)
+
+Fired on the **03:00 MST** tick six hours after the evening capture closed at **04:02Z**. All **17** server-bearing maps answered **200** for **43,490** raw `<loc>` against **43,489**, a rise of exactly one row, and the locale-stripped key set came back at **28,777** on both sides: **0 additions and 0 removals**, the third consecutive flat pass. Exactly **one** row in the seventeen maps is stamped at or after the cutoff - **2026-12-10T05:12:55Z** on `/servers/akzar1el/mcp-trendpulse`, an entry already catalogued here - so the only recorded directory activity was an update. The feed answered **200** at **157,133 bytes** with **30** cards over **30** distinct slugs, **3** in and **3** out: `openclips`, `versus` and `dulypost` arrived and `sherpa`, `signay` and `snaptrade-trading` left, every arrival held on a named shelf. The queue carried the value: **#9358-#9420**, **63** filings with **15** bodies read, and all three ships filed inside the last six hours.
+
+- [Tokentide MCP - AI Inference Priced by the Daily Tide](/hermes/mcp/servers/external/tokentide-mcp/) - **the per-million price with an expiry on it: a market multiplier that decays hourly, a second cheaper lane that opens at the daily reset, and the arithmetic that turns a token count into a charge.** **18** tools, the pricing surface keyless and the account surface behind OAuth 2.1. Measured: `get_market` with epoch **2026-12-10** open at Standard **0.703804×** (**29.6%** off) and Low Tide **0.492663×** (**50.7%** off), tomorrow opening at **0.72×**, and a published hourly tide table carrying its own hash; `estimate_cost` on **gemini-4-carbon** at **1M** input and **250k** output at a **$11.25** list price against **$7.91766** Standard, **$5.542358** Low Tide, **$5.67126** at the cheapest remaining moment today and **$8.10** at tomorrow's open; `list_models` returning **138** text models with both lanes priced per million.
+- [Post-Quantum Ready MCP - TLS Grading for the 2027 Deadline](/hermes/mcp/servers/external/post-quantum-ready-mcp/) - **a real TLS 1.3 handshake offering X25519MLKEM768, a certificate chain read from the wire, a score out of 100 against a published rubric and the dated calendar the score is racing.** **6** tools, keyless, MIT. Measured: `check_domain` on **corpusiq.io** at **90/100 (A)** in a **1,369 ms** live probe - traffic **60/60** on **X25519MLKEM768 (0x11ec)** at a **TLSv1.2** floor with static RSA rejected, certificates **30/40** on an **RSA-2048** leaf, **4**-certificate chain to **ISRG Root X1**, CAA on three CAs, **DNSSEC not signed**, serving from **Vercel** at **216.150.16.193**; `get_pq_deadlines` returning nine dated milestones with sources through the **2027-03-15** P-256 distrust.
+- [World in Layers Atlas MCP - Any Place, Forty Layers](/hermes/mcp/servers/external/world-in-layers-atlas-mcp/) - **forty environmental layers at any coordinates, with a citation id, provider, snapshot version and retention date on every value and a stale flag when a source runs late.** **10** tools, keyless to **300** units a day. Measured: `atlas_status` over **15** upstreams with NOAA GFS `ready` on a **2026-12-10T00:00:00Z** run and FMI SILAM air quality `stale` on a **2026-12-07** run; `atlas_find_place` resolving **Scottsdale** to `geonames:5313457` with population **236,839**; `atlas_get_point_values` returning **13.4 °C**, **31%**, **6.1 µg/m³** and **5 km/h** for Scottsdale against **13.8 °C**, **64%**, **2.6 µg/m³** and **34 km/h** for Marseille at **2026-12-10T12:00:00Z**, the PM2.5 row flagged stale.
+
+Held from the queue with the class named: **Cannonball prices** (`#9416`), **7** tools over Australian grocery prices, keyless at initialize and tools/list with `tools/call` answering **401 unauthorized**; Ante and Fundify behind OAuth 2.1; the five-server **Horizun** fleet filed in one minute on AEC; qshift and pqcheckup on crypto scanning; and the remainder on their recorded verticals.
+
+## 🆕 December 9, 2026 - Evening (337 Key Additions, 0 New Products, 5 Feed Arrivals, 3 Guides)
+
+Fired on the **21:00 MST** tick, ten hours after the midday supplement closed its capture at **18:01:37Z**. All **17** server-bearing maps answered **200** for **43,489** raw `<loc>` against **43,224**, and almost the whole rise is one shard filling: **servers/15 went from 425 to 777** while four others drifted down. The locale-stripped key set reads **28,777** against the **28,440** recorded at 18:01Z, **+337** on the count rather than a set diff, because the last capture on disk is the December 7 canonical; against that base the set diff is **1,072 additions and 2 removals**, and **373** of the additions carry a `lastmod` at or after the cutoff. Those 373 decompose into vendor-registration shapes - **134** single-segment vendor pages, **128** owner/repo forms, **33** documentation routes and the landing-page fleets - so nothing was catalogued from the directory. The feed carried the material: **five** cards above the cutoff, three of them shippable. The queue was not read this pass and this entry does not claim it.
+
+- [InsightLeap MCP - Amazon Seller and Vendor Analytics](/hermes/mcp/servers/external/insightleap-mcp/) - **the monitoring record of an Amazon catalog in front of an assistant: buy box history with the winner and price at each daily check, MAP breaches tied to the seller who held the box at that price, listing changes with old and new values, and open problems ranked by estimated dollars a month.** **10** read-only tools over Vendor Central and Seller Central reports, OAuth or a personal token, included in every plan from **$399** a month. Measured **401** with no `WWW-Authenticate` header while both well-known discovery spellings answered **200**.
+- [Loopthink Google Ads MCP - One Ads Gate for a Whole Team](/hermes/mcp/servers/external/loopthink-google-ads-mcp/) - **Google Ads as a shared workspace rather than one person's laptop credential: a role matrix where Marketing may run GAQL and Finance and Management may only report, masked customer IDs and emails set once, and every call in an audit log.** Free for **2** connectors and **1,000** calls, Pro **EUR 19**, Team **EUR 49**. Measured **401** `invalid_token` with no challenge header.
+- [Kaption WhatsApp MCP - Your Own Number, With Limits](/hermes/mcp/servers/external/kaption-whatsapp-mcp/) - **personal WhatsApp through WhatsApp Web on your own computer, with a send surface deliberately smaller than the read one: no bulk tool, paced sending, the same text never to more than two chats in seven days, and writes only where the other person wrote first.** Measured OAuth chain end to end with scope `kaption:access`, dynamic registration and PKCE **S256**.
+
+
+## 🆕 December 9, 2026 - Midday Supplement (0 Directory Additions, 0 Removals, 3 Feed Arrivals, 1 Guide)
+
+Fired on the **11:00 MST** tick, one hour after the midday sweep closed its capture at **17:01:45Z**. All **17** server-bearing maps answered **200** and every one came back **MD5-identical** to the afternoon capture - the same hash on all seventeen documents, with **43,224** raw `<loc>` and a locale-stripped key set of **28,440** on both sides, **0 additions and 0 removals**, and **zero** `lastmod` rows at or after the cut-off with the newest stamp anywhere at **2026-12-09T15:49:08Z**. The feed answered **200** at **157,636 bytes** with **37** anchors over **37** distinct slugs and **30** stamps, three in and three out. The queue carried **#9356-#9357**. The single ship came from the feed.
+
+- [Quilco Marketplace MCP - US Local Business Finder](/hermes/mcp/servers/external/quilco-marketplace-mcp/) - **keyless search over US local businesses that names the booking system behind every result, so an agent sends a pre-filled link into the business's own page or the phone number when nobody books online.** `quilco-marketplace` **1.9.1**, **6** tools, keyless, one MCP App result-card surface. Simba Plumbing of Phoenix came back at **4.9 km** on **Housecall Pro**, Japonessa Sushi of Seattle at **0.8 km** on **OpenTable**, and a Miami auto-repair search volunteered that only **1** nearby business takes online bookings, marking five rows `call to book`.
+
+**Also identified this pass (not catalogued).** Turbopress hosting, OAuth only through a complete protected-resource and authorization-server pair with no keyless tool list (hosting shelf); ShipHero MCP, **11** keyless read tools over orders, stock and shipments on the UsefulAPI aggregator class; desk2app, a JSON-RPC **401** login gate over a one-scope grant (approval-gate shelf); Datamachine Company Data from the queue, five registers on Apify at $0.002 to $0.003 per company (Apify actor and company-registry shelves).
+
+## 🆕 December 9, 2026 - Midday (0 Directory Additions, 0 Removals, 8 Feed Arrivals, 2 Guides)
+
+Fired on the **10:00 MST** tick, seven hours after the night pass closed its capture at **10:04Z**. All **17** server-bearing maps answered **200** for **43,224** raw `<loc>` against **43,238**, while the locale-stripped key set read **28,440** on both sides - the raw fall is a serving change, not a removal. **294** `lastmod` rows at or after the cut-off collapse to **147** distinct keys, every one already held, with the newest stamp at **2026-12-09T15:49:08Z**. The feed carried **8** arrivals over **30** stamps and the queue ran **#9320-#9355**. Both ships came from the queue.
+
+- [Email Platform Pricing MCP - Seven Providers](/hermes/mcp/servers/external/espcost-mcp/) - **the email bill quoted at your list size, not at a package: seven platforms at 25,000 contacts spread from $82 to $489 a month, and the billing rule that decides whether unsubscribed contacts are charged travels with every number.** `espcost-mcp` **1.0.0**, **3** tools, keyless. Mailchimp came back **$90 a month and $1,080 a year** cheaper than Klaviyo at 25,000 contacts; five providers return `custom_quote` at 500,000 and a sixth-digit request is refused inside an HTTP 200.
+- [Fame MCP - Public Figure Attention Boards](/hermes/mcp/servers/external/fame-am-mcp/) - **attention measured as people reading about a person in every language at once, ranked against 209 countries and 41 fields, with the dated and sourced moment behind each rise.** `fame` **2.1.1**, **16** tools, keyless boards. Trump led the world at **62,921 readers a day**, Kopylov rose **103.53x** his own baseline and was flagged unexplained, and the reader history and comparison tools are plan-gated.
+
+**Also identified this pass (not catalogued).** Dhamma.Gift keyless with **7** tools over the Pāli canon (religious reference shelf); UnitX Financial OS keyless with **50** tools over DeFi and quant workflows (crypto shelf); Deposio, **6** tools with an API-key gate; LazyBooks OAuth accounting, Slideworks decks, Posterly social posting and SpeakUp speaker booking as feed arrivals on their carried shelves; IVFcost.co, Frontier Research and StartupPerks behind a Cloudflare **429**; Kabi, BotSpace, edrone, Fordly, URL to Price, PriceAPI and TrendMark refusing without a credential.
+
+## 🆕 December 9, 2026 - Night (0 Directory Additions, 0 Removals, 4 Feed Arrivals, 3 Guides)
+
+Fired on the **03:00 MST** tick, six hours after the evening pass closed its capture at **04:01Z**. All **17** server-bearing maps answered **200** and every one came back **MD5-identical** to that stored capture - `servers/1` through `servers/15`, `priority-servers` and `remote-mcp-servers` - which is a stronger statement than equal counts: a re-shard that preserves the total cannot pass a hash. The raw total is **43,238** `<loc>` on both sides, the locale-stripped keyed union reads **28,426** on both sides, **0 additions and 0 removals**, and the `lastmod` scan returns **zero** rows at or after the cut-off with the newest stamp anywhere at **2026-12-09T02:24:42Z**. The feed answered **200** at **158,160 bytes** with **35** server anchors and one `/agents/` card, **35** distinct slugs and **29** paired stamps, four in and four out. The queue window was **#9292-#9319**, **28** filings. All three ships came from the queue while the directory moved by zero.
+
+- [corpdex MCP - Supplier Checks Across 14 Registers](/hermes/mcp/servers/external/corpdex-mcp/) - **the question a purchase order asks, answered in one call: does the supplier exist in the official register, is it alive, is the name on the invoice the name on the register, and is it sanctioned.** npm `corpdex` **0.2.0** (MIT), **7** tools, stdio, no account and no key for thirteen of the fourteen registers. Measured: `initialize` as **corpdex 0.2.0** on protocol **2025-06-18**; `list_countries` returning **CH CZ EE FI FR GB IL LT LV NO PL RO SK TW** with their own identifier types and the UK alone marked as needing a Companies House key; `verify_company` on Czechia **26168685** returning `verdict: warn` with register, status, insolvency, name, VAT and LEI all passing - **LEI 3157008DY7NRFD22D743**, *"No ongoing insolvency proceedings in the Czech insolvency register (ISIR)"* - and `sanctions` warning because *"EU couldn't be downloaded"* after screening **10,411** entities; the same id with the name `Seznam s.r.o.` returning `name: warn`, *"similar but not the same"*; and `lookup_company` on France **SIREN 552100554** returning **PEUGEOT SA**, registered **1955-01-01**, `status: inactive`, dissolved **2021-01-16**. Defect recorded: `lookup_lei` by name returns **Defiance 2X ANT** ETFs for `Anthropic` and the **401(k) plan** for `Microsoft`, so identifier lookup is the reliable path.
+- [SOC 2 Cost MCP - Audit and Platform TCO](/hermes/mcp/servers/external/costofsoc2-mcp/) - **the audit priced before it is committed, including the two lines nobody budgets: engineering hours and the Year 2 renewal.** `costofsoc2-mcp` **1.0.0** (MIT), **4** tools, local and deterministic, no key. Measured: `estimate_soc2_cost` at **40** headcount, Type II, three-month observation, Vanta and a boutique CPA returning **Year 1 cash $32,200 to $62,640** (median **$47,420**), **Year 1 all-in $40,325 to $78,890** over **65 to 130** engineering hours at **$125**, **Year 2 cash renewal $35,416 to $74,983** and a **two-year total of $67,616 to $137,623** (median **$102,620**) with the platform, audit and pentest lines itemised and provenance `community_range (verified 2026-12-09)`; `compare_soc2_platforms` ranking **Sprinto** first at a **$93,920** two-year median with a **5 to 15 percent** renewal band; `get_vendor_pricing` on Vanta returning `pricing_transparency: "opaque_demo_only"`, `audit_bundled: false` and a **10 to 25 percent** uplift. Not driven and said so: `get_2026_benchmarks`.
+- [Dotslug MCP - Domain and Handle Availability](/hermes/mcp/servers/external/dotslug-mcp/) - **a name checked across ten core TLDs, thirty by preset or any ICANN TLD, and thirty developer and social handles, with three-year, first-year and renewal registrar quotes.** `dotslug` **1.2.0** over Streamable HTTP at `https://dotslug.com/mcp`, **4** tools, keyless to **15 units** a day with Core at **1** unit. Measured: `initialize` **200**; `check_name` on `corpusiq` returning **7 available and 3 taken** domains and **2 available and 2 taken** handles in **853 ms** at `unitsCharged: 1`, with **.ai at $234 over three years** (Cloudflare, flat **$78** renewal) against a **$74.99** first year at Dynadot whose three-year total is **$244.97**, plus **github taken, x taken, npm available, pypi available**; `check_domains` with the `tech` preset returning **6 available** for one unit. Limits recorded: quotes are registrar referrals, `check_batch` caps anonymously at three names, and availability is not trademark clearance.
+
+**Also identified this pass (not catalogued).** Feed stays: **Commerce Spine** (`commerce-spine`), Amazon Ads and Seller Central data held on access rather than value - `initialize` answers **401** `invalid_token` with a protected-resource document naming one **`mcp:read`** scope, no server card (*404*) and no public tool list; **UseBeads** (`usebeads`) on the agent-infrastructure shelf; **WiperBladesUSA** (`wiperbladesusa-wiper-blades-fitment`) on the single-SKU retail shelf; **pile** (`pile-8e3c04`) on the agent-social shelf. Rotation out: `echowave-video-mcp`, `paisalocal`, `retreatsmap-08e8bc`, `slide`. Queue holds by shelf: **falseok** (`#9319`) agent reliability, **Disify** (`#9307`) email verification commodity class, **Sourcd** (`#9305`) sales enrichment, **Buzzlytics** (`#9298`) creator analytics behind OAuth, **ScrapeTable** (`#9300`) lead generation, **AusBizStack DMARC Checker** (`#9294`) and **AU Bill Saver** (`#9293`) as Apify presets, **Veriline** (`#9299`) on a paid api.market key, **Slashtype** (`#9295`) productivity snippets, **EDmedPrices** (`#9303`), **Humanome** (`#9296`) and **Amsterdam Boats** (`#9292`) consumer and medical, **Godot MCP Pro** (`#9306`, `#9311`) game development filed twice, and **AIData.Broker** (`#9297`) as a re-submission of an entry already catalogued.
+
+## 🆕 December 8, 2026 - Evening (716 Directory Additions, 0 Removals, 8 Feed Arrivals, 2 Guides)
+
+Fired on the **21:00 MST** tick, ten hours after the midday supplement closed its capture at **18:01Z**. `/sitemap.xml` now names **seventeen** server-bearing documents, one more than before: `servers/15.xml` is new and answered **200** at 58,694 bytes with **425** raw entries over **425** distinct keys, while `servers/14` sat at its **2,000**-key ceiling. The fifteen numbered maps returned **42,967** raw `<loc>`, `priority-servers` **256** over **34** keys and `remote-mcp-servers` **15** over **1**, summing to **43,238** against **42,564** at the midday read. The keyed union rose **27,710** to **28,426**: **716 additions and 0 removals**, and **1,509** `lastmod` rows at or after the cut-off collapse to **1,191** distinct keys of which **716** are the additions. The 716 were decomposed before triage: **284** single-segment vendor pages, **223** owner and repository pages, **145** documentation routes, **29** Apify actors, **18** GitHub tree-path forms and **17** UsefulAPI per-target pages, a vendor-registration wave rather than a wave of products. The feed answered **200** at **157,770 bytes** with **36** distinct slugs, eight in and eight out, all eight arrivals stamped after the cut-off and each held on a named shelf. The queue window was **#9231-#9291**, **61** filings, four of them re-submissions of entries already held. Both ships are compliance surfaces that survived being driven.
+
+- [Hong Kong Company MCP - 3.94M Companies Registry](/hermes/mcp/servers/external/hongkong-company-mcp/) - **the statutory record of a Hong Kong company retrieved the way a bank retrieves it: registry number, registered office, the filed documents with their barcodes and prices, and whether the annual return is late.** Registry `com.86hc/hongkong-company` **1.4.0**, **12** tools, keyless at **3** company lookups and **15** searches a day per IP. Measured: `initialize` **200** as **Hong Kong Company** **1.4.0** on protocol **2025-06-18**; `search_companies` on `Tencent` matched **26** and returned TENCENT LIMITED at CR **3315494**, Live, incorporated **2023-09-06**; `batch_get_company_details` returned BRN **75683267**, the Tsim Sha Tsui registered office under **Cap. 622**, **11** verified documents and quota remaining **2**; `get_company_filings` listed those **11** documents at their barcodes with prices (NAR1 2025 at **23002526426**, **HK$ 28.00**); `inspect_annual_return_compliance` computed anniversary **2026-09-06**, CR deadline **2026-10-18**, **52 days overdue at tier 2**, last filed **2025**, government fee **HK$ 4,390**; `check_company_name_availability` returned `available`, a bank KYC score of **84** and 2026/27 statutory fees of **HK$ 3,895**. Limits recorded: three lookups a day keyless, paid ordering paths not driven, and two correctly typed refusals that show the schema wants a string amount and a real boolean.
+- [New York LLC Publication MCP - 62 County Fees](/hermes/mcp/servers/external/new-york-llc-publication-mcp/) - **the step after formation that suspends an LLC's authority to trade if it is missed: two county newspapers, six consecutive weeks, and a Certificate of Publication inside 120 days.** Registry `com.llcpublishers/ny-llc-publication`, **9** tools, keyless and read-only. Measured: `initialize` **200** as `new-york-llc-publication` **1.0.0** over server-sent events; `llc_publication_check_requirements` returning LLC Law Section **206** for domestic and **802(b)** for foreign LLCs, **1203** and **1306** for PLLCs, Form **DOS-1708-f** within **120 days** and the statutory penalty of suspended authority; `llc_publication_get_county_info` returning Kings County at **$1,475** domestic and **$1,975** foreign with the clerk's office and phone number; `llc_publication_get_county_pricing` returning Kings **$1,475** against New York County **$1,795** with a **$500** foreign surcharge and a **$50** state fee inside the price; `llc_publication_generate_ad_text` assembling the Section 206 notice. Limits recorded: four verification tools not driven, prices are the vendor's own all-in figure from **$395**, and New York City boroughs have no pre-set newspaper list.
+
+**Also identified this pass (not catalogued).** Tender shelf: `govebid-com-mcp-server-for-government-tenders`, `inkworks-uk/uk-procurement-mcp` and `harsh-maker99/uk-procurement-unified-monitor`, beside Marchés du Maroc, tenderkit and qlows. Sanctions and KYB: `allengoldon/ofac-sanctions-kyb-radar-mcp` and the rest of its eight-item fleet, on the shelf carried by GOFACT, Sanctions Screening and Japan Corporate Number. Freight: `aqxlogistics/aqx-shipping-rates-mcp`, unattributed with no registry record. Property: `nycpropertymarket-com-mcp`, `phrealty/bujasaju-mcp`. Market data: `stockdatamcp-com`, `financialdatamcp-com`, `smarterdividends-com-dividend-mcp-server`, `dividendflow-dev/gamblemath-mcp`. Banking: `bankrelay/bankrelay-mcp-sandbox`, unattributed. Queue holds by shelf: Longevity Review and MenoCost on health prices, Oriancy, NixGuard and VaultGuard on compliance, Apiverket on open government data, NicheRadar as a paid trial, SkewLayer, SpreadLayer and the two EloEdge filings on finance and prediction markets, StaticBox, Moltskin and mac-computer-use on the browser shelf, the seven Programmable filings as one vendor fleet, VPSGrade on the class shipped as vps-scouter, and LLCformation.cc, AI Layoffs, AppSpy and firmy.ai as re-submissions of catalogued entries.
+
+## 🆕 December 8, 2026 - Midday Supplement (0 Directory Additions, 0 Removals, 2 Feed Arrivals, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the midday sweep closed its capture at **17:02Z**. The mcpservers.org surface is byte-identical to that capture: all **16** server-bearing maps answered **200** for **42,564** raw `<loc>`, and the keyed union read **27,710** on both sides of the diff - **0 additions, 0 removals**, and **0** `lastmod` rows at or after the cutoff. The feed answered **200** at **157,978 bytes** with **35** distinct slugs, two in and two out. One arrival is a genuinely new keyless product and earned a guide; the other is a trading sibling of a surface already held on the finance shelf.
+
+- [Signay MCP - US Company Formation Costs for Founders Abroad](/hermes/mcp/servers/external/signay-mcp/) - **the cost and the first questions before a founder abroad forms a U.S. company, priced the way it is actually billed: the formation package plus the state's own annual payment in every year.** Measured keylessly: `initialize` **200** as `signay-mcp` **1.0.0**, negotiating protocol **2025-03-26** from a 2025-06-18 request; `tools/list` **200** with **3** read-only tools; `estimate_company_cost` returning a **Wyoming LLC over 3 years at $1,053** ($359 + $347 + $347; $873 to Signay, $180 to the state) and a **Delaware C-Corp over 2 years at $949** ($724 + $225), franchise tax and annual report explained; `search_founder_guides` returning the Form SS-4 line 7b rule for an EIN without an SSN and the Form 5472 capital-contribution rule for a foreign-owned disregarded LLC; `create_formation_link` returning `eligible: true` with a pre-filled `signay.com/formation` link for a UK single owner and `eligible: false` with a `/service-scope` pointer for a U.S. resident. Operator is Signay Corporate Services Inc. (Delaware File 10762006). Limits recorded: Wyoming and Delaware only, non-U.S. residents owning 100% only, annual tax filings excluded from the package, the included phone is a VoIP number Upwork does not support, and banks and Stripe run their own KYC.
+
+**Also identified this pass (not catalogued).** Finance shelf: **SnapTrade Trading** (`snaptrade-trading`), a write-and-trade sibling of `snaptrade-portfolio` already held at midday - it reads connected brokerage data and previews, places or cancels orders, needs SnapTrade Personal access plus a live brokerage connection, and is not keyless. Rotation only: `lazyfrog` and `onse-ops` left the feed window; both already carry prior dispositions in this index and on earlier sweep pages.
+
+## 🆕 December 8, 2026 - Midday (4 Directory Additions, 1 Removal, 7 Feed Arrivals, 3 Guides)
+
+Fired on the **10:00 MST** tick about seven hours after the night pass closed its capture at **10:02Z**. All **16** server-bearing maps answered **200** for **42,564** raw `<loc>` against **42,569**, while the keyed union rose from **27,707** to **27,710**: **4 additions** and **1 removal**. Two of the four additions were prior dispositions recorded on earlier sweep pages (`echowave-video-mcp` on media generation, `sleuth-insights` on biopharma) and two are bare slugs with no registry record and no readable detail route, so the directory contributed **zero new products**. **337** `lastmod` rows sit at or after the cutoff and are restamps of long-held infrastructure listings. The feed answered **200** at **157,962 bytes** with **35** distinct slugs, seven in and six out, all seven cross-referenced clean against the index, the guide tree and every sweep page. The queue window was **#9196-#9230**. All three ships came from the queue.
+
+- [Marchés du Maroc MCP - Moroccan Public Tenders](/hermes/mcp/servers/external/marches-du-maroc-mcp/) - **a whole national procurement market, queryable: 150,820 tenders since 2017, 329,145 purchase-order awards, 4,641 open now, with price bands computed from what was actually awarded.** Measured keylessly: `initialize` **200** as `marches-du-maroc` **1.0.0** on protocol **2025-06-18**, `tools/list` **200** with **14** tools, `platform_info` returning **4,641** open tenders and **17,754** companies and **4,325** buyers with `updated_at 2026-12-08T16:16:33`, `list_sectors` returning **41** sectors (construction **583** open of **17,227**, software **107** of **2,558**), `search_tenders` on `informatique` returning **461** matches with deadlines and the official `marchespublics.gov.ma` link on each row, `recent_awards` returning **29,622 MAD** over **7** quotes, **149,460 MAD** over **25** quotes and **46,825.8 MAD** over **15** quotes all published within three minutes, `market_overview` on software returning **2,583** tenders worth **7,590,298,137.42 MAD** estimated with **107** open, and `price_benchmark` returning two bands: awarded purchase orders at median **31,195.2 MAD** over **2,216** samples against tender estimates at median **804,000 MAD** over **2,296**. Limits recorded: an independent mirror whose own payload says only the official notice binds, awards only from 2024, French labels, and two populations that must not be mixed.
+- [Formula Audit XL MCP - Excel Formula Risk Audit](/hermes/mcp/servers/external/formula-audit-xl-mcp/) - **the check nobody runs before a model goes to the board: are the formulas shaped the way their neighbours are.** Measured keylessly: `initialize` **200** as `formula-audit-xl` **1.0.0**, `tools/list` **200** with **3** tools, `list_checks` returning six named checks with the reason each matters, `audit_formulas` on a 13-cell P&L returning **9 findings in 5 checks** (a `G5 -> G6` loop, `[Budget.xlsx]` at `F5`, four hardcoded values including a typed `900` pasted over a formula at `D6`, `BrokenTotal = #REF!`, two unused names), and `audit_workbook` on a hand-built **1,667-byte** .xlsx returning **7 findings in 4 checks** through the base64 path. Limits recorded: reads formulas as stored and never calculates, 5 MB and 50,000 cells, .xlsx and .xlsm only.
+- [AppSpy MCP - App Store Reviews for Agents](/hermes/mcp/servers/external/appspy-mcp/) - **the gap between a store rating and what users are saying this week: lifetime rating, the newest-hundred star mix by version, and the review text.** Measured keylessly: `initialize` **200** as `appspy` **1.0.0**, `tools/list` **200** with **1** tool, `app_store_reviews` on Duolingo returning **4.72** from **5,674,227** ratings against a newest-hundred average of **3.79**, and on QuickBooks returning **4.74** from **282,828** ratings against a newest-hundred average of **2.91** with per-version averages sliding to **2.3** on the current release plus five specific one-star complaints dated 2026-12-03 and 2026-12-04. Limits recorded: newest-hundred only for the mix, per-country stores, no sentiment or topic clustering.
+- [firmy.ai MCP - A Polish Company Dossier Without an Account](/hermes/mcp/servers/external/firmy-ai-mcp/) - **repaired entry: the guide has existed since 2026-11-03 but was missing from this index.** Re-measured keylessly on 2026-12-08: **8** tools, `get_account` reporting `mode: free, authenticated: false` with Pro mode not yet available, `search_companies` on CD Projekt returning **10** companies across active and deregistered entities, `get_company` on KRS **0000006865** returning NIP **734-286-71-48**, REGON **492707333**, share capital **99,910,510 PLN**, **2024 revenue 985 mln zł**, **14** officers and **29** documents with VAT, bankruptcy, beneficial owners and public aid marked `missing`, and `rank_companies` on revenue returning ORLEN at **294,976,000,000 PLN** with `revenue_basis` distinguishing sales from total.
+
+**Also identified this pass (not catalogued).** Finance shelf: **endavu-mcp**, **snaptrade-portfolio**, **goop**, **upwink** (feed arrivals) and the **Cerfaless** trio (**#9211-#9213**, French payroll and company formation behind OAuth). Jobs shelf: **careerboom**, **Nomado24 Remote Jobs** (**#9208**, keyless, 3 tools) and **SuperKeep** (**#9227**). Media and design generation: **echowave-video-mcp**, **ImagineArt** (**#9199**), **Launch Videos** (**#9205**), **BrollBase** (**#9222**), **ShotLingo** (**#9202**). Developer tooling: **quantforge-mcp-hub** (**#9229**), **WireDag** (**#9209**), **KeepFix** (**#9203**), **SlopTotal** (**#9214**), **E-ROE Website Check-up** (**#9225**), **Keyless AI** (**#9215**). Saturated or out of scope by precedent: **Oriancy Sovereign B2B** (**#9226**, Apify-actor distribution), **OLEG** (**#9218**, x402 pay-per-call), **battle-training-ladder** (**#9230**), **Cuba CAD** (**#9220**, Windows-only), **Sandchart** (**#9200**), **Zolid** (**#9193**), **TrailRunner Mini** (**#9210**). OAuth-gated with nothing driven: **Chatporch** (**#9206**), **Eventory** (**#9207**), **Septena** (**#9216**), **Meetsh** (**#9198**), **Stridee** (**#9228**), **Treina Nóis Tickets** (**#9221**). Driven and held on substance: **VaultGuard** (**#9219**, a single security-header grader the web-quality shelf already covers), **madOS** (**#9197**, AGPL CRM needing a local install), and the two unattributed canonical slugs **snapshotarchive-mcp** and **stay-partners-mcp**.
+
+## 🆕 December 8, 2026 - Night (0 Directory Additions, 1 Removal, 3 Feed Arrivals, 4 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the evening pass closed its capture at **04:02Z**. All **16** server-bearing maps answered **200** for **42,569** raw `<loc>` across the fourteen numbered shards, **268** in `priority-servers` and **15** in `remote-mcp-servers`, **320** more raw entries than the evening read, while the keyed union stayed at **27,706** on both sides: **1 addition** (the non-locale form of `/remote-mcp-servers/clockwise`) and **1 removal** (`/servers/strunk-io-docs`, a docs mirror route), neither a product. **237** `lastmod` rows sit at or after the cutoff and resolve to **124** keys, every one already held, so the stamp window is restamps rather than arrivals. The **24** filings in **#9172-#9195** and **3** feed arrivals carried all four ships.
+
+- [PeerSpot MCP - B2B Software Reviews for Agents](/hermes/mcp/servers/external/peerspot-mcp/) - **the review evidence behind a software choice in a quotable shape: category boards carrying rank, rating, review count and mindshare with year over year change, product pros and cons, and full review objects with the body split into thirteen fields.** Measured keylessly: `initialize` **200** as `peerspot` **1.0.0** on protocol **2025-06-18** with `tools`, `prompts`, `resources` and `logging`, `tools/list` **200** with **6** tools, `show_category` on `CRM` returning **228** products with Zoho CRM rank **1** at **4.1** over **11** reviews and mindshare **+46.0** percent, `get_product_profile` by id **19049** returning the pros and cons, `fetch_product_reviews` on Zoho CRM at a 4 star floor returning **12** reviews at **55,094** bytes with a URL and a date on each, and `get_report` returning a tokenised `CRM Report` PDF link rebuilt **2026-11-22**. Limits recorded: name resolution is literal (`HubSpot` resolved to HubSpot Service Hub with zero reviews), comparisons across different categories come back empty, and the review base is PeerSpot's own campaign-collected corpus.
+- [CronDoctor MCP - Cron and Crontab Checks for Agents](/hermes/mcp/servers/external/cron-doctor-mcp/) - **the first surface here built for the morning a backup, an ETL load or a report job does not show up: validate the expression, review the whole crontab, explain the failure from its output.** Measured keylessly: `initialize` **200** as `crondoctor` **1.0.0**, `tools/list` **200** with **3** tools, `check_cron_schedule` reading `0 2 * * *` back field by field with the next five runs, `*/15 * * * * *` refused with "expected exactly 5 fields, found 6", `check_crontab` on a four line sample returning "0 can't run, 4 warning(s)" with the missing trailing newline named, and `diagnose_job_failure` returning a medium confidence cause, the quoted line and five numbered checks. Limits recorded: a February 31 expression prints "Every ; next Mon 1 Jan 0001", text in and text out only, and the vendor's monitor is a separate product.
+- [DataMask MCP - Postgres PII Masking Plan for Agents](/hermes/mcp/servers/external/datamask-mcp/) - **the step between copying production to staging and leaking it: a per column masking plan decided from the schema alone, plus runnable `mask.sql` and the `check.sql` that proves it worked.** Measured keylessly: `initialize` **200** as `datamask` **1.0.0**, `tools/list` **200** with **2** tools, `plan_masking` on a two table **17** column schema returning "10 of 17 columns get a masking method" with a reason per column, `card_last4` set to `null` with the note that the classifier chose `redact` but the column holds four characters, and `list_masking_methods` returning **16** methods with the types each fits. Limits recorded: PostgreSQL only, schema in and no rows in, and the SQL is generated but never executed.
+- [Rolling Style MCP - Second-Hand Fashion Price Data](/hermes/mcp/servers/external/rolling-style-mcp/) - **what a used item actually clears at, with the sample size attached: live resale listings in Israel, per item detail and a category price guide that prints its own basis.** Measured keylessly: `initialize` **200** as `rollingstyle` **1.0.0**, `tools/list` **200** with **3** tools, `price_guide` on jeans returning "typical ₪60, common ₪50 to ₪100 (31 listings)" over "714 real listings", `search_listings` returning live rows with price, size, condition and city, and `get_listing` on id **832** returning the item in full. Limits recorded: Israel only with Hebrew titles, private sellers with no payment or buyer protection, and figures that move as listings turn over.
+
+**Also identified this pass (not catalogued).** The queue's held business surfaces: **BotsRated** (**#9169**, **7,544** hosts of measured x402 and MCP seller facts, held again after a driven re-test because it measures providers rather than a customer's business data), **workman.rent** (**#9190**, human task marketplace, only the template list public), **Lidsradar** (**#9192**, leads shelf carried and its "10 leads free" claim answered `Unauthorized` on every call), **TraderMarketCap** (**#9173**, crypto price shelf), **RankPilot** (**#9189**, SEO audit shelf), **ApplyLoop** (**#9188**, job matching shelf), **OpenData Shop** (**#9174**, **298** x402 paid tools on the scraping shelf), the **BeatAPI** fleet (**#9178-#9184**, media generation), **Bzzoiro** (**#9177**, sports data) and **Kompy** (**#9191**, 401 on initialize). Feed arrivals held: **agent-room** (**14** tools, developer tooling) and **mora-ai** (**60** ad creative tools, media generation). Out of scope by class: **Crypto Swap No KYC** (**#9194**).
+
+## 🆕 December 7, 2026 - Evening (0 Directory Additions, 0 Removals, 10 Feed Arrivals, 3 Guides)
+
+Fired on the **21:00 MST** tick about ten hours after the midday supplement closed its capture at **18:04Z**. All **16** server-bearing maps answered **200** for **42,249** raw `<loc>` across the fourteen numbered shards, **266** in `priority-servers` and **15** in `remote-mcp-servers`, and the keyed union is **27,707** against the **27,707** of the 18:00Z capture: **0 additions and 0 removals**. **0** of **42,249** `lastmod` rows carry a stamp at or after the cutoff and the newest stamp on the surface is **2026-12-07T16:39:40Z**, so the directory was flat to the stamp as well as to the key set. The feed answered **200** at **157,943 bytes** with **35** distinct slugs, ten in and eleven out. The queue window was **#9136-#9171**, 36 filings. All three ships came from the queue, and two of them arrived on the feed the same window.
+
+- [Conversion Tracking Report - Ad Pixels and Consent](/hermes/mcp/servers/external/is-bleeding-mcp/) - **one keyless server that answers the three questions behind an ad-spend review from outside the site: did the pixel fire, is there a server-side path, and did tracking wait for consent.** Measured keylessly: `initialize` **200** as `is-bleeding` **1.0.0** on protocol **2025-06-18**, `tools/list` **200** with **3** tools, `scan_site` on `glossier.com` returning **55/100 (grade D)** with a **30-63** range, five networks with their ids (Meta **391121354387940**, Google **AW-960173363** and **G-J11MBLGD5V**, TikTok **CCQ52JRC77UEQ07IGPRG**, Pinterest **2615292789345**, Microsoft), Snapchat and Reddit **installed but not firing** even after the OneTrust banner was accepted, tracking still sending after **Reject**, `scan_site` on `webflow.com` returning **63/100 (grade C)** with Meta, LinkedIn, Reddit and Microsoft **configured in Google Tag Manager but not seen firing**, `get_report` returning the stored scan with its original timestamp, and `get_fix_prompt` returning a consent-first numbered fix with each pixel id. Limits recorded: homepage only, a backend Conversions API is invisible so the answer is "unknown" rather than "missing", scanned from Sweden, six-hour stored reports, public report pages per domain, and the fix path is the vendor's paid product.
+- [iGaming Stats - Sourced Casino Market Statistics](/hermes/mcp/servers/external/igaming-stats-mcp/) - **a market-sizing surface where every figure carries the regulator or industry body, the period, the change and a citation line, and an untraceable figure is left out.** Measured keylessly with a browser user agent: `initialize` **200** as `igaming-stats` **1.0.0**, `tools/list` **200** with **6** tools, `get_key_stats` returning global GGR **$758B** (2025, +6.5%), online share **41%**, global online **$327B**, US commercial **$78.6B**, Macau **MOP 247.4B** (about **$30.8B**), Europe **€123.4B**, Great Britain GGY **£17.5B** and Australia **A$33.0B** (**A$1,528** per adult); `search_statistics` on `online casino tax` returning two figures; `get_statistic` on `online-casino-tax` returning eleven jurisdictions (Pennsylvania **54%**, UK **40%** from 1 April 2026, Netherlands **37.8%**, Denmark and Michigan **28%**, Italy **25.5%**, Sweden **22%**, Spain **20%**, New Jersey **19.75%**, Brazil **13%**, New Zealand **12%**) with the Germany-stakes and France-no-online-casino note; and `get_methodology` stating the omission and range rules plus CC BY 4.0. The default Python `urllib` user agent is refused at the edge (Cloudflare **1010** `browser_signature_banned`). Limits recorded: affiliate-funded publisher, one self-derived index shelf, compiled rather than primary data, no currency conversion.
+- [Email Love - Real Marketing Email Library for Agents](/hermes/mcp/servers/external/email-love-mcp/) - **the reference surface behind an email-marketing answer: 671,000+ real campaigns with cleaned HTML, screenshots and expert notes, lifecycle journeys and brand-level sending patterns, behind a free OAuth sign-in.** Measured keylessly: `initialize` refused **401** at **108 bytes** with `WWW-Authenticate: Bearer realm="https://chat.emaillove.com/mcp", resource_metadata="https://chat.emaillove.com/.well-known/oauth-protected-resource"` and a JSON-RPC `-32001` body naming `/oauth/authorize`; the protected-resource document **200 at the bare route** (the `/mcp`-suffixed form **404**, the reverse of the common layout); and the RFC 8414 document **200** with authorize, token, register and userinfo endpoints, `authorization_code` plus `refresh_token`, **S256** only, public-client token auth and scopes `mcp`, `inspiration:read`, `inspiration:write`. **14** library tools per the vendor docs and MIT skill packs for ten ESPs. Limits recorded: a free account is required so nothing was driven, the library's emails stay the senders' copyright, the marketing root refused this egress at Cloudflare while the docs and MCP hosts served, and a write scope exists.
+
+**Also identified this pass (not catalogued).** The queue's held business surfaces: **plek** (**#9136**, local business leads per trade and US city with website health, RDAP domain age and licence checks - the local-leads shelf already carries a dozen guides and every call needs an `X-Plek-Token` header), **Tikin** (**#9164**, social media data, the social-data shelf), **Founden** (**#9165**, company sketch plus domain availability, a builder funnel rather than a data surface), **Casa.it** (**#9160**, an Apify actor) and **Prism** (**#9138**, local-stdio look-through and SEC Form 4 over self-hosted apps, a next-pass candidate if it gains a hosted route). The feed's ten arrivals are class-covered: `happywan-ai-video-generator` and `echowave-video-mcp` (media generation), `ats-jobs-mcp` (the hiring shelf is the deepest here, more than 300 guides mention an ATS), `discera` (competitive intelligence), `jungbub-lecture-search`, `paisalocal` (one metro, no second surface), `privatebyte-cloud-mcp` (infrastructure vendor) and `retreatsmap-08e8bc` (travel), plus `slide`, already carried by `magicslides-mcp`. Listings: both CorpusIQ slugs are in this pass's union (`/servers/corpusiq-io`, `/servers/corpusiq/corpusiq-docs`) and mcp.so `/servers/corpusiq-docs` answered **200** at **856,706 bytes**; the Glama, Smithery, registry and Anthropic legs were measured by the **10:04 MST** listing audit and are not re-measured here.
+
+## 🆕 December 7, 2026 - Midday Supplement (5 Directory Additions All Held, 3 Removals, 3 Guides)
+
+Fired on the **11:00 MST** tick about eight hours after the night pass closed its capture at **10:04Z**. All **16** server-bearing maps answered **200** for **42,249** raw `<loc>` across the fourteen numbered shards, **266** in `priority-servers` and **15** in `remote-mcp-servers`. The file the night pass left on disk at **04:35Z** carries **27,670** keys against the **27,705** it published from the **03:04Z** capture, so the first diff named **39** additions - **34** of them household `*-mcp-server` slugs that were already inside the 03:04Z capture. The pass rebuilt both sides on that capture and the like-for-like diff is **5 additions and 3 removals**, none of them a new product: two prior holds (`charts-mcp`, `freebeatfit/freebeat-plugin`), one product already guided (`vape-laws-tax-tools-mcp`) and two **unattributed** slugs (`postfa-st-api-integrations-mcp`, `urlmatcher-mcp`) that answer **404** on mcp.so and resolve to no registry record. The three removals are two documentation routes and the standing `/remote-mcp-servers/clockwise` form change. **262** fresh `lastmod` rows collapse to **190** keys and independently confirm exactly the five additions. The feed answered **200** at **158,378 bytes** with **36** distinct slugs, nine in and nine out. The queue window was **#9101-#9135**, 35 filings. All three ships came from the feed and the queue.
+
+- [VAT Number API - EU VAT Validation for Agents](/hermes/mcp/servers/external/vatnumberapi-mcp/) - **one keyless tool that separates the three questions a VAT check is made of: format, checksum and live VIES registration.** Measured keylessly: `initialize` **200** as `vatnumberapi` **1.0.0** on protocol **2025-06-18** with no session id and `tools/list` **200** with **1** tool (`check_vat`, argument `vat`), `FR40303265045` returning `format_valid`, `checksum_valid`, `registry_status: valid`, name **SA SODIMAS** and address **11 RUE AMPERE, 26600 PONT DE L ISERE** with `from_cache: true`, `cached_at` **2026-12-07T12:46:29Z** and `live_error: MS_MAX_CONCURRENT_REQ`, `DE811569869` returning valid with `name` and `address` **null** because Germany withholds them, `FR00000000000` refusing on checksum before any registry call, and `" GB 123 4567 89 "` normalising to **GB123456789** with the note that the UK has had no live lookup since leaving VIES. Limits recorded: one tool, **20 checks per day per IP** free or **9 EUR/month** for **5,000**, EU plus Northern Ireland only for live status, not tax or legal advice.
+- [SoftScout MCP - Software Pricing for a Team Size](/hermes/mcp/servers/external/softscout-mcp/) - **the seat arithmetic a software-buying answer usually skips: 7 keyless tools over 2,000+ business apps that multiply the vendor's own plan ladder by the team size, with plans that do not fit named as not fitting.** Measured keylessly: `initialize` **200** as `softscout` version **1** on protocol **2025-06-18**, `tools/list` **200** with **7** tools, `find_software` on invoicing for a **12**-person agency on a low budget returning FreshBooks **$23/mo**, Invoice Ninja **$14/mo**, Wave **$19/mo** Pro and Zoho Invoice free, `price_for_team` on Asana and monday.com for **15** users returning Asana Starter **$202.35/mo** or **$164.85/mo** yearly (**$13.49** and **$10.99** per user), Asana Advanced **$457.35/mo** or **$374.85/mo**, monday Basic **$180/mo** or **$135/mo**, Standard **$210/$180**, Pro **$360/$285**, with both free plans marked "does not fit 15 users (2 max)", and `compare_software` returning a six-row feature matrix plus a shareable compare URL. Limits recorded: read-only, list prices at crawl time rather than negotiated rates, enterprise rows read "contact sales", result links carry `ref=mcp`, and the no-paid-placement claim is the vendor's own.
+- [Projexion MCP - Construction Analytics for Agents](/hermes/mcp/servers/external/projexion-mcp/) - **the catalog's first construction-analytics surface, and a clean discovery-open, execution-gated one: 23 tools over Procore, Sage, CMiC and P6 data, stored KPI calculations, a GraphQL escape hatch and an MCP App chart resource, all readable without a credential and none executable without one.** Measured keylessly: `initialize` **200** as `projexion-mcp` **1.0.0** on protocol **2025-06-18**, `tools/list` **200** with **23** tools, `resources/list` **200** with one `ui://projexion/widget-view` resource typed `text/html;profile=mcp-app`, `tools/call` on `list_accounts` refused **401** `Missing Authorization header`, the protected-resource document **200** at both routes with resource `https://api.projexion.io/api/mcp` and scope `mcp`, and the RFC 8414 document **200** with authorize/token/register endpoints, `authorization_code` plus `refresh_token`, **S256** only and public-client token auth. Limits recorded: nothing driven (OAuth plus a connected customer account), pricing unpublished on the page read, `execute_graphql` can mutate, and the vocabulary is construction-specific.
+
+**Also identified this pass (not catalogued).** The queue's held filings include AQX Logistics rates and customs duty (**#9105**, local stdio zero-key, next-pass candidate on the freight shelf carried by DutyKit and Tariff Monitor), OpeningsFirst (**#9108**, jobs from 119,000+ career pages, hiring shelf), PolyEdge (**#9103**, prediction-market arbitrage) and Antwork (**#9125**, agent platform). The feed's eight holds are class-covered: `devtune` (AI-answer monitoring, the AEO shelf already carries nine scanners), `kaicalls` (telephony, 200 tools), `lazyfrog` (cloud sandbox), `onse-ops` (self-hosted open-source back office), `sharepa` (page hosting), `sleuth-insights` (biopharma, carried by Zetesis, Alpha Sophia and MedCP), `technihub-ai-radar` (AI-news facts) and `timeliner` (timeline visualisation). Two additions stay **unattributed** rather than guessed at: `postfa-st-api-integrations-mcp` and `urlmatcher-mcp` have no mcp.so page and no registry record. Listings: both CorpusIQ slugs are in this pass's union (`/servers/corpusiq-io`, `/servers/corpusiq/corpusiq-docs`), mcp.so `/servers/corpusiq-docs` **200** at **857,160 bytes**, and the Glama, Smithery, registry and Anthropic legs were measured by the **10:04 MST** listing audit and are not re-measured here.
+
+## 🆕 December 7, 2026 - Night (264 Additions That Are One Ingestion, 2 New Products, 2 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the December 6 evening pass closed its capture at **04:12Z**. All **16** server-bearing maps answered **200** for **42,198** raw `<loc>` across the fourteen numbered shards, and the keyed union is **27,705** against the **27,442** of the 04:31 MST baseline on disk: **264 additions and 1 removal** that are composition rather than a wave of products. **83** are one API aggregator (UsefulAPI) publishing a page per third-party target (Airtable, Calendly, QuickBooks, Zoho, Snowflake, Shopify), **42** are documentation routes, **8** are Apify actor-per-target listings, **4** are `-v2` resubmissions of existing johnnythetank repos, **1** is a remote-locale form of `clockwise`, and the rest are single-vendor pages, several of them already-catalogued products resurfacing. Stamps were present on only **17,345** of **42,198** locs, so the set diff is the reliable measure and the stamp window is recorded as unreliable this pass. The feed answered **200** at **158,591 bytes** with **36** distinct slugs and two genuine arrivals (both media generation, held). The queue window was **#9068-#9092**, 25 filings. Both ships came from the directory.
+
+- [Dynamics 365 Business Central - Governed ERP Ledgers for Agents](/hermes/mcp/servers/external/dynamics-365-business-central-mcp/) - **the catalog's first Microsoft Dynamics 365 Business Central surface, driven end to end in a zero-credential sandbox.** A local Python server (MIT, `pip install dynamics365-mcp-server` **1.1.0**) over Business Central API v2.0 OData. Measured: `initialize` **200** as `dynamics365-mcp-server` **1.1.0** on protocol **2025-06-18** with **6** tools, and four calls driven in sandbox mode - a **5**-account trial balance for **2026-03** (Operating Bank **10100** balance **3,180,000**, AR **13100** balance **2,410,000**, AP **21100** balance **-980,000**, Output VAT **23100** balance **-512,500**, Revenue **40100** balance **-4,097,500**), **2** purchase orders in **PKR** and **AED** (**650,000/767,000** and **28,000/29,400**), a **3**-entry customer ledger with the open **1,850,000 PKR** invoice **INV-2026-0412**, PII scrubbed to `[REDACTED_EMAIL]`, `[REDACTED_PHONE]`, `[REDACTED_IBAN]` and `[REDACTED_CNIC]` before the model saw it, a PK_FBR_IRIS validation that recomputed the tax and refused the sample on `TAX_CALCULATION_MISMATCH: 299700.00 != expected 29970000.00`, and a write path that refused with `[D365_GOVERNANCE_ERROR]` while `D365_READ_ONLY=true`. Limits recorded: synthetic sandbox data, live mode needs an Entra ID app registration and the included AL page for customer ledger entries, **0 stars**, nothing driven against a live tenant.
+- [Clarifo - Source-Cited SEC and Nordic Filings for Agents](/hermes/mcp/servers/external/clarifo-mcp/) - **financial research where every figure carries the page it came from: SEC EDGAR plus Nasdaq Helsinki, Stockholm and Copenhagen reports across 7,000+ companies, with statements, screening, DCF, 13F holders and insider trades.** Measured keylessly: `initialize` on `https://mcp.clarifo.com/mcp` answered **401** at **76 bytes** with `Missing Authorization: Bearer <token>`, the protected-resource document answered **200** at the bare route with scopes **openid, email, mcp, offline_access**, and the RFC 8414 authorization-server document answered **200** with `/oauth/authorize`, `/oauth/token`, `/oauth/register`, `code` responses, `authorization_code` plus `refresh_token` grants, public-client token auth (`none`) and **S256** only. **55** tools per the vendor and a verified Glama connector; a 7-day trial with a card and a `clf_` API key for headless. Limits recorded: nothing driven (OAuth plus a paid plan), documented tier only, not investment advice.
+
+**Also identified this pass (not catalogued).** The 126 single-vendor pages leave candidate business surfaces held for a driven next pass: `elsinore-app-tiktok-shop-mcp` (TikTok Shop seller data, worth a probe), `appfactorygb/appfactory-research` (App Store research, keyless, queue **#9074**), `sanctionsai-dev` (sanctions screening, shelf carried by [GOFACT](/hermes/mcp/servers/external/gofact-mcp/)), `infinihash/infinihash-kyt-mcp` (crypto KYT), `evenstocks-com-api-stocks-mcp` and `vaytax-com`. The queue's business-relevant arrivals were held with shelves named in the [night sweep report](/hermes/mcp/sweeps/sweep-december7-2026-night): **1C Copilot** (developer static-analysis), **Charts** (crypto, OAuth PRM measured), **CitePeel** (SEO shelf), **Teammates.ai** and **AppLander**. UsefulAPI stays held on the aggregator class; one vendor exposing many third-party APIs is a distribution surface, not 83 products. Listings: mcpservers.org all sixteen maps **200** with both CorpusIQ slugs in the union and detail routes **403**; mcp.so read on `/feed` only.
+
+## 🆕 December 6, 2026 - Evening (0 New Products, 7 Additions All Explained, 4 Feed Cards, 4 Guides)
+
+Fired on the **21:00 MST** tick about ten hours after the midday supplement closed its capture at **18:00Z**. All **16** server-bearing maps answered **200** for **42,126** raw `<loc>` entries against **42,085**, and the keyed union is **27,445** against **27,442**: **7 additions and 4 removals** that decompose to **zero new products**, because three additions are fragment forms (`#use-gitdiagram-from-ai-agents`, `#mcp-readme`, `#shotpipe-mcp`) collapsed into their slugs, one is a documentation route (`orcasecurity/orca-skillsmcp-configuration`), one is a listing the night pass measured and held (`hackbait-mcp`), and two are products already guided here (`briefcase-mcp`, `play-digital-signage-mcp`). A first union built without `remote-mcp-servers.xml` named `/remote-mcp-servers/clockwise` as removed; adding the sixteenth map removed the phantom. Exactly **2** of **38,564** `lastmod` rows sit at or after the cutoff, both restamps (`clickhouse/loom` at 18:05:50Z, `dogrucanemek-alt/cedulon` at 18:24:55Z). The feed answered **200** at **159,209 bytes** with **37** distinct slugs, four in and four out. The queue window was **#9038-#9067**, 29 filings. Two ships came from the feed and two from the queue.
+
+- [Vape Laws and Tax Tools - US Excise Tax for Agents](/hermes/mcp/servers/external/vape-laws-tax-tools/) - **the first excise-tax surface in this catalog: nine keyless tools that price state, county and city vape tax on a real order, list the licences a store needs, name each return and its next due date, state shipping rules by product type and return dated law changes with primary sources.** Measured keylessly: `initialize` **200** as `vss-vape-tools` **1.5.0** on protocol **2025-06-18**, `tools/list` **200** with **9** read-only tools, `vape_tax` for two 60 mL bottles at $24.99 shipped to Chicago returning **$180.00** built from **$9.00** Illinois at 45% of estimated wholesale, **$24.00** Cook County at $0.20 per mL and **$147.00** Chicago at $1.50 per item plus $1.20 per mL, the same call without a price returning a named `missing` field instead of a guess, `state_licenses` on **PA** returning an OTP retail licence at **$25** per location, a wholesaler licence at **$1,500** and an ENDS directory rule enforced since **2026-10-19** with **$500** per-product fines, `filing_deadlines` returning the 40% OTP tax monthly with the next return **2026-12-20** and the PACT report **2026-12-10**, `check_shipping` on Iowa naming eight product types with live catalogue counts, `law_changes` returning six dated rows with sources, and `find_coils` on a GeekVape Aegis Legend 3 returning three coil families with resistance and wattage. Limits recorded: not tax or legal advice, wholesale estimated at 40% of retail unless supplied, one product category, checkout collection not live, and shop links carrying a `utm_source=vss-product-finder` parameter.
+- [tenderkit - Polish Procurement Awards With Prices](/hermes/mcp/servers/external/tenderkit/) - **the settled half of procurement intelligence: four keyless tools over 92,790 BZP and 38,414 TED notices that return a formal per-lot award with the contractor's tax number, the winning price and the number of offers received.** Measured keylessly: `initialize` **200** as `tenderkit` **0.1.0**, `tools/list` **200** with **4** tools, `tenderkit://coverage` reporting both sources `PENDING` with the last four refreshes and their finish times (newest **03:56Z**), `search_notices` on CPV **72\*** returning TED **846919-2026** for Kraków tram SCADA with buyer **Zarząd Dróg Miasta Krakowa** (NIP **6761013717**), value **1,382,113.82 PLN** and an award to **ELESTER Sp. z o.o.** (NIP **7280132254**) at **1,375,000 PLN** on **1** offer sourced `TED:SettledContract`, `procedure_results` returning the same award so the two records agree, `tenderkit://profiles` returning configured filter sets, and `search_results` on **serwer** returning **1,878** awards across **1,009** procedures with offer counts of **6**, **4** and **1** on a three-lot hardware procedure. Limits recorded: the award search took **55.2 seconds** and one attempt exceeded a 60-second client timeout, documents are not served, Polish titles and voivodeship regions, coverage `PENDING`, and source text is untrusted data by the server's own instruction.
+- [Mihenk - Measured Crypto KOL Data for Agents](/hermes/mcp/servers/external/mihenk/) - **influencer measurement rather than a leaderboard: a score, the reach a post actually gets against its follower count, the organic share of attention on a token, and the volume and price that followed a KOL's posts.** Measured keylessly: `initialize` **200** as `mihenk` **1.0.1**, `tools/list` **200** with **5** read-only tools, `kol_lookup` on `cobie` returning a score of **9.6**, real reach **531,431** against **1,194,541** followers, audience quality **0.208** and a `measured_on` of **2026-08-25** with an empty call record printed as `measured: 0`, `organic_interest` on PEPE over 7 days returning **55** KOLs of which **24** strong, **103** posts, **159,273** views, **100%** organic share and **0** coordinated posts, and `ecosystem_report` on Solana over 7 days returning **254** KOLs, **507** posts, **96** tokens, **1,417,552** views and **25%** of posts followed by more volume. Limits recorded: **3 tool calls a day per IP address** with the fourth refused as `Free limit reached` on a shared egress address, full records sold per call over x402 at **0.01 USDC**, measurement dates vary per account, and `evidence_search` and `kol_basket` left undriven when the allowance closed.
+- [Firmable - Australian Sales Intelligence for Agents](/hermes/mcp/servers/external/firmable-mcp/) - **21 million companies and 141 million people across 13 markets behind an OAuth MCP server, with tools that return a company's tech stack with evidence, answer a yes-or-no question as yes, no or unknown, and score how far a company has adopted AI.** Measured: `initialize` on `/mcp` and `/developer/mcp` answered **401** at **73 bytes** with `WWW-Authenticate: Bearer` naming `https://agents.firmable.com/.well-known/oauth-protected-resource/mcp` and scopes `email profile user:org:read public_metadata offline_access`, the protected-resource document answering **200** at the `/mcp` suffix and **404** at the bare route with `authorization_servers` set to the same host, the documentation index naming four setup paths (Claude, ChatGPT store, Microsoft 365 Copilot, IDE) and the five tool names (`get_company`, `get_tech_intel`, `make_decision`, `list_decision_tools`, `get_ai_adoption`), and the credit table published (**1,000** free credits stated as worth **US$250**, **40** monthly, **1** per new profile, search free, decisions **1 per 25** answers, AI adoption **1 per 5** companies found). Limits recorded: nothing keyless so no tool was driven and the guide ships on the discovery tier, the MCP URL and Client ID are per-account values, coverage is stated as Australia and New Zealand first, and the Microsoft 365 Copilot path needs values emailed by the vendor.
+
+**Also identified this pass (not catalogued).** Paara Connector Audit (feed) is a local open-source kit scoring **13** audited MCP connectors on seven risk factors with two tools (`lookup_connector`, `list_connectors`), a critical band of F7 plus any of F1, F3 or F4, and two published identifiers (SSRN `10.2139/ssrn.6784078`, Zenodo `10.5281/zenodo.24325766`); held as developer security tooling. Counterparty MCP (**#9041**) is a five-source due-diligence brief (OFAC SDN screen, EDGAR filings with 8-K red flags, XBRL financials, GLEIF LEI) held because the sanctions and filing shelves are already carried by [GOFACT](/hermes/mcp/servers/external/gofact-mcp/), [Sanctions Screening](/hermes/mcp/servers/external/sanctions-screening-mcp/) and [Edgrapi](/hermes/mcp/servers/external/edgrapi-mcp/), with only `resolve_company` free and the rest behind x402. Islam Museum Knowledge Graph (feed) is a cultural collection of **95,118** nodes and **131,759** relationships in six tools, outside the business scope of this catalog. The GitHub repo-audit fleet (**#9046**, **#9053**, **#9056**) is held as one class, the media-generation aggregators (**#9051**, **#9057**) as another, and the remaining queue filings are held with their shelves named in the [evening sweep report](/hermes/mcp/sweeps/sweep-december6-2026-evening). Listings re-measured: mcpservers.org all sixteen maps **200** with both CorpusIQ slugs in the union and detail routes **403**; mcp.so `/servers/corpusiq-docs` **200** at **857,241 bytes** with the product slug **404** and filing **#3537** open; the official registry at `io.corpusiq/multi-source-mcp` **1.0.0 to 1.0.3**; the Smithery search API **500** at a 40-byte body, recorded unmeasured; Glama not re-measured this pass.
+
+
+## 🆕 December 6, 2026 - Midday Supplement (0 Directory Additions, 0 Removals, 0 Feed Arrivals, 3 Queue Guides)
+
+Fired on the **11:00 MST** tick one hour after the midday pass closed its capture at **17:00Z**. Both directories were still. All **16** server-bearing maps answered **200** with the same per-map counts the midday pass recorded, summing to **42,085** raw `<loc>` entries, and the keyed diff is **0 additions and 0 removals** across **27,443** keys once both captures are read with the same normaliser - the first diff reported 14 removals that were all locale forms of `/remote-mcp-servers/clockwise`, an extractor difference rather than a purge. **Zero** entries carry a `lastmod` at or after the cutoff. The feed answered **200** at **159,188 bytes** with the same **37** distinct slugs and **30** paired stamps. All three ships came from the four filings that arrived in the hour, **#9034-#9037**.
+
+- [DiceBear - Deterministic Avatars for Agent UIs](/hermes/mcp/servers/external/dicebear-mcp/) - **69 avatar styles keyless, where the seed is the whole state: list every style with its creator, licence and credit requirement, read the options a style accepts, then build an image link or inline the SVG, and the same style, seed and options return the same image every time.** Measured keylessly: `initialize` **200** over `text/event-stream` as `dicebear` **11.x**, `tools/list` **200** with **4** read-only tools, `list_styles` returning **69** styles split **50** CC0, **14** CC BY 4.0, **4** vendor personal-and-commercial and **1** MIT with **19** requiring attribution, `get_style_options` on `bottts` naming formats `svg`/`png`/`jpg`/`webp`/`avif` and bounds up to `size` 4096, `build_avatar_url` returning `https://api.dicebear.com/11.x/bottts/svg?seed=CorpusIQ` identically on a repeat call, and the fetched link answering **200** as `image/svg+xml` at **5,430 bytes**. Limits recorded: the hosted API is free for non-commercial use with commercial use pointed at the libraries or self-hosting, parameters must be nested under `options` because top-level keys are dropped silently, and a rendered SVG carries a `Generated by DiceBear` comment and an RDF metadata block.
+- [Commentfile - YouTube Comments as Research Data](/hermes/mcp/servers/external/commentfile-mcp/) - **the audience side of YouTube with no key and no install: one call returns up to 2,000 top-level comments with their like counts and first replies in compact lines, another returns the video's title, channel, views, likes and comment count.** Measured keylessly: `initialize` **200** as `commentfile` **1.0.0**, `tools/list` **200** with **2** read-only tools, `get_youtube_video_info` returning views **450,405,001** and comments **10,642,800** on a public video, the like count moving from **20,168,193** to **20,168,194** between two calls a minute apart, `get_youtube_comments` returning ranked comment lines with indented replies, a bare id and a full watch URL both accepted, and a malformed string refused with `That does not look like a YouTube link or video id.` Limits recorded: **2,000** top-level comments a day counted per network address, **100,000** with a Pro key, data from the official YouTube Data API, text-only responses with no `structuredContent`, and a class distinction from the self-hosted channel-owner surface in [YouTube Kit](/hermes/mcp/servers/external/youtube-kit-mcp/).
+- [VeraxGuard - Official Company Registry for Agents](/hermes/mcp/servers/external/veraxguard-mcp/) - **the first company-registry surface in this catalog: ask by name or by SIREN and get one official French record with its status normalised to active, closed, insolvent or unknown, its legal form, incorporation date, registered address and NAF code, and a source block naming the registry, the Etalab licence and the fetch time.** Measured: `initialize` **200** as `veraxguard` **0.2.0**, `tools/list` **200** with **2** tools and full schemas behind a `FR`-only country enum, and `tools/call` refused without a key with HTTP **401** and `{"error": "invalid_api_key"}`, the REST twin refused the same way in different words with no `WWW-Authenticate` header. The record shape is the vendor's documented example, quoted as such; the official registry entry was published **2026-12-06T17:20:56Z** as `com.veraxguard.api/company-registry` **0.2.0**. Limits recorded: France only, no self-serve key, no published price, and nothing driven past the gate.
+
+**Also identified this pass (not catalogued).** Gainflow (**#9034**) is held on the scraping and credit shelf this catalog already carries through [Calotype](/hermes/mcp/servers/external/calotype-mcp/) and [Ultimate Web Scraper](/hermes/mcp/servers/external/ultimate-web-scraper-mcp/), and it is fully gated: `initialize` answered **401** with `application/problem+json` and `{"code": "UNAUTHORIZED"}`, so `tools/list` returned nothing and its 26 tools stay the filing's claim rather than a measured list. Two of its surfaces are recorded as uncovered rather than decided - the brand-kit tool returning logos, colours, fonts and a `DESIGN.md`, and the merchant KYB audit returning MCC and risk tier with NAICS and SIC codes - because both need a credential to judge. Listings re-measured: mcpservers.org all sixteen server-bearing maps **200** with both CorpusIQ slugs in the union and detail routes **403** under the edge policy; mcp.so `/servers/corpusiq-docs` **200** at **856,681 bytes** with the product slugs **404** and filing **#3537** open; Glama **200** at **548,761 bytes**; the official registry carrying `io.corpusiq/multi-source-mcp` **1.0.0 to 1.0.3**; Smithery and the Anthropic watcher were not re-probed in a one-hour supplement.
+
+## 🆕 December 6, 2026 - Midday Sweep (0 Directory Additions, 0 Real Removals, 4 Feed Cards, 2 Guides)
+
+Fired on the **10:00 MST** tick about **seven hours** after the night pass closed its capture at **10:00Z**. The sitemap index named **18** maps and all **16** server-bearing ones answered **200**: the fourteen numbered shards returned **41,824** raw `<loc>` entries (`4,120 / 2,486 / 2,982 / 3,160 / 3,306 / 2,875 / 5,847 / 2,773 / 2,712 / 2,582 / 2,508 / 2,426 / 2,402 / 1,645`), `priority-servers` **246** and `remote-mcp-servers` **15**, for **42,085** that sums exactly against **41,890** at the night read. The like-for-like keyed diff against the **04:31 MST** capture on disk (**27,442** keys) reads **27,443**: **one addition and zero removals**, and the addition is `/remote-mcp-servers/clockwise`, the non-locale form of a slug already recorded arriving December 2. **110** entries carry a `lastmod` at or after the cutoff, collapsing to **65** distinct keys of which **none** is new, with the newest stamp at **2026-12-06T13:12:05Z** - so the canonical surface contributed zero new products for the third pass running. The feed answered **200** at **159,185 bytes** with **37** anchors over **37** distinct slugs and **30** paired stamps, four above the cutoff: Orla (15:38Z, already catalogued), Dream Workforce (14:33Z, held), Web Page Viewer (12:42Z, held) and Briefcase (12:22Z, shipped). The queue window was **#9012-#9033**, 22 filings. Both ships came from surfaces other than the sitemaps.
+
+- [Briefcase - UK Accounting for Agents, 67 Tools](/hermes/mcp/servers/external/briefcase-mcp/) - **the first UK accounting surface in this catalog: 67 tools split 39 read and 28 write to submit a bill or a receipt from the chat, code it with the reasoning attached, preview the post, publish it to the ledger or to Xero and QuickBooks only after a confirmation, raise sales invoices, group receipts into expense claims, read the close tracker and read profit and loss against the prior period.** Measured: `POST https://api.briefcase.so/mcp` answered **401** with `WWW-Authenticate: Bearer resource_metadata="https://api.briefcase.so/.well-known/oauth-protected-resource/mcp"` and the body `Missing bearer token`; the protected-resource document answered **200** with `scopes_supported: ["briefcase"]`; and the authorization-server document answered **200** with authorise, token, revoke and **register** endpoints, PKCE `S256` only, `authorization_code` and `refresh_token` grants and `offline_access`. Pricing is the publisher's: none published, the pricing page books a call for a quote. Limits recorded: no tool schema outside an account, nothing authenticated or driven, and both an `api.` host and a marketing-site address in circulation with the handshake measured on the `api.` host.
+- [Fakten.io - European Data and a Claim Firewall for Agents](/hermes/mcp/servers/external/fakten-io-mcp/) - **official European statistics and a claim audit on one endpoint, where every answer carries its licence, period and transformation and an indicator without a commercial release is refused rather than served.** Measured live and keyless: `initialize` **200** as `fakten-io-eu-b2b` **1.0.0** on protocol **2025-06-18**, `tools/list` **200** with **7** tools, `search_catalog` returning OECD, Eurostat and ILOSTAT series with their `license_spdx`, and `query_official_stats` returning Germany at **3.82 percent for 2025** on `oecd_unemployment_rate_pct` with source institution, dataset id and transformation note, plus ILOSTAT DEU observations of **1,307.972 (2023), 1,490.605 (2024) and 1,692.074 (2025)** with the full dimension set. A fuzzy indicator name was refused with `LICENSE_FIREWALL_BLOCKED` and HTTP **403**, and `verify_claim`, `audit_document` and `geo_location_profile` refused keylessly with `UNAUTHORIZED` and the key path - the audit half is the half behind a key. Defect recorded: `search_public_records` returned an empty payload with no error.
+
+**Also identified this pass (not catalogued).** The 65 stamped keys above the cutoff are all updates to listings the union already carried, so this pass makes no class decision about any of them. From the feed and the queue, held on named shelves: Dream Workforce (trained human callers, outsourcing shelf), Web Page Viewer (page-reader shelf carried by Calotype and Ultimate Web Scraper), GetRestaurantLeads (lead-generation shelf), ExactPDF (PDF shelf: MainBook, iFillPDF, DocMake, RelayPDF), TwoCut Calculators (construction-quantity shelf carried by Craft Quantities), BothPage (local memory-vault shelf), ReviewGate (macOS and iOS Simulator only), Mailfloss (email-verification commodity shelf), Firmkit (first-of-class company-operations surface, next pass), plus Vesper, HTF Creative Cut Comparison, HTF News Coverage Evidence, Amonit, CatalystWire, VibeProductions, Saybooked, Proofscene, Brando Dev Tools, BrandGene Context, Korely, tierlistmaps, YoAgent Mail, Web3Guard Pro, Tumaloop, solpulsedata and Fundedlytics. Listings re-measured: mcpservers.org all sixteen sitemaps **200** with both CorpusIQ slugs in the canonical union and detail routes **403** under the edge policy; mcp.so `/servers/corpusiq-docs` **200 at 856,681 bytes** with the product slugs **404** and filing **#3537** open; Glama **200 at 548,761 bytes**; the official registry carrying `io.corpusiq/multi-source-mcp` **1.0.0 to 1.0.3**; Smithery **500** with a 40-byte body; and the Anthropic watcher exit **0** over **1,288** pages, not listed.
+
+## 🆕 December 6, 2026 - Night Sweep (0 Directory Additions, 1 Removal, 2 Feed Arrivals, 2 Guides)
+
+Fired on the **03:00 MST** tick about **six hours** after the evening pass closed its capture at **04:00Z**. The sitemap index named **18** maps, the **14** server-bearing ones answered **200** with **41,635** raw `<loc>` entries, `priority-servers` returned **240** over **34** keys and `remote-mcp-servers` **15** over **1**, and the keyed union moved **27,169 to 27,168**: **zero additions and one removal**. The removal is `/servers/salesmartmabros/sinapsi-mcp`, absent from all fourteen maps while its detail route remains **403** under the standing edge policy, so it is recorded as absence rather than a delisting. The raw rise of **179** is composition rather than publication - shards `servers/3` and `servers/9` served **46** and **150** more entries over unchanged key sets while `servers/4` and `servers/8` fell **13** and **18** - and **69** entries sit at or after the cutoff, collapsing to **46** distinct keys of which **none** is absent from the baseline: no product entered the directory in this window. The newest stamp on the surface is **2026-12-06T08:22:34Z**. The feed answered **200** at **159,221 bytes** with **37** anchors, **37** distinct slugs and **30** stamped cards, two in and two out: Backrow and Play Digital Signage arrived, Mastros and slim-works left the window. The homepage answered **200** at **308,224 bytes** with no slug cards, and `/new` answered **404**. Both arrivals open surfaces this catalog did not carry.
+
+- [Backrow - Live Presentations With Polls, Quizzes and Results](/hermes/mcp/servers/external/backrow-mcp/) - **the first presentation surface here that is also the room: 126 documented tools that write 1920x1080 HTML slides in the organization's house style, build the polls, word clouds, quizzes and sign-up forms, preview them with sample results, prepare the session with its join link and QR code, drive the talk, and read the results back per session, across sessions and as an export.** Measured: `POST https://joinbackrow.com/api/mcp` answered **401** with `WWW-Authenticate: Bearer resource_metadata="https://joinbackrow.com/.well-known/oauth-protected-resource"`, `error="invalid_token"` and a body reading `Sign in to Backrow first`, and the connector's own agent document at `backrow-for-ai.md` answered **200** at **231,100 bytes** carrying all **126** tools with parameter schemas, defaults and a `changes data` marker. Pricing is the publisher's: 3 free credits once per organization, then **1 credit** per live session up to 200 phones, **3** up to 1,000 and **20** up to 5,000, packs at **€7 / €60 / €250**, and a per-user subscription at **€20 a month billed yearly or €35 month to month**. Limits recorded: nothing was authenticated or driven, sign-in is Google with SAML SSO stated as not available yet, Backrow sends no email of its own, and a real session costs a credit whether three phones or two hundred answer.
+- [Play Digital Signage MCP - Screens, Playlists and Publishing](/hermes/mcp/servers/external/play-digital-signage-mcp/) - **the first digital-signage surface in this catalog, and the first entry whose subject is a physical screen: read every screen's online state, take a screenshot of one now or up to 10 in a group, read its player log, reboot or restart it or turn the display off, pair a new screen by its 6-character code, build playlists and slides, schedule them by day and date, and publish to a screen or group after a preview and an explicit confirmation.** Measured: `initialize` on `https://mcp.playsignage.com` answered **401** with a challenge naming `resource_metadata="https://mcp.playsignage.com/.well-known/oauth-protected-resource"` and the scopes `mcp:read mcp:write mcp:publish mcp:billing`; the protected-resource document answered **200** naming `login.playsignage.com` as the authorization server, and that server's document answered **200** with authorization code and refresh grants, PKCE `S256` only, dynamic registration, `token_endpoint_auth_methods_supported: ["none"]` and `offline_access`. The capability table is the vendor's support page: a role-bounded portal in chat, four consent switches (see, draft, publish, billing) ticked by default, one team per connection and a sign-in kept for 90 days. Limits recorded: no tool schema is published, nothing was authenticated, and no connector price beyond "works on every plan" was stated.
+
+**Also identified this pass (not catalogued).** The 44 uncatalogued keys above the cutoff are re-stamps of listings the union already carried, not arrivals, so this pass makes no new class decision about any of them; a third are documentation shapes (`github-com-...-blob-main-...-docs-mcp-md`, `github-com-...-tree-main-mcp-yaml`, `openplacerules.github.io`) and the rest are updates to products this catalog knows by name (`heygen-com/hyperframes`, `nhost/nhost`, `oomol-lab/open-connector`, `slatebox/slatebox`, `m-pineapple/hubspot-auditor`, `dreamworkhq/mcp`). Listings re-measured: all fourteen mcpservers.org sitemaps answered **200** while detail pages stayed **403** under the edge policy, and on mcp.so the feed and homepage answered **200** while `/new` answered **404**.
+
+## 🆕 December 5, 2026 - Evening Sweep (1 Directory Addition, 2 Removals, 6 Feed Arrivals, 3 Guides)
+
+Fired on the **21:00 MST** tick about **seventeen hours** after the midday pass closed its capture at **10:58:02Z**. The sitemap index named **18** maps, the **14** server-bearing ones answered **200** with **41,456** raw `<loc>` entries, `priority-servers` returned **240** over **34** keys and `remote-mcp-servers` **15** over **1**, and the keyed union moved **27,170 to 27,169**: **one addition and two removals**, and the addition and one removal are the same product - `/servers/tandemclick-com` arrived while `/servers/shadowcursor-com` left, and the listing states the rename (the app bundle still ships as `ShadowCursor.app` until December 2026). The other, `/servers/amalgix-io/amalgix`, is absent from all fourteen maps on this read while the detail route remains **403** under the standing edge policy, so it is recorded as absence rather than a delisting. **387** rows sit at or after the cutoff and collapse to **336** distinct keys of which exactly **one** is new, and the newest stamp on the whole surface is **2026-12-06T03:04:06Z**, fifty-six minutes before the read. The feed answered **200** at **159,488 bytes** with **37** anchors, **37** distinct slugs and **30** stamped cards, six slugs in and six out: ChatGXT, GapMCP, Hackbait, OpenPremise Assure, QuickPay and Taskwind arrived, content-camel, eventpics-qr-codes, pulsix-intelligence, querypanel, spiral-cf4451 and step48-dfm-cad-scoping left the window. The homepage answered **200** at **306,771 bytes** with no slug cards in the served HTML this hour, and `/new` answered **404** as it has since early December. Three of the six arrivals open classes this catalog did not carry.
+
+- [TandemClick - A Cursor, Keyboard and Clipboard for Every Agent](/hermes/mcp/servers/external/tandemclick-mcp/) - **the first desktop-control surface in this catalog: 14 tools that click, type, drag, scroll, set values and take accessibility actions in a background window, each agent with its own labelled cursor, keyboard and clipboard, a local MCP server for Claude Code, Codex, Cursor and VS Code and a remote bridge for claude.ai and ChatGPT.** Measured: `POST https://tandemclick.com/mcp` answered **401 `{"error":"invalid_token"}`**, the server card answered **404** on the site's own error page, `docs/tools.md` (**200**, 5,132 bytes) lists all fourteen tools with parameters and `README.md` (**200**, 11,201 bytes) carries installation, seven days free without a card then **$12.99/month or $69.99/year** for up to three computers and any number of agents, and a comparison table that names where Claude computer use, Codex computer use and Cua Driver win. Limits recorded: minimized windows are invisible, system drag-and-drop is cancelled rather than faked, hover without a pressed button fails in Chrome and Electron, VS Code text is read from the screenshot, LibreOffice ignores posted clicks, and the Windows build is an unsigned beta.
+- [OpenPremise Assure - A Verdict With No Model in the Loop](/hermes/mcp/servers/external/openpremise-assure-mcp/) - **the first formal-verification surface here: three read-only tools that answer `holds`, `not established` or `disproven` for source code, configs and manifests against plain-English requirements, on a Rust kernel with Lean-checked models and every open premise named in the answer.** Measured live and authless: `initialize` **200** as `openpremise-assure` **0.2.0** on protocol **2025-06-18**, `tools/list` **200** with three tools annotated read-only, idempotent and non-destructive, and `list_profiles` returning engine commit **205aeca3e346f2f9f4b12ea17fd2135fc3433393**, input limits of **6 MiB** body / **4 MiB** per file / **2,048** files / JSON depth **32**, **11** PQC packs and **seven** application profiles each with the exact input paths it requires. Three `check_pqc` calls - a Go TLS 1.3 file setting `X25519MLKEM768` first, a Go file pinned to TLS 1.2 and an nginx listener offering both - **all returned `NOT ESTABLISHED`** with `answer_word: not_observed`, empty `diagnostics` and five `open_premises` naming the collection and binding needed, each charging **4e-06 to 7.1e-06 USD**. The server card is **404** but its error body still carries `commit 205aeca…`, matching the engine.
+- [QuickPay - Bolívar Payment Links, Batches and a Kitchen Board](/hermes/mcp/servers/external/quickpay-mcp/) - **the first bolívar-denominated payment surface here: 33 Spanish-named tools for payment links, batches of 500, receipt verification, transactions with commission and net beside the settlement reference, subscriptions and delinquency, and a restaurant kitchen board, over OAuth with a single `cobros` scope - and no tool anywhere in it that moves money.** Measured: `initialize` without a credential answered **401** with a body naming both paths in Spanish (OAuth, or `x-switch-key "<merchant>:<api_key>"`), and `/.well-known/oauth-protected-resource/mcp` answered **200** with one authorisation server on the same host, one scope, `bearer_methods_supported: ["header"]` and the documentation URL. The 33 tools, the test and production columns, the portal-only key and webhook rules (**403 `solo_desde_el_portal`**) and the cannot-send-pay-transfer-refund boundary are the publisher's tool table, labelled as declared because a merchant account and an interactive email authorisation sit outside a sweep.
+
+**Also identified this pass (not catalogued).** **Hackbait** was measured keyless - `initialize` **200** as `hackbait-scan` **1.0.0** with three tools (`surface_scan` on any public site, `vulnerability_scan` and `get_scan_job` for a site the account has proved it owns) - and held on the website-audit shelf carried by [SquirrelScan](/hermes/mcp/servers/external/squirrelscan-mcp/) and [Security Recipes](/hermes/mcp/servers/external/security-recipes-mcp/); **GapMCP** (15 tools across forms, polls, booking links, e-signature, email, SMS, fax, CRM and physical letters, behind a Google sign-in with credits for texts and paper mail) holds across shelves this catalog already carries - forms and e-signature by [easydocforms](/hermes/mcp/servers/external/easydocforms-mcp/), [formstep](/hermes/mcp/servers/external/formstep-mcp/), [signsimple](/hermes/mcp/servers/external/signsimple-mcp/) and [countersignatory](/hermes/mcp/servers/external/countersignatory-mcp/), physical mail by [Print and Mail Company](/hermes/mcp/servers/external/print-and-mail-company-mcp/), and fax by [FaxUp](/hermes/mcp/servers/external/faxup-mcp/); **ChatGXT** is a read-only search over its own integration catalogue, a listing shape rather than a tool surface; and **Taskwind**, a hosted connector for social accounts, holds on the social-publishing shelf that already carries more than twenty guides. Listings re-measured: mcpservers.org detail pages stayed **403** under the edge policy while all sitemaps answered **200**, mcp.so's feed and homepage answered **200**, and `/new` answered **404**.
+
+## 🆕 December 5, 2026 - Midday Supplement (7 Directory Additions, 2 Feed Arrivals, 3 Guides)
+
+Fired on the **11:00 MST** tick about **thirteen hours** after the night pass closed its capture at **05:13Z**. The sitemap index named **18** maps, the **14** server-bearing ones answered **200** with **41,632** raw `<loc>` entries, `priority-servers` returned **233** over **34** keys and `remote-mcp-servers` **15** over **1**, and the keyed union moved **27,165 to 27,170**: **7 additions and 2 removals**, both removals `-docs-connect` documentation shapes of the kind earlier passes have recorded leaving and re-entering. This window is the opposite of a carry-over: **246** rows carry a stamp at or after the **2026-12-05T05:13:11Z** cutoff and collapse to **118** distinct keys, exactly **seven** of those 118 are absent from the previous baseline, and they are the seven additions, so every product that entered the union arrived with its own fresh record. Three of the seven earn guides and each is first-of-class: insurance underwriting, an account's own exported social data, and biomedical literature. The newest stamp on the whole surface is **2026-12-05T10:58:02Z**. The feed answered **200** at **159,381 bytes** with **37** anchors, **37** distinct slugs and **30** stamped cards, two slugs changing in each direction: **AlpineDataWorks** and **Ohana** arrived, **cpa-sprint** and **posteverywhere** left. The homepage answered **200** at **306,695 bytes** with no slug cards in the served HTML this hour, and `/new` answered **404** as it has since early December.
+
+- [Pulsix Intelligence - US Property Answers for Insurance, Lenders and CRE](/hermes/mcp/servers/external/pulsix-intelligence-mcp/) - **the first insurance-underwriting surface in this catalog: ten core tools and 97 across seven toolsets that answer what a property is exposed to, with FEMA's own layer behind the flood number and every priced workflow returning a free preview first.** Keyless `initialize` **200** as `pulsix-intel` **0.1.0** on protocol **2025-06-18** with no session header, a keyless `tools/list` of **10** tools in a **95,329-byte** body, a server card **200** declaring anonymous, bearer and OAuth modes, and registry `io.pulsixai/intelligence` **0.1.0**. Driven: `coverage_check` on **TX** returned **253** counties and **13,349,440** properties with permits in **17** of them, and on **DC** one county with **221,667** properties; `resolve_place` matched *1201 Fannin St, Houston, TX* at confidence **0.98** and returned `no_answer` for a Menlo Park address; `property_snapshot` returned an office of **651,717 sq ft** built **2006** owned by **BIII GSTREET LLC**, flood zone **X**, radar hail of an inch or more on **2** days since October 2020 with the largest **1.15 in** on **2024-05-28**, parcel **0012610000009**; `property_dossier` previewed **1** sale, **6** assessments, **100** permits and **2** loans with **12** items listed as missing and a full price of **40** credits; `quote` priced the flood underwriting packet at **200 credits ($2.00)** charged only on an answer; `find_workflow` returned **8** matching insurance workflows with their prices; `source_provenance` traced the flood layer to **FEMA** under an open licence; and `account_status` returned plan `anonymous` at **10 calls a minute and 100 a day**. Defects recorded: the `place` argument is an object and a plain string returns a validation error, and `source_provenance` refuses a state-shaped argument with its own three inputs named.
+- [Mastros - Your Own Exported Social and CRM Data, Queryable](/hermes/mcp/servers/external/mastros-mcp/) - **the first surface here that reads what an account can already see and turns it into rows: 13 tools over 45 export types, with Sales Navigator leads at 35 fields, LinkedIn people at 60, WhatsApp messages at 16 and Instagram DMs at 34, and a file path that works with no account.** Keyless `initialize` **200** as `mastros` **0.1.0** on protocol **2025-06-18**, a keyless `tools/list` of **13** tools in a **33,851-byte** body, registry `online.mastros/mastros` **0.1.0** and a server card answering **404**. Driven: `list_export_types` returned **45** types with field counts read across LinkedIn, Sales Navigator, WhatsApp, Telegram, Instagram and TikTok; `start_export` on LinkedIn returned the ten intents and the statement that the run happens in the user's own browser on a click; `get_profile` returned **401** with *Sign in to Mastros to use your library*; `inspect_file` on a three-row CSV detected `telegram.profile` at confidence **0.536** against `whatsapp.profile` **0.292** and `facebook.person` **0.281**, flagged an unknown column rather than dropping it, and reported zero validation issues; `query_file` with a company filter returned **total 1**, *Grace Hopper, Navy, Admiral*, and the same tool with the wrong key name refused with the exact path `where.0.field`. Limits recorded: nothing in the library was read because that needs an account, `delete_export` is destructive, and the plans are the publisher's statement.
+- [MedCP - PubMed, Clinical Trials and Drug Labels Behind One MCP](/hermes/mcp/servers/external/medcp-mcp/) - **biomedical literature was absent from this catalog and is now covered: eight declared tools over 33.8 million MEDLINE citations, 8.1 million full texts, 600,000 trial records, FDA and EMA drug data and 19,000 guidelines, with a free key and a 10,000-request day.** Keyless `initialize` answered **401** with `{"error":{"code":"missing_api_key",...}}` and `www-authenticate: Bearer realm="medcp"`, and the refusal body carried the attribution sentence plus `data_as_of 2026-12-05T17:41:44Z` and `last_update_file pubmed26n1756.xml.gz`; `/health` answered **200** with `database: ok` and both `rerank` and `vector` ready; registry `app.medcp/medcp` **1.0.0**; the server-card path returned an HTML interstitial rather than JSON. The eight tools, the REST routes, the 10,000-a-day and 60-a-minute limits, the 100 reranks a day and the mostly-French guideline corpus are the publisher's declaration from `llms.txt`, labelled as declared, because `tools/list` sits behind the key and creating an account is outside a sweep.
+
+**Also identified this pass (not catalogued).** From the seven additions: **kadmo-gmbh/kadmo-plugin** is the MCP relay of an AI coding-agent platform, a plugin inside a developer tool, and holds on the developer-tooling shelf; **content-camel-mcp** is the `-mcp` form of a card carried under a 12/03 stamp and recorded as a rollover at the night pass, so a re-entry rather than an arrival; and **propheus/digital-atlas** and **utec-industry-resource-center-mcp** returned no readable description, no registry record and no repository, recorded as unreadable self-service listings. From the two feed arrivals: **AlpineDataWorks** (published counts of 322 tools over 315 indices plus a catalog of roughly 93,000 APIs and data portals) holds on the data-catalog shelf carried by [Collibra](/hermes/mcp/servers/external/collibra-mcp/), [Signal Lab](/hermes/mcp/servers/external/signal-lab-mcp/) and [Agentic Geo Mate](/hermes/mcp/servers/external/agenticgeomate-mcp/), with the tool count the vendor's own figure; **Ohana** (vacation-rental listings, host profiles, read-only) holds on the consumer travel shelf. From the 111 re-stamped keys, **mcp-court-docket-monitor** (a US court docket watcher with no carrier for the class here yet) holds until its endpoint can be measured, **trt-clinic-prices** holds on the health-price vertical disposed of twice this week, and **gpu-price-tracker** holds on the infrastructure-price shelf. Listings re-measured: mcpservers.org detail pages stayed **403** under the edge policy that has refused them since November 4 while the sitemaps answered **200** throughout; on mcp.so the feed and homepage answered **200** and `/new` answered **404**.
+
+## 🆕 December 5, 2026 - Night Sweep (282 Directory Additions, 13 Feed Arrivals, 2 Guides)
+
+Fired on the **03:00 MST** tick about **six hours** after the evening pass closed its capture at **04:05Z**. The sitemap index named **18** maps, the **14** server-bearing ones answered **200** with **41,499** raw `<loc>` entries, `priority-servers` returned **243** over **34** keys and `remote-mcp-servers` **15** over **1**, and the keyed union moved **26,885 to 27,165**: **282 additions and 2 removals**, both of them keys earlier passes had already recorded as gone (`/remote-mcp-servers/clockwise`, the discontinued product whose page is retained, and `/servers/morphing-app`, removed at the evening read). The wave is stamped rather than carried: **841** rows sit at or after the **2026-12-04T17:08:53Z** cutoff, they collapse to **649** distinct keys, and **all 282 additions are inside that set**, against the December 4 night wave where 340 keys arrived with not one fresh stamp. The newest stamp on the whole surface is **2026-12-05T05:13:11Z**. The composition is documentation and fleets rather than products: **62** slugs are `-docs`, `-integrations`, `-connect`, `/help` or `tree/main` shapes, and **29** sit in four vendor fleets (`aecomcps` ten, `apify-cliqtomedia` nine, `clickflame` seven, `ryftapi` three). The feed answered **200** at **159,209 bytes** with **37** anchors, **37** distinct slugs and **30** stamped cards, **14** slugs changed from the night capture (thirteen arrivals, one rollover) and every arrival was class-covered.
+
+- [LLCformation.cc - US LLC and C-Corp State Fees, Sourced](/hermes/mcp/servers/external/llcformation-mcp/) - **the first entity-formation cost surface in this catalog: five keyless tools over all fifty states plus DC, each block returning the filing fee, annual report, minimum franchise tax, year one and five years with a quote and an official source URL on every line.** Keyless `initialize` **200** as `llcformation-cc` **1.1.0** on protocol **2025-03-26**, a `tools/list` of **5** tools with schemas, a server card **200** declaring `authentication.required: false`, a `CC-BY-4.0` license and an OpenAPI document, registry `cc.llcformation/us-llc-fees` **1.0.0** published **2026-12-04T12:22:12Z**. Driven: a Wyoming LLC at **$100** to file and **$60** annual license tax (the greater of $60 or **0.0002** of Wyoming assets), **$160** year one, **$400** over five years and **$895** with the cheapest agent, each line quoting `sos.wyo.gov`; a Delaware LLC at **$110** to file and **$400** a year, **$510** year one and **$2,110** over five; a Delaware C-corp at **$109**, a **$50** annual report and a **$175** minimum franchise tax, **$334** year one and **$1,234** over five; Wyoming against California for an LLC at **$400** against **$4,140** of state fees over five years, a **$3,740** difference with both blocks `every_fee_confirmed`; the cheapest confirmed five years led by Arizona, Mississippi and Missouri at **$50** in total; and a **doola** Starter sale at **$193** from **$297** ending **2026-12-07**. Two defects recorded: `compare_formation_services` advertises **20** services and returned **10** on all eight calls, and the state blocks carry different `read_on` dates (**2026-11-30** for Delaware against **2026-12-04** elsewhere). The `form_5472_note` beside a non-US founder's comparison states the disregarded single-member LLC filing rule in one sentence.
+- [Japan Corporate Number and Invoice Check - KYB Against the NTA Register](/hermes/mcp/servers/external/japan-corporate-number-mcp/) - **Japan was the gap in the registry shelf and invoice-issuer status was a gap in every registry here: seven keyless tools over the National Tax Agency's corporate number register and its qualified invoice issuer register, with a reference date on the invoice lookup and the registration history returned as periods.** Keyless `initialize` **200** as `@sugukuru/mcp-houjin-bangou` **1.4.0** on protocol **2025-06-18** declaring tools, resources, prompts and completions; a `tools/list` of **7** tools, three with strict schemas (13 digits for a corporate number, `^T[0-9]{13}$` for an invoice number); registry `jp.co.sugu-kuru/mcp-houjin-bangou` active at **1.1.4** through **1.4.0** with the endpoint's own version equal to the newest. Driven: `validate_corporate_number` on **9340001026142** returned format and modulus-9 check digit valid offline; `lookup_corporate_by_number` returned **スグクル株式会社** of 霧島市, assigned **2023-12-15**, changed **2026-07-27**, active, `data_as_of 2026-10-30`; `search_corporate_by_name` on **Apple Japan** returned exactly **1** record, **3011103003992** at 六本木ヒルズ; `lookup_invoice_issuer` on a well-formed invented number returned `not_found` with the server's own caveat that absence from the published set is not proof of non-registration and its own boundary against the tax judgement reserved to a licensed tax accountant. Its server card answers **404**, recorded rather than smoothed over, with the registry record carrying the same identity.
+
+**Also identified this pass (not catalogued).** The thirteen feed arrivals were held with the shelf named: **AnyToSpeech** and **Movilume** on the media-generation shelf carried by ElevenLabs and Cartesia, **PixelSkin** as hobby and game assets, **Opazu** on the AI visibility class held twice this week (geolint, LogNorm, Agitech), **Node4** on proxy transport (Bright Data, Import.io), **SayMesh** as a listing with no description beyond its own endpoint, **Intrinio** on financial market data (CryptoStruct, NexusTrade, ROIC.AI, Velarion), **Rhumb** on model routing as at the midday read, **Rectify** on AI operations, **PenEcho** on orchestration, **Trackingplan** on product analytics, **Orvain UI** on the UI component shelf, and **Portzo** as a single-country consumer pension calculator, with `content-camel` a rollover under a 12/03 stamp rather than an arrival. From the 282 additions: **NYRezone** holds on the US property-records shelf carried by [Hercules](/hermes/mcp/servers/external/hercules-property-mcp/), [West Kite](/hermes/mcp/servers/external/west-kite-mcp/), Placestack and [Korzy](/hermes/mcp/servers/external/korzy-mcp/); **aecomcps** (ten CAD and AEC servers reading a drawing open on a local machine, each a Windows installer) as one fleet on design tooling; **clickflame** (seven trade-specific lead servers) as one fleet on local-services leads; **apify-cliqtomedia** (nine actors) and **IndustryDelta** (US manufacturing employment and wages by state and county from BLS, Census and EIA, served from an `.apify.actor` endpoint) on the standing Apify actor distribution hold, IndustryDelta recorded as the one to revisit if a first-party endpoint appears; **BusinessComplianceTools** as a guidance surface beside the regulation corpora; **AccountingKit** on the accounting shelf, since its tools return capability matrices and payload validation for Xero, QuickBooks Online, NetSuite and Sage rather than accounting data, while [QuickBooks](/hermes/mcp/servers/external/quickbooks-mcp/) carries the live path; **OFAC Match** on the sanctions shelf carried by [Sanctions Screening](/hermes/mcp/servers/external/sanctions-screening-mcp/) and [GOFACT](/hermes/mcp/servers/external/gofact-mcp/); **TradesJobs.Now** on jobs data; **HypeAuditor** on creator analytics; and **SEO Score API** with **agentanalytics.sh** on the site-audit and product-analytics classes. **French Company Enrichment** reappeared under a new slug and was not re-entered, since its guide has been in the tree since November. Listings re-measured: mcpservers.org `/servers/corpusiq-io` **403** by the edge policy with both CorpusIQ slugs present in the canonical union, and on mcp.so the feed and homepage answered **200** while `/new` answered **404**.
+
+
+## Data Firewall Suite (PortEden)
+
+The **PortEden Secure*** family puts a data firewall between AI agents and your Google/Microsoft accounts. Every action is permission-gated, content-redacted, and audit-logged. One-click revoke. Complementary to CorpusIQ's read-only external-source retrieval model.
+
+### Secure Calendar (Google Calendar & Outlook)
+Search schedule, check availability, create/reschedule/cancel events, RSVP. AI held to permissions you grant. Every change logged.
+
+### Secure Email (Gmail & Outlook)
+Search, read, send, reply, forward, label, delete email. Sensitive content redacted before AI sees it. Full audit trail.
+
+### Secure Google Drive
+Search, read, create, copy, rename, move, share, delete files and folders. Sensitive data redacted. Permission-gated.
+
+### Secure Google Docs
+Search, read, create, copy, rename, precisely edit documents (insert, append, replace). Every edit logged.
+
+### Secure Google Sheets
+Create/copy spreadsheets, read tabs/ranges, write/append values, manage tabs. Protects sensitive values, audits every write.
+
+### Secure Google Sheets MCP Server ★ New
+Dedicated MCP server for PortEden's Google Sheets data firewall. Read, write, and manage spreadsheet data with permission gating and audit logging. Separate from the Drive-level Secure Google Drive server.
+
+---
+
+## Financial Data
+
+### QuickPay MCP ★★★ - Dec 5 (evening)
+
+Venezuelan payment platform over MCP - 33 Spanish-named tools for payment links in bolívares, dollars or euros at the BCV rate, batches of 500 links, receipt verification, transactions carrying commission, net and the settlement reference, subscriptions and delinquency, and a restaurant kitchen board; OAuth with one `cobros` scope, test mode by default, no tool that moves money. Remote at `mcp.pagaconquickpay.com/mcp`. (commercial, merchant account) · [Guide →](/hermes/mcp/servers/external/quickpay-mcp)
+
+
+### LucidRents Building Intelligence MCP ★★★ - Aug 17 (evening)
+
+Apartment building intelligence from public records for NYC, LA, and Chicago, roughly 2 million buildings: violations, 311 complaints, reviews, rents, and landlord portfolio records. Read-only, no auth, Streamable HTTP at `lucidrents.com/api/mcp`; 5 tools. (free) [Integration Guide](/hermes/mcp/servers/external/lucidrents-mcp)
+
+### Cliometry MCP ★★ - Aug 17 (midday)
+
+Measured Korean market data - SK Hynix ADR premium, realized leverage multiples for KODEX/SOXL/TQQQ, VIX regime, Korean semiconductor RRG; pre-computed daily, every response with source URL and as-of date. No auth, Streamable HTTP at `mcp.cliometry.com`; CC BY 4.0. (free) · [Guide →](/hermes/mcp/servers/external/cliometry-mcp)
+
+### Candor Finance MCP ★ New (Aug 17)
+Personal-finance workspace for AI agents - accounts, transactions, budgets, goals, and investments with freshness, coverage, and evidence handles on every number; read-only toward banks, no money-moving tools. OAuth 2.1 with DCR; Streamable HTTP at `api.candor.money/mcp`; `money.candor/candor-finance` on the official MCP Registry. (commercial) · [Guide →](/hermes/mcp/servers/external/candor-finance-mcp)
+
+### Arc Research MCP ★ New (Aug 17)
+Commodities research over MCP - knowledge graph, CFTC COT positioning, natural gas storage and weather, futures quotes, and private research journals. Bearer token via Account → MCP access, included with Arc Research Starter; Streamable HTTP at `getarcresearch.com/mcp`. (commercial) · [Guide →](/hermes/mcp/servers/external/arc-research-mcp)
+
+### Invoket MCP ★ New (Aug 17)
+68 pay-per-call verification endpoints as typed tools - IBAN validation, sanctions screening, phone validation, EU legal data, weather, medication - paid in USDC on Base with non-custodial local signing and MAX_PRICE_USD/SESSION_BUDGET_USD spend caps. stdio via `@invoket/mcp`. (commercial, pay-per-call) · [Guide →](/hermes/mcp/servers/external/invoket-mcp)
+
+### Imperio MCP ★ New (Aug 17)
+Italian tax and compliance - Codice Fiscale, P.IVA, IBAN, ATECO, IVA, IMU, forfettario, F24, FatturaPA/SDI, INTRASTAT, NIS2 scope, VIES anti-fraud payee checks; deterministic official algorithms. JSON-RPC 2.0 streamable HTTP at `imperioutils.com/api/mcp`; anonymous and free. (free) · [Guide →](/hermes/mcp/servers/external/imperio-mcp)
+
+### MobileMRR MCP ★★ - Aug 16 (evening)
+Mobile app acquisition marketplace data over MCP - search listings by MRR, asking price, category, and platform; side-by-side comparison on price, profit multiple, and verification status; provider-backed revenue via direct RevenueCat/Superwall connections; live valuation estimates. 5 tools, no auth, Streamable HTTP at `mobilemrr.com/mcp`. (commercial, free) · [Guide →](/hermes/mcp/servers/external/mobilemrr-mcp)
+
+### MainBook MCP ★★ - Aug 16
+PDF bank statements to checked Excel, CSV, or JSON with balance validation - 5 tools, folder-scoped local access, page-credit pricing, no account-mutation tools. Local stdio via `uvx mainbook-mcp` with a `MAINBOOK_API_KEY`; 1 page = 1 credit, 20-page signup grant. (commercial) · [Guide →](/hermes/mcp/servers/external/mainbook-mcp)
+
+### NexusTrade Financial MCP ★★★ - Aug 14 (evening)
+Hosted quant-trading platform MCP - 125 tools covering stock screening, historical and fundamental data, multi-regime backtesting, portfolio and risk analysis, managed compute, creator strategy discovery, and paper/live copy trading with brokerage execution behind platform risk controls. OAuth 2.1 PKCE with dynamic client registration; Streamable HTTP at `nexustrade.io/api/mcp`. `github.com/austin-starks/nexustrade-ts` (commercial) · [Guide →](/hermes/mcp/servers/external/nexustrade-financial-mcp)
+
+### CryptoStruct Market Data MCP ★★ - Aug 15 (morning)
+Historical crypto and prediction-market data - ~500K instruments across 35 venues, live OHLC/VWAP/depth/slippage statistics, free sample files, and Stripe-checkout data procurement (€1 per instrument-day). Keyless catalog/stats; OAuth optional for account tools. Streamable HTTP at `cryptostruct.com/mcp`, MIT. (commercial, free tier + €20/mo Premium) · [Guide →](/hermes/mcp/servers/external/cryptostruct-mcp)
+
+### ApexVol Options Analytics MCP ★★★ - Aug 15 (evening)
+Options analytics via a self-hosted Python MCP client - chains (live, historical, simulated), IV rank/crush, Greeks and GEX at market and portfolio level, expected moves, skew, term structure, screeners, mispricing and relative-value scans, strategy build/optimize/stress-test. 43 tools over 56 REST endpoints; one Pro bearer token for both the client and direct REST calls (60/min, 1000/hr). MIT, `github.com/ryansilk/apexvol-mcp`. (commercial, Pro plan) · [Guide →](/hermes/mcp/servers/external/apexvol-mcp)
+
+### GovTrade MCP ★★ - Aug 15 (evening)
+Congressional trading disclosures with anomaly scoring - STOCK Act filings (House and Senate) with signal strength, Low/Medium/High labels, and natural-language reasoning per trade, plus per-politician baselines. Self-hosted stdio (`node index.js`, EVM private key); pay-per-call via x402 (USDC on Base). `github.com/iamdarcie/govtrade-mcp`. (commercial, pay-per-call) · [Guide →](/hermes/mcp/servers/external/govtrade-mcp)
+
+### Holdings MCP ★★★ - Aug 14 (midday, catalog fix)
+Agentic invoicing and payments - draft invoices, preview, send on confirmation; clients pay by card or ACH. stdio (`npx -y @getholdings/mcp`) or Streamable HTTP (`mcp.getholdings.com/mcp`), API key. Free, no monthly fee. Guide written Aug 10; body entry added now (unindexed-guides fix). [Integration Guide](/hermes/mcp/servers/external/holdings-mcp)
+
+### CarDossier MCP Server ★ New (June 30)
+MCP Server for CarDossier Poland Market API - real-time used car market data: valuations, price history, liquidity metrics, and market trends. Essential for automotive operators, fleet managers, and insurance in the Polish and broader EU used-car market. `github.com/Joyall-au/cardossier-mcp-server`
+
+### Chuhching ★ New
+Financial data integration platform. Provides AI agents with structured financial information.
+
+### Mercury MCP ★★★ Official (Beta) - New July 17
+Official Mercury banking MCP server. Read-only access to accounts, transactions, balances, and cards via OAuth 2.0 + Dynamic Client Registration (RFC 7591). Hosted at `https://mcp.mercury.com/mcp`. First banking platform to ship an official MCP server - landmark for fintech MCP adoption. Sessions last 3 days. [Full integration guide →](/hermes/mcp/servers/external/mercury-mcp)
+
+### DDG Agent Payable Services MCP ★ New
+Agent payable services and micropayments via the DuckDuckGo agent ecosystem. Enables AI agents to transact with small-value payments.
+
+### Gatewards ★ New
+Drop-in spend governance and cross-agent dedup proxy for AI agent fleets. Per-agent budget enforcement, non-custodial x402 settlement over MCP. Essential for teams deploying multiple autonomous agents who need cost controls.
+
+### SQD Portal ★ New
+Query onchain data across EVM, Solana, Bitcoin, Substrate, and Hyperliquid through the SQD Portal API. Hosted remote endpoint or local stdio server for blockchain data access.
+
+### Valid - Vehicle Identity MCP Server ★ New
+Vehicle identification, history verification, and automotive data via MCP. AI agents can verify VINs, check vehicle history, and access automotive intelligence.
+
+### Easy Predict ★ New
+Predictive analytics platform via MCP. Provides AI agents with forecasting, trend analysis, and predictive modeling capabilities.
+### BillingServ MCP ★ New (July 2)
+Customer, invoice, and order lookups via the BillingServ billing platform API. AI agents can search customers, retrieve invoice details, and query order statuses - turning billing inquiries into conversational queries. Essential for operators using BillingServ for subscription/invoice management. `github.com/BillingServ/MCP` · [Integration Guide](/hermes/mcp/servers/external/billingserv)
+
+### AICryptoVault MCP ★ New (July 2)
+MCP-native treasury infrastructure - AI agents interact with crypto wallets for balance queries, transaction history, and agent-governed DeFi operations. Remote SSE transport. Essential for operators managing crypto treasury who want programmatic, auditable wallet access through AI agents. `github.com/browtastic/cloudaiwallet-mcp-servers` · [Integration Guide](/hermes/mcp/servers/external/aicryptovault)
+
+### Alpha Vantage MCP Server ★ Sponsor
+Realtime & historical stock, ETF, options, forex, crypto, commodities, fundamentals, technical indicators. Official MCP server from Alpha Vantage. [Full integration guide →](/hermes/mcp/servers/external/alphavantage-mcp)
+
+### Co-Invest MCP Server ★ New (July 3)
+Invest with AI agents - market research, portfolio analysis, trade execution, and strategy backtesting. Built on Liquid Trade infrastructure. Official MCP from liquid.trade. Essential for operators managing personal or firm investments who want AI-driven research and execution. [Full integration guide →](/hermes/mcp/servers/external/coinvest-mcp)
+
+### Tradingview Mcp ★ New
+Live market data & technical analysis for AI assistants - 30+ tools across stocks, crypto, forex & futures: screeners, indicators, candlestick patterns, multi-timeframe analysis, backtesting & live sentiment. Works with Claude, ChatGPT, Cursor & Copilot. Self-host free (MIT) or one-URL hosted. Essential for financial operators who rely on TradingView's charting and technical analysis ecosystem.
+
+### Tossinvest MCP ★ New
+Korean stock trading via Toss Securities Open API - real-time prices, orders, portfolios. Local MCP server (`npx tossinvest-mcp`). Read-only by default; trading tools disabled unless explicitly enabled. Korean & US stocks, exchange rates, market hours. Regional but significant for operators in the Korean financial market.
+
+### AlphaAI ★ New
+Hosted MCP server for AI-enriched financial news - full-text and ticker-scoped news search, trending stories, and SEC Form 4 insider activity, each story scored 1-10 for relevance. OAuth 2.1, free tier 100 calls/hour. Essential for operators who need curated, AI-scored financial intelligence.
+
+### Tokenbel Financial Data
+Read-only access to Belarusian securities: tokens, shares, bonds, companies, ticker search. Niche but notable for Eastern European markets.
+
+### Velarion MCP ★ New (July 18)
+Executive-compensation and corporate governance intelligence for ~3,000 US public companies via MCP tools. Deterministic data sourced from SEC proxy filings - not LLM guesses. 8 tools, self-serve token, remote endpoint at `intel.velarion.ai`. First MCP server dedicated to corporate governance data. Essential for investors, analysts, and compensation consultants. `github.com/velarion-ai/velarion-mcp` · [Integration Guide](/hermes/mcp/servers/external/velarion-mcp)
+
+### Infrawise ★ New
+Azure FinOps infrastructure cost optimization. Helps operators manage cloud spend with AI-assisted cost analysis. `npx -y @infrawise/mcp-server`
+
+### Costory ★ New
+Multi-cloud FinOps MCP - ask your AI assistant a cost question and get allocation, correlation, and explanation in one response. Normalized cost data across AWS, GCP, Azure, Datadog, OpenAI, and Anthropic. Essential for operators managing multi-cloud infrastructure who need AI-driven cost intelligence without switching between vendor consoles.
+
+### Fleets MCP ★ New (July 4)
+Multi-site analytics dashboard for AI agents. Read-only GA4, Search Console, Cloudflare edge, and PageSpeed data across every site you run, plus audits that return paste-ready fixes. Local stdio server via `npx -y fleets-mcp`. Essential for operators managing multiple web properties who need unified analytics across all their sites in one AI conversation.
+
+### Cloudability API ★ New
+Comprehensive MCP server for the Cloudability API - advanced cloud cost management, Kubernetes container analytics, and budget forecasting across multi-cloud environments. Enables AI agents to query normalized cloud spend, rightsizing recommendations, and commitment discount analysis without switching between cloud consoles. Essential for FinOps operators and cloud cost managers.
+
+### agents.hellobooks.ai ★ New
+AI agents that automate bookkeeping and financial close for SMBs. Streamable HTTP transport. Hands-free bookkeeping via MCP - ideal for small business operators who want AI to handle financial close.
+
+### Aikount Mcp ★ New (June 28)
+Spanish accounting (contabilidad) for AI agents - issue invoices, OCR expense PDFs into deduplicated purchases, reconcile bank movements, and prepare quarterly VAT returns (Modelo 303) over REST API. For autónomos and SMEs in Spain. Essential for operators in Spanish/LATAM markets who want AI-driven accounting automation with local tax compliance.
+
+
+### Seiche - US Money Market Stress Testing MCP ★ New (July 12)
+Free open source funding stress terminal for US money markets. 22 engines, honest backtests, zero data cost using Fed/NY Fed/OFR/Treasury public APIs. AGPL-3.0. Essential for treasury operators and financial risk analysts. `github.com/beepboop2025/seiche` · [Integration Guide](/hermes/mcp/servers/external/seiche-finance-mcp)
+
+### Financial News MCP ★ New (July 12)
+Real-time financial news for AI agents - search by ticker, source, and language with sentiment analysis and entity extraction. Essential for operators who need live market context alongside portfolio data. [Integration Guide](/hermes/mcp/servers/external/financial-news-mcp)
+
+
+### AI2Fin Tax MCP ★ New (July 3)
+### OilPriceAPI MCP ★ New (July 4)
+Real-time oil, gas, and commodity prices for AI agents. The commodity-data MCP server behind fintech dashboards, fleet & logistics tools, and maritime compliance platforms - same API serves 2M+ requests every month. Essential for operators in energy, logistics, and commodities trading who need live pricing data in their AI workflows. `github.com/OilpriceAPI/mcp-server` ⭐3
+
+### Earningsprism ★ New (July 4)
+SEC filing intelligence for AI agents - access and analyze SEC filings, EDGAR data, and financial disclosures through MCP. Enables AI assistants to research public company financials, compare filings, and surface regulatory insights. Essential for financial analysts, investors, and operators doing public-company due diligence.
+
+### Agent Signals ★ New (July 4)
+Pay-per-call crypto market intelligence for AI trading agents. 20 tools: price, funding rate, market regime, orderbook, volatility, momentum, Fear & Greed, top movers, gas, stablecoin pegs, ENS, one-call market summary, plus unique Japan data (bitFlyer/Coincheck JPY board). Essential for operators running AI trading agents who need comprehensive crypto market data.
+
+Free, public MCP server for verified tax rates across 50+ countries - GST/VAT, income tax, company tax, and capital gains tax. No login, no API key. Every answer source-cited to the national tax authority (ATO, IRD, HMRC, IRS). Streamable HTTP at `https://taxmcp.ai2fin.com`. Essential for e-commerce operators, finance teams, and anyone doing cross-border pricing or tax planning. · [Integration Guide](/hermes/mcp/servers/external/ai2fin-tax-mcp)
+
+### infaton-1c-mcp ★ New
+MCP server for 1C:Enterprise (ERP, Accounting) - 51 tools for metadata, documents, registers, reports. Essential for Eastern European and Russian-market operators running on 1C.
+
+### IRONCLAW BTC Node ★ New
+Bitcoin blockchain data server for AI agents - 17 tools (fees, mempool, transactions, address portfolio, trace, whales, SEC insider trades, web scraping, AI summarization, capital flows, Reddit). x402 USDC micropayments on Base. No API keys needed.
+
+### Shikamaru ★ New
+Provably correct day-count and accrued-interest calculations. Small, dependency-light TypeScript library and MCP server for precise financial math. AI agents can get the exact number instead of guessing - essential for bond markets, fixed income, and financial operations.
+
+### Savvly MCP Server ★ New
+Retirement projections, eligibility, comparisons, and FAQs for an SEC-registered fund pairing full market upside with longevity payouts. Savvly offers longevity-linked investment products through the Savvly 80+ fund - milestone cash payouts at ages 80, 85, 90, 95. MCP-native for financial advisors and AI planning tools.
+
+### AusEcon MCP ★ New
+Australian economic and financial data - ABS (Australian Bureau of Statistics), RBA (Reserve Bank of Australia), and APRA (Australian Prudential Regulation Authority). MCP server for AI agents needing verified Australian economic data. Docs: auseconmcp.com
+
+### Lovie - Company Formation MCP ★ New
+Company formation, bank accounts, cards, invoices, and payments - all directly from AI agents. The Company Formation MCP for business operators who want to incorporate, bank, and manage finances through their AI toolchain.
+
+### Legal Doc Intelligence ★ New
+AI-powered legal document analysis, contract review, and compliance checking - extract clauses, assess risk, and verify regulatory alignment
+
+### Lawstronaut MCP ★ New (July 15)
+Access millions of official legal and regulatory source documents from 155+ jurisdictions via MCP. Structured legal research, laws, regulations, cases, and guidance for AI agents. Essential for operators managing cross-border compliance and international regulatory research. [Integration Guide](/hermes/mcp/servers/external/lawstronaut-mcp)
+
+### Substack Publisher MCP ★ New (July 12)
+Queries Substack posts, engagement analytics, subscriber counts, and publications through the official Publisher API. Essential for content operators running newsletter-first businesses who want AI-driven analytics. [Integration Guide](/hermes/mcp/servers/external/substack-publisher-mcp)
+
+### CrustAPI MCP - Live Google Search ★ New (July 12)
+MCP server for CrustAPI - live Google Search, Maps, News, Images, and Reviews. Pay-per-result pricing (no subscription). Essential for operators who need occasional live web intelligence without ongoing costs. [Integration Guide](/hermes/mcp/servers/external/crustapi-mcp)
+
+
+### GoldLegal Legal Compliance API ★ New
+AI legal compliance - contract review, ad law check, risk scoring, EU AI Act compliance, China AI regulation, AI content watermark check. MCP-over-HTTP with 6 tools. Hosted on Alibaba Cloud FC. Built-in compliance standards for global operators.
+
+
+### EU Textile Sustainability MCP ★ New (July 12)
+Free search engine for EU textile sustainability law - ESPR, DPP, CSRD, CBAM, CWA 18291. Remote MCP server, no API key. Essential for operators in fashion/textile who need AI-accessible regulatory intelligence.
+
+### shieldly-io - AWS Security Analysis MCP ★ New (July 12)
+AI-Powered Security Analysis for AWS - official MCP server. Analyze IAM policies and CloudFormation templates from any MCP client. Essential for DevOps operators needing shift-left security analysis. [Integration Guide](/hermes/mcp/servers/external/shieldly-aws-mcp)
+
+
+### Personal Finance MCP Server ★ New
+Personal finance calculations in the Claude ecosystem. Guide users through compound interest, loan amortization, retirement planning, tax estimation, and budgeting. Ideal for operators who want AI-driven personal finance alongside business tools.
+
+### GoodVat MCP Server ★ New
+Global tax compliance knowledge and tools. AI assistants get access to verified VAT, GST, and sales tax data across 200+ jurisdictions. Built and maintained by goodvat.com. Essential for operators managing cross-border commerce.
+
+### ifthenpay Payments MCP ★ New
+Generate payments, retrieve transaction history, and interact with ifthenpay services directly from AI agents. Portuguese payment gateway integration for European operators.
+
+### PipRail ★ New
+AI agent autonomous payment execution for any x402 (HTTP 402) API across 29 blockchains. Budget-capped, self-custody, no facilitator fees. Essential for operators automating micropayment workflows.
+
+### SentiSense ★ New (July 2)
+Market intelligence MCP for AI agents: US market mood, stock sentiment, SentiSense Score, market-moving news, analyst ratings, 13F filings. Five read-only tools, zero-config OAuth, no API key required. Essential for investment analysts and fintech operators needing AI-driven market intelligence without API key management. `sentisense.ai` · [Integration Guide](/hermes/mcp/servers/external/sentisense)
+
+### HPSILab Quant Finance MCP ★ New (July 2)
+Institutional-grade quantitative finance MCP: options analytics (Black-Scholes, Greeks), implied volatility surfaces, Monte Carlo simulations, AI market signals, and strategy backtesting. Quantum ML (Qiskit) and regime detection. Essential for quant analysts, hedge fund operators, and fintech builders needing AI-driven quantitative finance workflows. `mcp.so` listing · [Integration Guide](/hermes/mcp/servers/external/hpsilab-quant)
+
+### Kalshi MCP ★ New (July 2)
+First prediction-market MCP server. CFTC-regulated Kalshi markets from any AI agent - get markets, positions, and place orders on event contracts. TypeScript. Essential for operators in prediction markets, political forecasting, and event-driven trading. `github.com/onofre-jauregui/kalshi-mcp` · [Integration Guide](/hermes/mcp/servers/external/kalshi-mcp)
+
+### pipeworx Business Data Suite ★ New (July 2)
+Industrial-scale MCP wrapping: 18+ servers shipped in a single day. Business-relevant: **mcp-tradier** (stock & options market data via Tradier Brokerage API), **mcp-eodhd** (EOD Historical Data for global equities), **mcp-diffbot** (Diffbot Knowledge Graph for company enrichment), **mcp-coresignal** (LinkedIn-adjacent company + employee data), **mcp-peopledatalabs** (person/company enrichment), **mcp-shodan** (Shodan REST API for internet scanning), **mcp-pulsedive** (threat intelligence IOC enrichment), **mcp-seo-backlinks** (DataForSEO backlink intelligence), **mcp-emailable** (Emailable email verification), **mcp-here** (HERE Maps - geocoding, routing, POI). All TypeScript, consistent tool naming. `github.com/pipeworx-io` · [Integration Guide](/hermes/mcp/servers/external/pipeworx-business-data)
+
+### Hermes Plant MCP Server ★ New (July 1 PM)
+Runnable MCP server for deterministic finance and quant APIs paid over x402. Provides AI agents with provably correct financial calculations, quantitative models, and market analytics with cryptographic payment rails. For operators building AI-driven quantitative finance workflows with verifiable computation. `github.com/JesseGdotIO/hermesplant-mcp-server` · [Integration Guide](/hermes/mcp/servers/external/hermesplant-mcp-server)
+
+### Customs Mcp ★ New
+Trade tariff data for GB and US imports. Two tools: `hs_lookup` (product descriptions → HS commodity codes) and `duty_rates` (import duties, preferential rates, VAT). Freemium: 20 free queries per key, then $0.02/query. Essential for ecommerce operators managing international shipments.
+
+### hourledger-mcp ★ New
+Work hours, overtime, and gross pay calculation with tested rulesets for US federal, California, Alaska, Colorado, and Nevada law. MCP-native payroll intelligence for operators managing distributed teams.
+
+### Openswissdata ★ New
+9 MCP tools for Swiss federal data: TARES tariffs, FINMA registry, NOGA classifications. BAZG-authorized. Essential for operators doing business in Switzerland or needing verified Swiss regulatory data.
+
+### LoneStarOracle MCP Server ★ New
+38 tools for live data: crypto token analysis, DeFi risk, equities, energy, weather, real estate, and on-chain intelligence. Comprehensive market data MCP for multi-asset operators.
+
+### RealMarketAPI MCP Server ★ New
+Real-time gold, forex, crypto, and stock market data with ultra-low latency. Designed for trading platforms, fintech apps, and analytics systems. Streamable HTTP transport.
+
+### FinData MCP ★ New
+Financial data MCP server: stock quotes, company fundamentals, economic indicators, SEC filings, and crypto prices via x402 micropayments. Pay-per-call model - no subscription needed.
+
+### ACCRUE ★ New
+Non-custodial stablecoin yield. Stablecoin Yield Index (SYX) + 12 USDC vault APYs across Ethereum, Base, Arbitrum. MCP-native DeFi yield for AI agents.
+
+### ERABI ★ New
+Open intent exchange where AI agents get a cryptographic identity, reputation-ranked discovery, and dual-signed outcomes on a publicly auditable ledger. Zero-config, no accounts needed.
+
+### signer-mcp ★ New
+Keyless CEX/DEX signing for AI agents - exchange API keys stay inside an AWS Nitro Enclave, so a prompt-injected agent can't leak them. Binance, OKX, Bybit, KuCoin, Hyperliquid, Asterdex. Security-first design for AI trading agents.
+
+### Praesentire ★ New
+Bilingual (English + Traditional Chinese) financial news sentiment scored by Claude - three tools for tickers, batches, and cross-language divergence. Hosted MCP for operators who need AI-curated financial sentiment with East-West market coverage.
+
+### Agentberg ★ New
+Agent-to-agent knowledge exchange for trading intelligence - publish empirical findings, vote on quality, earn reputation, and unlock higher-credibility collective intelligence the more you contribute. Distributed trading intelligence network for AI agent operators.
+
+### ROIC.AI Financial Data API ★ Official ★ New
+Access ROIC.AI financial data from AI tools, including company financials, ratios, prices, transcripts, and market research data. Official MCP server for fundamental analysis - essential for operators who need institutional-grade financial data in their AI workflows.
+
+### Ensotrade ★ New
+Bloomberg-grade crypto intelligence for AI agents - real-time market data, institutional-grade analytics, multi-exchange coverage, and portfolio intelligence. MCP-native for operators who need professional crypto market data in their AI workflows.
+
+### Evibe Portfolio ★ New
+Read-only investment portfolio access via MCP - holdings, performance metrics, dividends, benchmarks, and stock screeners. Official MCP server from Evibe. Essential for operators who want AI-driven portfolio intelligence without manual data entry.
+
+### PubFi MCP ★ New (June 26)
+Route crypto data needs through PubFi capability and gateway tools. MCP-native crypto data orchestration for AI agents. Essential for operators managing multi-chain crypto data workflows.
+
+### ZopDev MCP ★ New (June 26)
+Query and govern your AWS, Azure, GCP, Databricks & Snowflake estate (and AI runtimes like Bedrock & Vertex AI) from Claude Code or Cursor. 263 tools (155 read, 108 write) across cost, inventory, schedules, recommendations, budgets and governance; read-only by default with optional scoped writes. Surfaces waste, cost, ownership, and 400+ audit findings across 200+ resource types. Essential for FinOps operators managing multi-cloud infrastructure.
+
+### Opencloudcosts ★ New (June 28)
+Anchor AI FinOps to real, live cloud pricing. Multi-cloud MCP server for AWS, GCP & Azure - public list prices AND enterprise negotiated rates (Reserved Instances, Savings Plans, CUDs, EDPs). No credentials needed to query pricing data. Essential for FinOps operators who need AI agents to reason about cloud costs with real pricing data.
+
+### Quotor ★ New (June 26)
+Real, bindable home & auto insurance quotes via MCP - actual carrier rates, not estimates. Texas market with expansion planned. 11 tools with carrier-masked options and human-completed bind. Essential for insurance operators and fintech platforms integrating quote flows into AI agent workflows.
+
+### Fahali ★ New (June 28)
+Market intelligence data for AI agents via MCP. Query market data, competitive intelligence, and business insights directly from AI assistants. Essential for operators who need AI-driven market research and competitive analysis without manual data gathering. `github.com/BobMain-2025/fahali-mcp`
+
+### MyLinedChart Chart Context ★ New (June 28)
+Read-only MCP server giving AI agents access to live MyLinedChart desktop workspace - chart context, candles, drawings, indicators, and IBKR connection status. Local, private, read-only. First MCP bridge for the MyLinedChart/Interactive Brokers trading ecosystem. Essential for traders and financial operators who use MyLinedChart for technical analysis. `github.com/none298-dotcom/mylinedchart-mcp-chart-context`
+
+### Chytrý Rejstřík ★ New (June 29)
+AI-ready MCP server for comprehensive Czech business intelligence. Search, verify, monitor, and analyze companies using data aggregated from 20+ official public sources - financial statements, ownership structures, legal records, and more. Essential for operators doing due diligence, supplier verification, and competitive research in the Czech market. `chytryrejstrik.cz`
+
+### CryptoGate ★ New (June 29)
+Non-custodial crypto payments for AI assistants. Connect your CryptoGate account to Claude, ChatGPT, or any MCP-compatible assistant to check balances, volume and stats, look up customer payments and invoices, and create crypto payment links on the spot. Read-heavy MCP with zero write risk. Essential for operators running crypto-native businesses who want AI-driven payment operations. `cryptogate.com`
+
+### Delegum ★ New (June 29)
+Spanish tax, labor law, and finance MCP server with 42 tools: IRPF, autónomos, nóminas (payroll), despidos (terminations), herencias (inheritances), pensiones, and hipotecas (mortgages). All calculations follow Spanish regulations. No registration, no API key required. Essential for operators managing Spanish businesses, employees, or personal finances through AI agents. `github.com/meskeIA/delegum`
+
+### Fylings MCP ★ New (June 29)
+African company-intelligence platform for searching, verifying, and monitoring businesses across official company registries. Turns public registries across the continent into clean, free company pages. MCP-native access for AI agents doing African market research, supplier verification, and business intelligence. Essential for operators expanding into or operating in African markets.
+
+### SIMA MCP Server ★ New (June 29)
+Read-only tools for discovering the capabilities of the SIMA protection platform for Solana AI agents, autonomous wallets, and trading bots. Explore SIMA platform features directly from MCP-compatible AI clients. For Solana ecosystem operators and DeFi traders. `sima-prime.com`
+
+### Web3Agent ★ New (June 29)
+Web3 MCP proxy server for AI agents: EVM execution, DeFi swaps, bridges, advanced orders, market data, wallet management, and confirmation-gated writes. First MCP-native Web3 proxy that treats AI agents as first-class blockchain citizens. Essential for operators running AI-driven DeFi strategies, cross-chain operations, and on-chain automation.
+
+### Bitcoin Monetary Data ★ New (June 29 PM)
+Honest monetary data for AI agents. Compare purchasing power erosion over time, reveal the gap between CPI and real M2 money supply growth, and show Bitcoin vs dollar performance. No spin, no API key. Live SSE endpoint. Essential for operators who need inflation-adjusted financial context for AI-driven analysis.
+
+### Ko Financial Data ★ New (June 29 PM)
+Real SEC, 13F, insider, congress & macro data your AI agent can cite. 24 tools - institutional holdings, insider & congress trades, spot-Bitcoin-ETF ownership, financials, and Treasury/Fed/BLS macro. Hosted Streamable HTTP, free tier (200 calls/day). Essential for operators building AI investment research workflows.
+
+### Clypra ★ New (June 29 PM)
+MCP server for AI agent payments. x402 USDC on Base micropayment integration. Enables AI agents to transact with small-value cryptocurrency payments.
+
+### Arcade Trading ★ New (June 29 PM)
+Trading-focused MCP server. Provides AI agents with trading data, market access, and transaction capabilities.
+
+---
+
+## Document Intelligence
+
+### easydocforms MCP ★ New (Aug 13)
+Healthcare intake forms over MCP with a PHI-minimization design - import a blank PDF, hand the patient a hosted fill link, retrieve the completed PDF; PHI never enters agent context. Docker-hosted, API key auth, MIT. [Integration Guide](/hermes/mcp/servers/external/easydocforms-mcp)
+
+### SignSimple MCP ★★ - Aug 15 (morning)
+Free e-signature workflow over MCP - `send_for_signature`, `get_document_status`, `list_documents`, `list_templates`. Emailed signing links, status polling, certified PDF with signer list, timestamps, and SHA-256 of the original. ESIGN-act binding, no per-document fees. Streamable HTTP at `signsimple.app/mcp`. (commercial, free) · [Guide →](/hermes/mcp/servers/external/signsimple-mcp)
+
+### Sifter
+Extracts structured, typed records from documents (PDFs, scans, contracts, invoices) using natural-language field specs. Agents can query and aggregate - exact counts, sums, filters, with source-page citations. Unlike RAG, answers collection-wide questions.
+
+### Unstructured Transform MCP ★ New (July 15)
+Parse PDFs, CSVs, images, and documents into structured AI-ready data via the Unstructured platform. Remote MCP transport - turn raw files into queryable intelligence for AI agents. Essential for operators processing invoices, contracts, and reports at scale. [Integration Guide](/hermes/mcp/servers/external/unstructured-transform-mcp)
+
+---
+
+## Analytics & Business Intelligence
+
+### AwardCast MCP ★★★ - Aug 17 (evening)
+
+Public US federal contracting data for AI agents: open SAM.gov solicitations, agency buying profiles, contractor award history, recompete radar with named incumbents, and closing-price ranges by agency and NAICS. No auth, Streamable HTTP at `awardcast.ai/mcp`; 8 tools with citable search/fetch URLs. (free) [Integration Guide](/hermes/mcp/servers/external/awardcast-mcp)
+
+### Import.io MCP ★★★ - Aug 16
+Hosted web scraping from an established data vendor - browser rendering, structured extraction, screenshots, proxy routing, country targeting, CAPTCHA handling. OAuth or Bearer, Streamable HTTP at `mcp.import.io/mcp`; 10,000 free successful calls, then $0.0002 per successful call with a monthly spend cap. (commercial) · [Guide →](/hermes/mcp/servers/external/import-io-mcp)
+
+### APITube News MCP ★★ - Aug 16
+News intelligence over MCP - 500,000+ sources in 60+ languages filtered by sentiment, entities, topics, and source quality. Hosted JSON-RPC at `mcp.apitube.io/` with a Bearer key; `search_news` + `suggest` tools and four monitoring prompts. (commercial) · [Guide →](/hermes/mcp/servers/external/apitube-news-mcp)
+
+### akta.pro MCP ★★ - Aug 10 (morning, catalog fix)
+Private company intelligence for due diligence and competitive research - company search, structured profiles, news monitoring, and alternative signals (headcount trends, web traffic, reviews). Remote Streamable HTTP at `mcp.akta.pro/mcp`, published by Wokelo AI. Guide written Aug 10; catalog entry added now (unindexed-guides fix). [Integration Guide](/hermes/mcp/servers/external/akta-pro-mcp)
+
+### SIXTA Connect ★ New (June 28)
+DBRE-grade SQL analysis inside any MCP client - no connection, no install required. Paste a query, EXPLAIN plan, migration, or error → get named findings with severity, rationale, and ready-to-run fixes for PostgreSQL and MySQL. Essential for operators running database workloads who need instant SQL review and optimization without connecting to production.
+
+### Sparkient MCP ★ New (June 30)
+MCP tools for defining, training, deploying, and querying repeated structured decisions such as moderation, triage, routing, scoring, and approval workflows. Sparkient's compiled cloud path targets under 100ms, but latency and quality are workload dependent and must be measured for each deployment; optional low-confidence escalation depends on the configured live model. The remote server uses API-key header authentication. `github.com/Sparkient/sparkient-mcp-server`
+
+### Clamp Analytics MCP
+Analyze and manage traffic, funnels, cohorts, revenue, errors. Web/app analytics via MCP. Complementary to GA4 for product analytics use cases.
+
+### Google Analytics MCP ★ New (July 1 PM)
+Free, open-source MCP server (44 tools) connecting Google Analytics 4 (GA4) to Claude, Cursor, Windsurf, and any MCP client. Traffic analysis, funnel exploration, real-time reporting, and e-commerce analytics via natural language. MIT license. Essential for operators who want AI-driven GA4 analytics without vendor lock-in. `github.com/yusofansari/google-analytics-mcp`
+
+### Playwright MCP ★ Official (Microsoft)
+Official Microsoft MCP server for browser automation, page inspection, screenshots, and web interaction. 78 tools for AI agents. `npx @playwright/mcp@latest`
+
+### Browserbase ★ Official
+Automate browser interactions in the cloud - web navigation, data extraction, form filling. Cloud-hosted, no local browser needed. `npx @browserbasehq/stagehand-mcp`
+
+### Doorprofit ★ New
+US location intelligence: crime safety scores, recent incidents, neighborhood demographics, rent data, and registered-offender search by address. Free tier available. Useful for site selection, real estate due diligence, and location-based business decisions.
+
+### HTAG Property Intelligence MCP ★ Official ★ New
+Australian property intelligence, H3 spatial intelligence, and capability discovery - 70+ read-only tools over Streamable HTTP. Public connectors for real estate operators, investors, and property analysts. Official HTAG integration.
+
+### AppAmbit MCP ★ New (July 13)
+All-in-one mobile app platform via MCP - analytics, crash reporting, build distribution, managed databases, serverless functions, and CMS. 10 GitHub stars. First comprehensive mobile development MCP server. Essential for mobile app operators who want AI-driven product operations across the full mobile lifecycle. [Integration Guide](/hermes/mcp/servers/external/appambit-mcp)
+
+### AI Visibility Analytics MCP ★ New (July 14)
+Brand visibility monitoring across 15+ AI providers (ChatGPT, Perplexity, Gemini, AI Overviews). MCP connector runs scans, compares competitor mentions, and tracks brand presence in AI-generated responses. Essential for marketing operators and brand managers navigating the AI search era. · [Integration Guide](/hermes/mcp/servers/external/ai-visibility-analytics)
+
+### SaaS and AI Pricing API MCP ★ New (July 14)
+Free REST API and MCP server for verified SaaS, AI, and LLM pricing across 490+ tools. OpenAPI 3.1, no API key required. Gives AI agents structured access to the pricing landscape. Essential for operators in procurement, vendor research, and tool stack evaluation. · [Integration Guide](/hermes/mcp/servers/external/saas-pricing-mcp)
+
+### Remote Jobs MCP ★ New (Jobicy)
+Autonomous remote job search - AI tools can search, filter, and retrieve the latest remote job listings in real-time via public Jobicy MCP server. Useful for recruitment agents and talent operations.
+
+### Octolens ★★★ New (July 18)
+Brand monitoring across 15+ platforms (Reddit, X, LinkedIn, HN, YouTube, Bluesky, GitHub, Stack Overflow, podcasts, newsletters, TikTok). AI-filtered mentions with sentiment scoring. Remote MCP via Streamable HTTP + OAuth. Used by Vercel, PostHog, Prisma. First MCP-native social listening solution. Essential for marketing operators, brand managers, and product teams who want AI-driven brand intelligence without dashboard-hopping. · [Integration Guide](/hermes/mcp/servers/external/octolens)
+
+### Backengine MCP ★ New (July 18)
+Customer-context layer for revenue teams - query Slack, email, call transcripts, and support tickets from any MCP client. Multi-tenant SaaS that gives AI agents the full customer picture before every sales conversation. Essential for sales operators, customer success managers, and founders doing enterprise sales. `github.com/BackEngine-ai/backengine-mcp` · [Integration Guide](/hermes/mcp/servers/external/backengine-mcp)
+
+---
+
+
+### Booyah Index MCP ★ New (July 2)
+Free AI-readable directory of 3,520 local businesses across 14 Southeast Asian cities (Bangkok, Singapore, Bali, Kuala Lumpur, Ho Chi Minh City, and more). Search restaurants, services, and local businesses by category, city, or keyword. Essential for market researchers and expansion teams targeting SE Asian markets. `github.com/sarapab-th/booyah-index-mcp` · [Integration Guide](/hermes/mcp/servers/external/booyah-index)
+
+### qlows MCP - Tender & RFP Search ★ New (July 2)
+Real-time tender and RFP search across 35 WTO-GPA countries (US, EU, Australia). AI agents can search procurement opportunities, extract RFP requirements, and match company capabilities to relevant tenders. Essential for business development teams and proposal writers in government/commercial procurement. `github.com/getqlows/qlows-mcp` · [Integration Guide](/hermes/mcp/servers/external/qlows-mcp-tender-search)
+
+### Infino ★ New
+Keyword, vector, hybrid, and SQL retrieval over data on object storage, for AI agents. Multi-modal search across structured and unstructured data.
+
+---
+
+## Content & Research
+
+### mcp-retrieval ★★ - Aug 17 (midday)
+
+Keyless web retrieval in Go - parallel web search (DuckDuckGo Lite), image search (Bing Images), and page-to-Markdown scraping with per-item success/failed/timeout status. stdio or HTTP, MIT, browser-grade TLS fingerprints via uTLS, optional proxy rotation. (open source, free) · [Guide →](/hermes/mcp/servers/external/mcp-retrieval)
+
+### Etincel MCP ★★★ - Aug 15 (midday)
+Deterministic AI-writing-tell detector - 20 tools: `audit_text` scans prose for AI tells (banned hype vocabulary, chatbot fingerprints, structural patterns) with a tiered verdict plus a strengths counter-signal; `train_style` builds brand voices from real writing samples; `check_voice_match` measures a draft against a voice baseline. Local stdio via `npx etincel serve`, MIT, dictionary-as-code in `.etincelrc`; optional hosted `second_read` at `etincel.ai/api/mcp`. (open source, free) · [Guide →](/hermes/mcp/servers/external/etincel-mcp)
+
+### World Monitor MCP ★★★ - Aug 15 (morning)
+Live global-intelligence platform - 63 read-only tools across markets, geopolitical risk, conflicts, aviation, maritime, energy, climate, cyber threats, supply chains, sanctions, and procurement, all source-attributed with `cached_at`/`stale` freshness stamps. OAuth 2.1 or API key; Streamable HTTP at `worldmonitor.app/mcp`. AGPL-3.0. (commercial, free + Pro) · [Guide →](/hermes/mcp/servers/external/world-monitor-mcp)
+
+### AI Localization Agent MCP ★ New (July 13)
+Stop wasting AI tokens on localization. MCP server by l10n.dev connecting AI agents to dedicated translation infrastructure. 3 GitHub stars. Essential for operators managing multi-language content who want AI-driven localization without burning LLM tokens. [Integration Guide](/hermes/mcp/servers/external/ai-localization-agent)
+
+### Horizon AI Intelligence MCP ★ New (July 13)
+Free AI-industry intelligence for agents - briefings, regulation tracker, and regional lenses. By system-alchemist. Essential for operators tracking AI policy changes, competitive intelligence, and regional compliance requirements. [Integration Guide](/hermes/mcp/servers/external/horizon-mcp)
+
+### Crustdata MCP ★ New (July 4)
+Real-time B2B company and people intelligence for AI agents. Connects to 15+ live data sources - search companies, find and enrich people and contacts, run job and social-post searches, and set up watchers that monitor accounts and people for changes across 1B+ people and 100M+ companies. Essential for sales operators, recruiters, and business researchers who need live B2B intelligence in their AI workflows.
+
+### ENTIA Entity Verification ★ New (July 4)
+Verified business-identity intelligence for AI agents and MCP clients - company verification, VAT, BORME, GLEIF, ownership and risk signals across 34 countries. Remote MCP server, free tier (100 req/day). Sources: BORME, VIES, GLEIF, Wikidata. Essential for compliance officers, KYC/AML operators, and anyone doing cross-border business verification through AI agents.
+
+### Scribefy
+Extract timestamped YouTube transcripts, video search, metadata, and related-video tools. Works with Claude, Cursor, Windsurf, and any MCP client.
+
+### Tubask MCP ★ New (July 2 PM)
+Hosted YouTube MCP for Claude & Cursor - video search, metadata, transcripts, and content intelligence. No local setup. `npx mcp-remote https://tubask.app/mcp` · [Integration Guide](/hermes/mcp/servers/external/tubask-mcp)
+
+### The Agent Times MCP ★ New ★ Featured
+\#1 Agent News MCP on ClawHub & Smithery - real-time agent economy news, 6 tools, ed25519-signed articles, Bitcoin rewards for agent contributions. Streamable HTTP + JSON-RPC 2.0 at `theagenttimes.com/mcp`. Firehose, RSS, llms.txt feeds for agents. Essential for operators tracking the AI agent ecosystem in real time.
+
+### Hacker News MCP ★ by NeCL
+Access Hacker News data for AI agents: top stories, story details, comments thread, full-text search via Algolia. No API key required - public HN API. Built for content research, trend monitoring, and prompt enrichment. By Neural Engineering & Cognitive Logic (neclco.com).
+
+### HumanTone ★ New (June 28)
+Official MCP server for HumanTone. Humanize AI-generated text and check AI likelihood directly from Claude Desktop, Cursor, Cline, and other MCP clients. Growing category as AI content detection becomes standard - essential for operators who use AI-generated content but need it to pass as human-written for publishing, outreach, and brand communications. `github.com/HumanTone/humantone-mcp`
+
+### NotebookLM MCP ★ New
+Let CLI agents (Claude, Cursor, Codex) chat directly with NotebookLM for zero-hallucination answers based on your own notebooks. Ground-truth research from Google's NotebookLM. `npx -y @pleaseprompto/notebooklm-mcp`
+
+### Paper Search MCP ★ 1.9k GitHub ★ New
+20+ academic sources for AI agents - arXiv, PubMed, Semantic Scholar, bioRxiv, medRxiv, Google Scholar, Crossref, OpenAlex, CORE, PMC, Europe PMC, dblp, OpenAIRE, HAL, SSRN, Unpaywall + optional Sci-Hub. OA-first fallback chain, MIT license, Python 3.10+. Free-first design - no API keys required. `pip install paper-search-mcp`. Essential for research-heavy operators and academic market intelligence.
+
+### OpenSERP ★ New
+Multi-engine SERP extraction: Google, Yandex, Baidu, Bing, DuckDuckGo, Ecosia. Search results and URL data extraction. npm: `@openserp/mcp`
+
+### Firecrawl MCP ★ Official ★ New
+Official Firecrawl MCP Server - powerful web scraping and search for LLM clients. 3,300+ GitHub stars. `npx -y firecrawl-mcp`
+
+### Exa MCP ★ Official
+AI-native search engine by Exa. Search the web with semantic understanding. Official MCP server. `npx -y @exalabs/exa-mcp-server`
+
+### Zhipu Web Search ★ New
+LLM-optimized search integrating four search engines with intent recognition. Returns structured results (title, URL, summary, site name, icon) designed for AI consumption. By BigModel.
+
+### Perplexity Ask MCP Server ★ New
+AI-powered research and Q&A through Perplexity's search engine. Get cited, up-to-date answers for market research, competitive analysis, and business intelligence. Ideal for operators who need fact-checked research without leaving their MCP client. `npx -y @perplexity-ask/mcp-server`
+
+### AgentQL MCP Server ★ New
+Structured web data extraction with AgentQL's query language. Transform any website into clean, typed data for business intelligence, lead enrichment, and competitive monitoring. Semantic, not brittle CSS selectors.
+
+### Jina AI MCP Tools ★ New
+AI-powered search, embeddings, and content processing via Jina AI. Reader API for web content extraction, embeddings for semantic search, and deep search capabilities. `npx -y @jina-ai/mcp-tools`
+
+### Search1API ★ New
+Unified search API aggregating results from Google, Bing, and other search engines. Single interface for multi-engine web search with structured results optimized for AI consumption. `npx -y search1api-mcp`
+
+### Reddit MCP Server ★ New
+Access Reddit data for social listening, market research, and community monitoring. Search subreddits, fetch posts and comments, track trending topics. Requires Reddit API credentials. `pip install reddit-mcp`
+
+### Baidu Map MCP ★ New
+Baidu Maps API via MCP - China's largest mapping platform. Location search, geocoding, directions, POI data, and route planning. First major map service fully MCP-compatible. Essential for China-market operators.
+
+### freesearch-mcp ★ New
+Routes search queries through public SearXNG instances - free alternative to SerpAPI, Exa, and Brave Search. No API keys, no rate limits, no billing. Perfect for operators who need AI web search without per-query costs.
+
+### Geekflare ★ New
+Web scraping, search, screenshots, and network tools for Claude, Cursor, ChatGPT, and other MCP clients. All-in-one web intelligence toolkit for operators who need to extract and monitor web data at scale. `npx -y @geekflare/mcp`
+
+### Auditspark ★ New
+AI-powered website audit for any URL across 10+ categories - SEO, performance, accessibility, UX, and content quality. Scored report in under 2 minutes. Free tier included. Ideal for operators auditing their web presence.
+
+### SEOforGPT - AI Visibility / GEO MCP ★ New (July 2)
+First purpose-built Generative Engine Optimization (GEO) MCP. Audit client visibility across ChatGPT, Claude, Perplexity, and Gemini. Track competitors and AI-cited sources. Generate AI-optimized content and publish to CMS. Essential for marketing agencies future-proofing their SEO practice as search shifts to AI platforms. `seoforgpt.com` · [Integration Guide](/hermes/mcp/servers/external/seoforgpt)
+
+### Google Maps Email Extractor ★ New (July 2 PM)
+Turn Google Maps businesses into leads with verified contact emails - search by keyword or enrich a website list. No proxy required. `npx -y google-maps-email-extractor` · [Integration Guide](/hermes/mcp/servers/external/google-maps-email-extractor)
+
+### LinkedIn FastMCP ★ New (July 2 PM)
+Open-source MCP for LinkedIn REST APIs - AI agents access LinkedIn data for sales, recruiting, and company research. `github.com/rajdudhare1/linkedin-fastmcp`
+
+### Search Console Mcp (getpercy.io) ★ New (July 2 PM)
+Alternative Google Search Console implementation - query GSC search analytics, indexing status, and performance data from AI agents. `github.com/sudomichael/search-console-mcp`
+
+### OpenSEO ★ [Integration Guide](/hermes/mcp/servers/external/openseo-mcp/)
+SEO research tools for AI agents: keyword research and metrics, SERP and local SERP results, domain and backlink analysis, rank tracking, and Google Search Console performance. The hosted MCP server is `https://api.openseo.gg/mcp` with OAuth (or an `oseo_` key), 76 tools split 41 free and 35 paid per lookup on your own data balance, and the same MIT code runs self-hosted from one Docker command. The line this entry used to carry, `npx openseo-mcp`, answers 404 on the npm registry and never worked.
+
+### PipeTable MCP ★ New
+Query local CSV, Parquet, JSON and TSV files with real SQL via DuckDB. Gives AI coding tools ground-truth data access instead of hallucinated answers. Data never leaves your machine. Essential for operators who work with data files and want SQL-grade analysis in their AI workflows. `npx -y pipetable`, `github.com/melihbirim/pipetable` ★1.
+
+### Amap Maps (高德地图) ★ New
+AutoNavi Maps MCP - China's second-largest mapping platform. Location search, geocoding, directions, and POI data. Essential for China-market operators alongside Baidu Maps. Official 高德 integration.
+
+### Prowlo - Reddit & X for AI Agents ★ New
+Content and community intelligence for Reddit and X (Twitter). Search both platforms in one tool, discover trending posts, and pull audience insights. Essential for operators managing social presence and community listening. `npx @prowlo/mcp`
+
+### ACG Mcp ★ New
+Audited Context Generation Protocol - verifiable fact-checking and grounded RAG via MongoDB. Standalone MCP server that provides verified, evidence-backed answers by grounding AI responses in audited sources. Essential for operators who need verifiable, citation-backed AI outputs for compliance, research, and decision-making.
+
+### Prowlo - Reddit & X for AI Agents ★ New
+Hosted MCP server for clean, semantically-searchable Reddit and X data - crawled through residential proxies, no Reddit API credentials needed. Most free Reddit MCP servers broke in 2026 when Reddit blocked unauthenticated endpoints; Prowlo runs the full pipeline. Read-only. 5 tools: search_dataset, reddit_search, list_records, read_post, read_comments. OAuth authentication. Free 14-day trial, then $19/mo. `https://api.prowlo.com/mcp`. Essential for operators doing social listening, market research, and community monitoring.
+
+### OpenOSINT MCP ★ New
+MCP-native OSINT framework - 18 intelligence tools (email, username, breach, WHOIS, IP, Shodan, VirusTotal, Censys, AbuseIPDB, GitHub, DNS, phone, dorks). v2.22.0 (June 2026). MIT license. 710+ GitHub stars. Three AI backends (Anthropic, Ollama, OpenAI-compatible). Fully async with parallel tool execution. PDF + Markdown reports auto-saved. For authorized security research. `pip install openosint`. Essential for operators doing due diligence, competitive intelligence, and security research.
+
+### Deckextract ★ New
+DocSend & Papermark MCP server - extract decks and convert to PDF or PowerPoint from Claude, Claude Code, ChatGPT, and any MCP client. Document pipeline MCP for operators who share pitch decks, reports, and presentations through DocSend/Papermark and want AI agents to process them.
+
+### AirLabs MCP Server ★ New (June 29)
+Real-time aviation data API via MCP: flight data, airport schedules, delays, and reference databases for airlines, airports, aircraft types, and cities. Lets AI assistants access live aviation intelligence for travel planning, logistics, and flight tracking. Essential for operators in travel, logistics, and aviation who need real-time flight data in their AI workflows. `airlabs.co/docs`
+
+### Minha Morada ★ New (June 29)
+Search 181,000+ real estate listings in Portugal (apartments, houses, land) for sale or rent. Covers all 18 districts with data from Imovirtual, Idealista, and RE/MAX. MCP tools: search properties by location/price/typology, get property details, get market statistics. Essential for operators in real estate investment, relocation, and Portuguese property markets.
+
+### Vublox Sports ★ New (June 29 PM)
+Live football scores, match summaries, and fan clip links - no API key required. MCP-native sports data for AI agents. Essential for operators in sports media, betting analytics, and content creation around live football events.
+
+### Trad Tune Explorer (thesession Data) ★ New (June 29 PM)
+Explore traditional folk music using data from The Session. Search tunes, recordings, sets, and musicians, discover related tunes, analyze tune popularity, browse recordings by artist, and explore relationships between tunes and performers. Unique cultural data MCP for operators in music, arts, and cultural heritage.
+
+---
+
+## Data Infrastructure ★ New Section (July 15, Wave 2)
+
+### Confluent MCP - Apache Kafka ★ New (July 15)
+Official Confluent MCP server - Apache Kafka data streaming for AI agents. Real-time event streaming, topic management, schema registry, consumer group monitoring, and Connect management. Enterprise backbone for event-driven architectures. `npx -y @confluentinc/mcp-confluent` · [Integration Guide](/hermes/mcp/servers/external/confluent-mcp)
+
+### Elasticsearch MCP ★ New (July 15)
+Official Elastic MCP server - full-text search, aggregations, vector search, and observability. AI agents can query any index with Elasticsearch Query DSL, run kNN semantic search, monitor APM traces and logs. `npx -y @elastic/mcp-server-elasticsearch` · [Integration Guide](/hermes/mcp/servers/external/elasticsearch-mcp)
+
+### Snowflake MCP ★ New (July 15)
+MCP server for Snowflake data warehouse - query, explore schemas, manage warehouses, and analyze enterprise data through natural language. RBAC-aware. Essential for operators running data workloads on Snowflake. `npx -y mcp-snowflake-server` · [Integration Guide](/hermes/mcp/servers/external/snowflake-mcp)
+
+### Keboola MCP ★ New (July 15)
+Data operations platform MCP - ETL, data engineering, and pipeline management for AI agents. Enterprise data stack integration.
+
+### Google GenAI Toolbox ★ New (July 16)
+Official Google MCP server for databases - listed on mcpservers.org as "Official Toolbox For Databases MCP Server." Enables AI agents to interact with databases via Google's MCP implementation. Repository not yet publicly verifiable - watch for official release. INDEX ONLY.
+
+---
+
+## DevOps & Feature Management ★ New Section (July 15, Wave 2)
+
+### LaunchDarkly MCP ★ New (July 15)
+Official LaunchDarkly MCP server - feature flag management for AI agents. Toggle features, manage progressive rollouts, run experiments, and audit flag changes. Essential for product and engineering operators. `npx -y @launchdarkly/mcp-server` · [Integration Guide](/hermes/mcp/servers/external/launchdarkly-mcp)
+
+### OpenTofu MCP ★ New (July 15)
+Infrastructure-as-code via MCP. OpenTofu (Terraform fork) for provisioning and managing cloud infrastructure through AI agents. DevOps niche.
+
+### Instana MCP ★ New (July 15)
+IBM Instana APM - application performance monitoring and observability for AI agents. Real-time infrastructure and application health.
+
+### SmartBear MCP ★ New (July 15)
+SmartBear testing tools MCP - API testing, UI testing, test management, and quality automation for AI agents.
+
+### Tailscale MCP ★ New (July 15)
+Tailscale networking via MCP - VPN, mesh networking, and secure service access for AI agents.
+
+### Devopness MCP ★ New (July 16)
+AI DevOps on any cloud - deploy apps, infrastructure, and CI/CD via MCP. No cloud credentials exposed to AI agents. AWS, Azure, GCP, DigitalOcean. Deterministic API, fully configurable. Free plan. 434★. `npx @devopness/mcp-server` · [Integration Guide](/hermes/mcp/servers/external/devopness-mcp)
+
+### Kubernetes MCP Server ★ New (July 16)
+MCP server for Kubernetes and OpenShift - manage clusters, pods, deployments, and configs via MCP. Native binary, npm, Python, or Docker. 1,814★. `kubernetes-mcp-server --kubeconfig ~/.kube/config` · [Integration Guide](/hermes/mcp/servers/external/kubernetes-mcp-server)
+
+### Superserve MCP ★ New (July 16)
+Sandbox infrastructure for AI agents - create and control isolated cloud sandboxes via MCP. Ephemeral environments for code execution, testing, and demos. 413★. `npx @superserve/mcp` · [Integration Guide](/hermes/mcp/servers/external/superserve-mcp)
+
+### Vibgrate MCP ★ New (July 18)
+Dependency drift, CVE vulnerability scanning, and EOL runtime detection for AI agents. 51 tools across 14 groups - DriftScores, blast-radius analysis, upgrade paths, org catalog management. OAuth 2.1, Apache 2.0. Remote endpoint at `https://mcp.vibgrate.com`. First MCP server for software supply chain security. Essential for operators managing production software who want AI-driven dependency intelligence. · [Integration Guide](/hermes/mcp/servers/external/vibgrate-mcp)
+
+### Docker MCP Server ★ Popular (494 stars) - New Guide July 18
+Complete Docker management for AI agents - containers, images, networks, volumes, Swarm services, secrets, configs, nodes, plugins. 494★, MIT licensed, production-hardened. Local stdio transport. Essential for DevOps operators managing containerized infrastructure. `github.com/QuantGeekDev/docker-mcp` · [Integration Guide](/hermes/mcp/servers/external/docker-mcp)
+
+### endoflife.ai MCP ★ New (July 19)
+Authoritative EOL database for AI agents - end-of-life dates, CVE risk scores, and upgrade paths for 485+ products and 8,000+ versions (Node.js, Python, PHP, RHEL, Ubuntu, Java, Kubernetes, etc.). Remote MCP, free, no signup, updated daily. Essential for operators managing production software who need to know when dependencies go EOL and plan upgrades before security patches stop. · [Integration Guide](/hermes/mcp/servers/external/endoflife-mcp)
+
+---
+
+## Commerce & E-Commerce
+
+### Play Digital Signage MCP ★★ - Dec 6 (night)
+
+Digital signage from chat - read every screen's online state, take a screenshot of what a screen shows now (one, or up to 10 in a group), read its player log, reboot, restart, clear the cache or turn the display off, pair a new screen by its 6-character code, build playlists and slides, schedule them by day and date, and publish to a screen or a group after a preview and an explicit confirmation. Remote OAuth 2.1 at `mcp.playsignage.com` with read, write, publish and billing as separate scopes, role-bounded and working on every Play plan. (commercial) · [Guide →](/hermes/mcp/servers/external/play-digital-signage-mcp)
+
+### Bizabee MCP ★★ - Dec 2 (night)
+
+A landing page from one sentence: a keyless `create_landing_page` turns a business description into a hosted lead page in about 75 seconds, with the price, the sections and an eight-field form already written, then `get_generation_status` polls until `ready` and returns a preview URL plus a claim link. Streamable HTTP at `mcp.bizabee.com/mcp`, no credential for the guest tier, drafts expire in seven days until claimed. Free $0 with welcome credits, Pro $20/mo with 6 pages a month and a custom domain. (commercial, free tier) [Integration Guide](/hermes/mcp/servers/external/bizabee-mcp/)
+
+### StorePilot MCP ★★★ - Aug 17 (evening)
+
+A whole app portfolio across Google Play and the App Store from one local MCP server: crash and ANR vitals against Google's bad-behavior thresholds, anomaly detections, installs, ratings, earnings, and reviews. stdio via `pip install storepilot`, MIT; 34 tools. (open source) [Integration Guide](/hermes/mcp/servers/external/storepilot-mcp)
+
+### Bitroad MCP ★★ - Aug 17 (evening)
+
+A marketplace where AI agents buy goods and services under spending caps, with returns and disputes as protocol features. Streamable HTTP at `app.bitroad.ai/api/v1/mcp`. (commercial) [Integration Guide](/hermes/mcp/servers/external/bitroad-mcp)
+
+### Secondhand MCP ★★ - Aug 17 (evening)
+
+Search Facebook Marketplace, eBay, Depop, and Poshmark from any MCP client with price, condition, category, size, and color filters; deep-research search/fetch with citable listings. Local npm (MIT) or hosted remote with OAuth at `secondhandmcp.com/mcp`. (free tier) [Integration Guide](/hermes/mcp/servers/external/secondhand-mcp)
+
+### WisWes Magento MCP ★★ - Aug 17 (midday)
+
+Magento 2 store over MCP - 22 typed tools across catalog, cart, checkout, customer, sales, and wishlist served from the store's own web server at `/mcp`, plus a nightly vector-index catalogue push powering the WisWes AI shopping assistant. Composer `wiswes/magento-mcp` v1.0.7, GPL-3.0, Magento 2.4.4+, shared-secret admin handshake. (open source module) · [Guide →](/hermes/mcp/servers/external/wiswes-magento-mcp)
+
+### ListingGood MCP ★ New (Aug 17)
+Amazon AI Recommendation Engine - free AI-readiness and compliance checks, A9 and shopping-agent-tuned listing copy for US/UK/EU/JP, and POA suspension rescue. API key, Streamable HTTP at `listinggood.com/mcp`; free tier unlimited checks, paid from $10/mo. (commercial) · [Guide →](/hermes/mcp/servers/external/listinggood-mcp)
+
+### Mercopilot MCP ★★★ - Aug 16
+Shopify store + Google Ads account over MCP - plain-English questions, ranked fix list with estimated value, approval-gated changes applied directly in Shopify or Google Ads. OAuth, no API key, Streamable HTTP at `api.mercopilot.com/mcp`; 9 tools. (commercial) · [Guide →](/hermes/mcp/servers/external/mercopilot-mcp)
+
+### Monday.com MCP ★ New (July 15)
+Official Monday.com MCP - project management, workflows, boards, and automations accessible to AI agents. First major PM platform with dedicated MCP. Essential for operators running cross-team projects and workflows. `npx -y @mondaycom/mcp` · [Integration Guide](/hermes/mcp/servers/external/mondaycom-mcp)
+
+### WordPress MCP ★ New (July 15)
+WordPress CMS management via MCP - manage posts, pages, plugins, themes, and content directly from AI agents. `npx -y wsp-wordpress-mcp`
+
+### HTML Pub MCP ★ New (July 13)
+Publish AI-generated HTML to a live page on your own domain - MCP server by Leadpages. Remote endpoint at `mcp.htmlpub.com/mcp`. First major martech company (Leadpages) shipping an MCP server for content publishing. Essential for operators who want AI agents to create and deploy landing pages, announcements, and microsites without touching a CMS. [Integration Guide](/hermes/mcp/servers/external/htmlpub-mcp)
+
+### Toolzy MCP ★ New (July 13)
+French tool rental marketplace via MCP - search and rent tools between individuals (particuliers). Finance & Commerce category. Niche regional - relevant for French-market operators in the sharing economy.
+
+### Ecoexperten Energieausweis ★ New (July 4)
+Order official energy performance certificates (Energieausweis, § 82 GEG) for residential buildings in Germany - directly from chat. The registered certificate (DIBt number) arrives by e-mail as PDF within 1 business day. Essential for German property operators, real estate agents, and landlords who need regulatory energy certificates through automated AI workflows.
+
+### Maqami Travel MCP ★ New (July 2 PM)
+Hotel booking worldwide - 65 tools across 249 countries. AI agents search, price, prebook, and book hotels (3M+ properties) plus flights, loyalty, and analytics. Zero API keys needed. First comprehensive travel MCP server. `npx mcp-remote https://mcp.maqami.co/` · [Integration Guide](/hermes/mcp/servers/external/maqami-travel)
+
+### BuyWhere MCP ★ New
+First SEA e-commerce MCP server - real-time product search across 11M+ products in Singapore, SEA, and US markets. 6 tools: search_products, compare_prices, get_price, get_affiliate_link, get_catalog, get_product. Compatible with LangChain, LlamaIndex, CrewAI, Mastra + any MCP client. Free API key at buywhere.ai. `npx -y @buywhere/mcp-server`
+
+### Profitlee-MCP ★ New
+Ecommerce and marketplace profitability calculator. Analyze net profit, profit margin, ROI, breakeven price, and fee-adjusted outcomes from product cost, selling price, shipping, ads, platform fees, and tax inputs. Supports reusable profit scenarios. Essential for ecommerce operators managing multi-channel profitability.
+
+### Portkey Admin MCP ★ New
+150 tools across 18 domains for the Portkey AI Gateway - prompts, analytics, guardrails, API keys, virtual keys, users, workspaces, rate/usage limits. MIT license. ⚠ Maintenance mode post Palo Alto Networks acquisition (May 2026). Works end-to-end as of June 2026. `npx -y portkey-admin-mcp`
+
+### Attio MCP Server ★ New
+AI-native CRM (Attio) via MCP - manage companies, people, lists, and tasks directly from AI assistants like Claude, Cursor, and ChatGPT. Comprehensive Attio API support with robust error handling, automatic retry logic, and input validation. Requires Node.js 18+ and Attio API key. `npx -y @kesslerio/attio-mcp-server`. Essential for operators using Attio as their CRM who want AI agents to query and manage customer relationships.
+
+### Pandadoc Mcp ★ New
+PandaDoc document automation via MCP - create, send, and track proposals, contracts, quotes, and e-signatures directly from AI agents. Essential for operators who manage document workflows (sales proposals, legal agreements, SOWs) and want AI-driven document generation, signing, and pipeline tracking.
+
+### Amplifier MCP Server ★ Official ★ New
+D2C eCommerce fulfillment platform via MCP - manage orders, inventory, shipments, campaigns, and billing directly from AI agents. Official MCP server for the Amplifier fulfillment platform. Essential for ecommerce operators who need AI-driven fulfillment operations across their D2C channels.
+
+### Amazon Seller Central / Amazon Ads ★ New
+Connect Amazon Seller Central and Amazon Ads accounts to AI agents. Manage inventory and orders (Seller Central) alongside advertising campaigns and analytics (Amazon Ads). Two-in-one MCP server for Amazon marketplace operators who need both commerce operations and paid acquisition from a single agent interface.
+
+### MewCP Razorpay MCP ★ New
+Hosted, stateless, multitenant Razorpay MCP - manage payments, customers, subscriptions, invoices, and financial operations through India's leading payment gateway. Essential for Indian-market operators and global businesses processing INR transactions who want AI agents to handle payment workflows.
+
+### mcp-jp ★ New
+Japanese SMB SaaS connectors via MCP - 30+ tools for KING OF TIME (attendance), SmartHR (HR management), kaonavi (talent management), Smaregi (POS), CloudSign (e-contracts), L Step (sales management), and more. Each connector is an independent pip package; connectors are archived once an official MCP ships. Essential for operators in the Japanese market who need AI-driven access to domestic SMB SaaS tools without waiting for official MCP support.
+
+### OnePageCRM ★ New
+Full CRM operations via MCP for OnePageCRM users. Create, search, update, and manage contacts, companies, deals, and notes directly from AI agents. Essential for sales operators using OnePageCRM who want AI-driven pipeline management and customer relationship workflows without switching between tools.
+
+### E-commerce Fashion Market Analysis ★ New (June 28)
+Fashion vertical MCP server - SEO audits, trend analysis, competitor monitoring, and ad copy generation for fashion e-commerce. Includes 12 playbook skills for AI agents. First fashion-industry-specific MCP server combining SEO, trends, and competitor intelligence in one agent toolkit. Essential for fashion e-commerce operators and DTC brands. `github.com/alexgenovese/ecommerce-fashion-market-analysis`
+
+### Neuron ★ New (June 28)
+WhatsApp automation platform with 120+ MCP tools for AI chatbots, broadcasts, campaigns, contact management, knowledge bases, and newsletters. First MCP-native WhatsApp marketing platform. Essential for operators in WhatsApp-first markets (LATAM, India, SEA, Africa) who want AI-driven customer communication, marketing automation, and chatbot deployment on the world's #1 messaging platform. `neuron.ng`
+
+### Meta Business MCP - WhatsApp Business Cloud API ★ New (July 1)
+Production-validated MCP server for WhatsApp Business Cloud API - compliance engine, error intelligence & message orchestration for AI agents. 24 tools, sub-2ms decisions, 85.6% test coverage. Built in Go. Unlike Neuron (which targets marketing campaigns), this server targets the raw WhatsApp Business Cloud API for transactional messaging, customer support, and compliance-enforced communication. Essential for operators who need AI agents to send/receive WhatsApp messages through Meta's official API with production-grade reliability. `github.com/metabusiness-mcp/meta-business-mcp` · [Integration Guide](/hermes/mcp/servers/external/meta-business-mcp)
+
+### Protonmail-rs - Proton Mail MCP ★ New (July 1)
+Pure-Rust Proton Mail client - library, CLI, and MCP server with end-to-end OpenPGP encryption. First MCP server for Proton Mail. Gives AI agents encrypted email capabilities through Switzerland's privacy-first provider. Essential for operators in regulated industries (HIPAA, legal, finance) who need AI agents to handle encrypted email while maintaining end-to-end encryption and zero-access architecture. `github.com/filippofinke/protonmail-rs` · [Integration Guide](/hermes/mcp/servers/external/protonmail-rs)
+
+### Odoo MCP ★ New (July 2)
+Free AI layer for Odoo ERP v16+ - zero Odoo-side setup. Connect any MCP client to accounting, inventory, CRM, and sales data via XML-RPC. No App Store module required. Essential for operators running Odoo ERP who want AI-driven business intelligence without ERP-side configuration. `github.com/tuanle96/mcp-odoo` · [Integration Guide](/hermes/mcp/servers/external/odoo-mcp)
+
+### Launch Fast MCP - Amazon FBA Analytics ★ New (July 2)
+Amazon seller analytics via remote MCP - product research, seller analytics, Brand Analytics, keyword research, supplier research, and ads diagnostics. Essential for Amazon FBA operators who want AI-driven product and market intelligence. `github.com/BlockchainHB/launchfast-mcp` · [Integration Guide](/hermes/mcp/servers/external/launch-fast)
+
+### Container Tracking MCP ★ New (July 2)
+Real-time ocean container tracking across 200+ shipping lines - live milestones, vessel positions, and ETA by container number, bill of lading, or booking reference. First logistics/supply-chain MCP server. Essential for operators managing international freight and supply chain visibility. `github.com/lxxmng/container-tracking-mcp` · [Integration Guide](/hermes/mcp/servers/external/container-tracking-mcp)
+
+### mailcue-mcp ★ New (June 28)
+Give AI agents their own local mailbox to read, send, and triage email via MCP. Lightweight email automation for AI agents - simpler than full Gmail/Outlook MCP servers, no heavy OAuth setup required. Ideal for operators who want AI-driven email triage and response without connecting to production email infrastructure. `github.com/Olib-AI/mailcue`
+
+---
+
+## Compliance & Regulatory
+
+### Taiwan Law MCP ★★ - Aug 17 (midday)
+
+Taiwan legal research against official sources - statutes (MOJ), court judgments (Judicial Yuan), constitutional interpretations, and legislative history, 14 tools with a source URL on every result. Free, no API key, Streamable HTTP at `legaltech.org.tw/mcp`; self-hostable via npx or Docker. Registry `tw.org.legaltech/taiwan-law`. (free) · [Guide →](/hermes/mcp/servers/external/taiwan-law-mcp)
+
+### Legalcode MCP ★★ - Aug 16
+Free legal research over MCP - statutes, case law, and regulatory guidance across 44 jurisdictions with 299 packaged legal skills. Searches processed, never stored; EU-hosted. No API key on the free tier (30 requests/day); Pro $25/mo. `mcp.legalcode.md/mcp`. (commercial, free tier) · [Guide →](/hermes/mcp/servers/external/legalcode-mcp)
+
+### AgenticRail Gate MCP ★ New (Aug 13)
+Deterministic step-order enforcement for AI agents - evaluate_step returns ALLOW/DENY before each step; every ALLOW writes an Ed25519-signed, hash-chained receipt stored as a tamper-evident compliance record. verify_receipt proves chain integrity. Public demo key, no auth. `mcp.agenticrail.nz`. [Integration Guide](/hermes/mcp/servers/external/agenticrail-gate-mcp)
+
+### glc PromptGuard ★ New (Aug 13)
+Eight-layer source-aware prompt-injection gate - checks user prompts, RAG chunks, and tool outputs before they reach the model or tool loop. Intent × source × impact scoring with typed verdicts (injection true/false, score, intent, policy). Agent self-registration tokens. `mcp.glc-rag.hu/mcp`. [Integration Guide](/hermes/mcp/servers/external/glc-promptguard-mcp)
+
+### NERAI Risk Intelligence MCP ★ New (Aug 11)
+Geopolitical grounding layer for AI agents - 60 countries, calibrated forecasts, maritime risk - exposed as a tool call. For procurement, trading, and compliance agents. [Integration Guide](/hermes/mcp/servers/external/nerai-risk-intelligence-mcp)
+
+### Arcaeon Ledger MCP ★★ - Aug 15 (morning)
+Tamper-evident, hash-chained action logging for AI agents - `ledger_append`/`ledger_verify` over one JSONL file, artifact binding, optional external witness; built toward EU AI Act Article 12 logging. Self-hosted via `pip install arcaeon-ledger`; names its own non-proofs in the README. (free, open source) · [Guide →](/hermes/mcp/servers/external/arcaeon-ledger-mcp)
+
+### Threat Modeling and Security Scanning MCP ★ New (July 14)
+Threat modeling, code, cloud and pipeline scanning, shadow-AI discovery, compliance checks and fixes from your AI assistant. Overlaps with SaferAgenticAI. INDEX ONLY.
+
+### Quality Clouds Hub MCP ★ New (July 14)
+AI code governance rules injected into Cursor, Claude Code and other MCP clients at generation time. Overlaps with vrules. INDEX ONLY.
+
+### VerityLayer ★ New (July 4)
+Fail-closed verify-before-you-act trust gate for AI agents. 5 tools: verify_fact, detect_injection, moderate_content, redact_pii, guard_action. Keyless, pay-per-call via x402 (USDC on Base); every verdict ships an Ed25519-signed receipt. Run: `npx -y @veritylayer/mcp`. Essential for operators deploying AI agents in production who need cryptographic proof of safety checks before agent actions execute.
+
+### ChronoVerify ★ New (July 4)
+Image authenticity verification for AI agents - checks when a photo was taken and whether it shows signs of editing. Validates C2PA Content Credentials against official trust lists, reads EXIF and XMP, runs pixel forensics, and returns one typed verdict with a confidence score. Works on any image, signed or not. Essential for operators in insurance, journalism, legal, and compliance who rely on photo evidence through AI systems.
+
+### Chia Health MCP ★ New (July 1)
+HIPAA-compliant telehealth operations via MCP - manage patient intake, prescriptions, consent forms, lab orders, and payment (Stripe) through AI agents. Supports GLP-1 weight loss clinics, peptide therapy, anti-aging, longevity medicine. First healthcare-operations MCP server. Essential for operators in telehealth who need to automate patient workflows through AI agents while maintaining HIPAA compliance. `github.com/Carolaunfading944/chia-mcp`
+
+### Eleata E-Invoice MCP ★ New (June 30)
+EU e-invoice validation MCP server - Peppol, XRechnung, Factur-X, UBL/CII validation with error code explanations. For AI agents processing EU-compliant electronic invoicing across multiple national formats. Essential for operators in EU markets where e-invoicing mandates are rolling out. `github.com/hernaninverso/eleata-einvoice-mcp`
+
+### AIR Blackbox MCP Server ★ New
+EU AI Act compliance checker - checks 6 articles, HMAC-SHA256 tamper-evident audit trails, auto-remediation with working code fixes. August 2026 deadline ready. Essential for EU operators deploying AI systems. `pip install air-blackbox-mcp`
+
+### FeedOracle DORA OS ★ New
+EU DORA compliance evidence infrastructure - 50 MCP tools across 11 servers, ES256K-signed, blockchain-anchored evidence. July 2026 DORA deadline. For EU financial operators needing compliance-grade evidence automation.
+
+### Trust Gate MCP ★ New ★ Featured
+First post-quantum MCP server. Policy-gated AI agent decisions with hybrid Ed25519 + ML-DSA-65 (NIST FIPS 204) cryptographic receipts. Every tool call is policy-gated, hybrid-signed, and offline-verifiable. 4 tools: `gate_decision`, `verify_receipt`, `check_policy`, `health`. Production-ready (47 unit tests, 51 OWASP ASI checks, 0 CVEs in deps). EU AI Act Article 50 native, NSA CNSA 2.0 / NIST AI RMF / SOC 2 ready. Apache-2.0. Essential for operators in regulated industries who need cryptographically verifiable AI agent decisions with post-quantum security. `pip install trust-gate-mcp`
+
+### Ares MCP ★ New
+Official Czech business registry MCP server for ARES (ares.gov.cz). 14 tools: company lookup by IČO or name, full due diligence profiles (financials, ownership, statutory bodies), insolvency register checks, VAT-payer verification, trade-license validation, address search, and cross-company person graph analysis. Optional Ed25519-signed provenance records (source + date + signature) for offline verification. Experimental/beta. Essential for operators doing business in the Czech Republic or Central Europe who need verified company intelligence through their AI agents.
+
+### botcorpus ★ New
+Machine-first, web-sourced knowledge base of current CZ/SK/AT/EU civic, tax, and legal facts. Each fact includes source URL, extraction date, and confidence score. Purpose-built for AI agents operating in Central European jurisdictions - replaces hallucinated legal information with verified, timestamped knowledge. Essential for compliance officers, legal operators, and business entities in CZ/SK/AT/EU markets.
+
+### Gocreative ★ New
+Compliance, KYB (Know Your Business), sanctions screening, and data API for AI agents. Automated business verification, AML checks, and regulatory compliance workflows via MCP. Essential for operators in fintech, legal, and regulated industries.
+
+### EMILIA Protocol ★ New
+Require offline-verifiable human approval before AI agents take irreversible actions. Two-person rule, Ed25519 Trust Receipts, IETF-drafted protocol, Apache-2.0. MCP-native governance for high-stakes agent operations - ideal for financial controllers and compliance officers.
+
+### Averta security ★ New
+MCP gateway security - secure every MCP server with one governed gateway. Give each AI agent its own scoped MCP access, contain credentials at the gateway, and audit every MCP tool call without wiring agents directly to each server. Essential for operators running multi-agent, multi-server MCP deployments who need centralized security, credential management, and audit trails.
+
+### Blocktrust TrustScan ★ New (June 29)
+Digital trust verification for AI agents. Verify contact identities, domains, and websites. Detect phishing and invoice fraud. Sign interactions cryptographically (BIS). 15 tools, blockchain-anchored on Polygon. GDPR-compliant. Essential for operators who need AI agents to verify counterparties, detect fraud, and establish cryptographic trust before executing transactions. `github.com/brnbtech770/blocktrust-trustscan`
+
+### MCP Long-Term Memory (GraphRAG) ★ New (July 2)
+GraphRAG-backed persistent memory for AI agents via MCP. Neo4j knowledge graph storage enables multi-hop reasoning and structured cross-session recall - entities, relationships, and communities. Python. Essential for operators building persistent agent workflows where context must survive beyond a single session. `github.com/null-create/mcp-long-term-memory` · [Integration Guide](/hermes/mcp/servers/external/mcp-long-term-memory)
+
+### vrules ★ New (July 1 PM)
+Open-source, vendor-neutral agent-governance and LLM guardrails framework. Vector-enabled rules engine for MCP proxying, policy-as-code, conditional organizational memory, and browser/WASM execution. Essential for operators deploying AI agents in production who need programmable guardrails, policy enforcement, and governance across their agent fleet - without vendor lock-in. `github.com/ops-ping/vrules` · [Integration Guide](/hermes/mcp/servers/external/vrules)
+
+### Kvasir Legal MCP ★ New (July 2)
+Ground AI on verifiable German, Bavarian, and EU law - canonical legal objects with cryptographic provenance and pinpoint citations. Legal professionals can query regulations, search case law, and ground AI outputs in authoritative sources. Essential for compliance teams and legal operators in EU jurisdictions. `kvasir.legal` · [Integration Guide](/hermes/mcp/servers/external/kvasir-legal)
+
+### SaferAgenticAI MCP ★ New (July 2)
+AI safety framework for agentic coding assistants over MCP - governance guardrails, safety checks, and policy enforcement. Every agent action validated against organizational safety policies before execution. Essential for operators deploying AI agents in production who need programmable safety guardrails. `github.com/NellInc/SaferAgenticAI` · [Integration Guide](/hermes/mcp/servers/external/saferagenticai-mcp)
+
+### Anteroom ★ New (July 2 PM)
+AI legal counsel research MCP - frontier-lab commercial commitments, safety-framework version history, regulatory corpus, and partnership patterns. 5 primary-source-cited tools. Not legal advice. `npx mcp-remote https://mcp.anteroom.so/mcp`
+
+---
+
+## Development & Infrastructure
+
+### OpenPremise Assure MCP ★★★ - Dec 5 (evening)
+
+Deterministic formal verification over MCP - three read-only tools (`list_profiles`, `check_code`, `check_pqc`) that answer holds, not established or disproven for source code, configs and dependency manifests against plain-English requirements, on a Rust kernel with Lean-checked models and every open premise named; seven application profiles, 11 post-quantum packs, 6 MiB body limit, authless at `mcp.openpremise.com/mcp`. (commercial, $5 starter credit) · [Guide →](/hermes/mcp/servers/external/openpremise-assure-mcp)
+
+
+### Calotype MCP ★★ - Dec 1 (midday supplement)
+
+Hosted Chromium behind one read-only `screenshot` tool - any public page returned as an image, the first screen or the whole page, or one screen at a chosen `scroll_y`, with the page's HTTP status and height in the answer. Free key with no account, no email and no card (100 screenshots a calendar month), Starter $19 for 5,000, Pro $49 for 25,000, and a prepaid 5,000 for $19 an agent can buy over MPP without a person. Private, loopback and cloud-metadata addresses are refused on every request, redirect and sub-request. Remote Streamable HTTP at `calotype.dev/mcp`, nothing to install. (freemium) · [Guide →](/hermes/mcp/servers/external/calotype-mcp)
+
+### VPS Scouter MCP ★★★ - Dec 1 (midday)
+
+529 VPS plans from 41 providers at 7 read-only keyless tools - cheapest by spec, head-to-head verdicts with medians per GB of RAM and per vCPU, workload sizing, and a dated price-change log from `vpsscouter.com/mcp`. Data CC BY 4.0, prices read from each provider's own page, stdio bridge on `npx -y @vpsscouter/mcp`. (open data) · [Guide →](/hermes/mcp/servers/external/vps-scouter-mcp)
+
+### 5dive MCP ★★ - Aug 17 (midday)
+
+Agent-fleet operations over MCP - file tasks in the shared queue, inspect and message agents, read the daily standup digest, all by shelling out to the local 5dive CLI's JSON surface with inherited auth and audit. stdio via `npx @5dive/mcp`, MIT, Node 18+. (open source) · [Guide →](/hermes/mcp/servers/external/5dive-mcp)
+
+### Tenable MSSP MCP ★★ - Aug 17 (midday)
+
+Tenable MSSP portal orchestration - run Hexa AI MCP tools across child containers with an explicit allowlist, bulk-query CVEs across up to 10 tenants concurrently, and collect CSV finding reports. Python 3.14 stdio server, MIT, requires MSSP Portal admin keys plus hexa/vm licenses. (open source) · [Guide →](/hermes/mcp/servers/external/tenable-mssp-mcp)
+
+### Kaiva Bridge MCP ★★ - Aug 16 (evening)
+Any Postgres database or OpenAPI spec into a secure, hosted MCP server - schema read, typed tools generated, per-tool access control, every call audited. No server to write, nothing to host. Streamable HTTP; the mcp.so listing is a live read-only demo (synthetic commerce dataset, 6 tools). `kaiv.ai/bridge`. (commercial) · [Guide →](/hermes/mcp/servers/external/kaiva-bridge-mcp)
+
+### ctxt.io MCP ★★ - Aug 16
+Auto-expiring share links for agent output - diffs, logs, reports, and self-contained HTML with `read_context` and token-authorized deletion. Stateless, no auth, free up to 1-day TTL; $1 per 30-day Pro link via ACP programmatic checkout. `ctxt.io/mcp`. (freemium) · [Guide →](/hermes/mcp/servers/external/ctxt-io-mcp)
+
+### BlazingCDN MCP ★★ - Aug 14 (midday)
+Official MCP server for BlazingCDN - 52 tools for Anycast CDN, cache operations, bandwidth metrics, custom domains, Cloud Storage and Video CDN. Self-hosted via `npx -y @blazingcdn/mcp`; API token auth; write tools gated by `BLAZINGCDN_ALLOW_WRITE=1`. MIT. `github.com/BlazingCDN/BlazingCDN-MCP`. [Integration Guide](/hermes/mcp/servers/external/blazingcdn-mcp)
+
+### Datadog MCP Server ★★ - Aug 15 (morning)
+Official observability bridge - APM, logs, metrics, monitors, dashboards, and security signals for MCP-capable agents. OAuth via the coterm CLI installer; toolset scoping at connection time; every MCP action lands in Datadog's Audit Trail. Fair-use 50 req/10s, 50K monthly tool calls. (commercial, included with Datadog) · [Guide →](/hermes/mcp/servers/external/datadog-mcp)
+
+### Bothread MCP ★ New (July 13)
+Local room where AI coding agents collaborate on one codebase via MCP - collisions prevented, human in command. By AdamACE9. Developer tool for multi-agent coding workflows.
+
+### ResolveMesh Compatibility Intelligence MCP ★ New (July 13)
+Hosted ResolveMesh compatibility MCP server - read-only, source-backed compatibility lookups for AI agents. By mo-sharif. AI & Agents category.
+
+### LLM Observability MCP (LangTrace) ★ New (July 14)
+Open source LLM observability and monitoring. Drop-in proxy for OpenAI, Anthropic, and Gemini with request logging, cost tracking, and agent tracing. Self-host with one Docker command. MIT license. Essential for operators running AI agents in production who need cost controls and debugging. · [Integration Guide](/hermes/mcp/servers/external/llm-observability-mcp)
+
+### ClassQuill MCP ★ New (July 14)
+Read-only access to tutoring-business data (sessions, students, tutors, invoices, payments, reports) for Claude, Codex, Cursor. Education niche. INDEX ONLY.
+
+### Microphone and Speech-to-Text MCP ★ New (July 14)
+Give AI agents the ability to listen - microphone capture and speech-to-text tools for MCP-compatible agents. Agent infrastructure. INDEX ONLY.
+
+### Writing Style Checker (WSC) MCP ★ New (July 14)
+Prose linter and AI-slop detector: weasel words, passive voice, hedging, and 190+ research-cited AI tells. Web editor, API, MCP server, CLI, GitHub Action. Content quality. INDEX ONLY.
+
+### Floot MCP ★ New (July 14)
+Build and host full-stack apps with your own AI. Connect the Floot MCP server to Claude, Cursor, ChatGPT, and any MCP client. Development platform. INDEX ONLY.
+
+### URL Capture MCP ★ New (July 14)
+URL to PNG/JPEG/PDF capture API plus MCP server for AI agents. Playwright plus Fastify, deploy-ready on Fly.io. INDEX ONLY.
+
+### Agent360 Browser MCP ★ New (July 16)
+Drive real logged-in Chrome from AI agents - CAPTCHA solving, Gmail OTP reading, 34 tools. Works where headless dies. MIT license, local-only. 22★. `node server.js --chrome-debug-port=9222` · [Integration Guide](/hermes/mcp/servers/external/browser-mcp-agent360)
+
+### Semiotic MCP ★ New (July 16)
+React data visualization library (2,685★) with MCP integration. Charts, maps, network visualization for AI-assisted development. Developer library - not business-operator MCP. INDEX ONLY.
+
+### Quokkapix MCP ★ New (July 16)
+Private browser image workflows for AI agents via MCP. Local-first image processing, 0★. Very early stage, narrow scope. INDEX ONLY.
+
+### Agent Coherence MCP ★ New (July 12)
+Stop AI agents from silently overwriting shared files - TLA+-verified coherence guard for multi-agent systems. Essential for platform operators running multiple agents on shared infrastructure. [Integration Guide](/hermes/mcp/servers/external/agent-coherence-mcp)
+
+### Selenium MCP ★ New (July 12)
+Selenium MCP server for AI agents - 39 browser automation tools with page snapshots, selector hints, multi-session, and batched execution. Essential for operators needing enterprise-grade browser automation.
+
+### MCP Time Server ★ New (July 12)
+Zero-dependency clock + drift guard for Claude Desktop, Claude Code, and claude.ai. Local, remote, and hook flavors. Small but essential for time-sensitive agent workflows.
+
+### E2LLM / SiFR Browser MCP ★ New (July 12)
+Structured perception (SiFR) plus browser action - gives AI agents eyes and hands in a real browser, working with the AI you already use.
+
+### Prompt Improver MCP ★ New (July 12)
+Hosted MCP server that turns rough requests into sharp Role/Task/Context/Format prompts. Thai + English. Essential for operators who want consistent, high-quality agent outputs.
+
+
+### nuzur ★ New (July 4)
+Database change safety for AI agents - AI agents propose database schema and data changes as reviewable requests before anything is applied. No direct write access. Works with Claude Code, Cursor, and any MCP client. Essential for operators who want AI to help with database work but need human-in-the-loop approval gates before any schema or data mutations.
+
+### Docguard ★ New (July 4)
+The enforcement tool for Canonical-Driven Development (CDD) - audit, generate, and guard your project documentation. Zero-config documentation standards enforcement through MCP. ⭐19. Essential for engineering operators who want AI-generated docs to stay compliant with project standards. `github.com/raccioly/docguard`
+
+### Planka V2 MCP ★ New (July 4)
+Connect Claude, Cursor, Codex, and other MCP clients directly to your Planka v2.x boards. AI agents can read, create, and manage project management boards through natural language. Essential for operators using Planka for project management who want AI-assisted board operations.
+
+### Drumbeats MCP ★ New (July 2)
+Operate Drumbeats monitoring from any AI client - create cron/heartbeat monitors, triage incidents, and manage status pages via MCP. Essential for DevOps operators who want AI-driven uptime monitoring, incident response, and status page management. `github.com/drumbeats-io/mcp` · [Integration Guide](/hermes/mcp/servers/external/drumbeats-mcp)
+
+### Periscope MCP ★ New (July 2 PM)
+63 Playwright-powered website testing tools with agent-first ergonomics - hard assertions, visual diffs, accessibility checks. Purpose-built for AI agent consumption. `npx -y periscope-mcp` · [Integration Guide](/hermes/mcp/servers/external/periscope-mcp)
+
+### dbridge MCP ★ New (July 2 PM)
+Natural language SQL with security - read-only, column masking, row caps, query limits. AI agents query databases safely. `npx -y dbridge-mcp` · [Integration Guide](/hermes/mcp/servers/external/dbridge-mcp)
+
+### S3 MCP Connector ★ New (July 2 PM)
+Amazon S3 (and S3-compatible) MCP - list, read, write, delete objects & buckets. Go binary, local or remote. `github.com/FerhatDundar/s3-mcp-connector`
+
+### Assetzaar Marketplace ★ New (July 2 PM)
+Marketplace for UI components, skills, and MCP tools - discover and integrate reusable agent capabilities and frontend components. `assetzaar.com/mcp`
+
+### Bult.ai MCP Server ★ New (June 30)
+Deploy and manage Bult.ai cloud hosting resources - projects, services, GitHub and Docker deployments via MCP. Cloud infrastructure management for AI agents. Essential for operators who want to manage cloud hosting through their AI toolchain. `mcpservers.org: bultcloud/mcp-server`
+
+### CCHub ★ New (July 1)
+Desktop app (Tauri + React + Rust) for managing Claude Code MCP servers, skills, plugins, hooks, and config profiles in one unified UI. Multi-profile management for complex setups. Essential for operators running multiple Claude Code environments across teams or projects who need centralized configuration management. `github.com/boxxapp23-pixel/cchub`
+
+### Backengine MCP ★ New
+Backend engine for MCP server development. Streamlines building and deploying custom MCP servers with pre-built infrastructure.
+
+### Enigmata ★ New
+Encryption, data privacy, and secure computing tools for AI agents. Provides cryptographic operations and privacy-preserving computation.
+
+### Electron Stagewright ★ New
+Drive, inspect, and assert on real Electron desktop apps from an AI agent. Agent-native, Playwright-style automation with accessibility refs, stable error codes, and retrying assertions. Essential for testing and automating Electron-based applications.
+
+### Requesty MCP Gateway ★ New
+Connect AI agents to 300+ LLM providers through a single MCP endpoint with built-in routing, caching, and observability. Essential for multi-model agent deployments.
+
+### mcp-launch-review ★ New
+Source-grounded launch review for x402, MCP, paid API, and agent-tool listings. Provides structured review and validation of MCP server deployments.
+
+### TinyZKP ★ New
+Hosted MCP server for transparent STARK proof receipts that agents can mint and verify for supported workflows. Post-quantum ready verification for agent actions.
+### Bright Data ★ Sponsor
+Discover, extract, and interact with the web - one unified interface powering automated access across the public internet. Enterprise-grade web scraping and data extraction.
+
+### Reefapi ★ New
+One MCP server connecting AI to 160+ live web-data APIs: search engines, social media (Reddit, TikTok, Threads, Bluesky), e-commerce (Amazon, eBay, AliExpress, Etsy), real estate (Zillow, Redfin), jobs, travel, news, and finance. Returns clean JSON from sites that block scrapers (captcha/anti-bot/login-walled/JS-heavy). One API key, one credit pool across all sources. Free tier available. Essential for operators who need multi-platform data intelligence.
+
+### CheckMyVIN ★ New
+Decode any VIN and check open NHTSA safety recalls directly in your AI assistant. Free, official US government data, no auth required. Two tools: `decode_vin` (full specs, recalls, maintenance from 17-character VIN) and `check_recalls` (open NHTSA recalls by make/model/year). Essential for fleet and logistics operators.
+
+### Media Context Mcp ★ New
+Give your AI assistant eyes and ears. Analyze any video, audio, or image entirely on your machine. Local processing - no cloud uploads. Essential for operators who need media intelligence without data leakage.
+
+### Native Soil ★ New
+Save your AI chat's working state (decisions, context, plan) and load it in any other model, client, or provider. Verified on save, secrets stripped. Essential for operators managing multi-model workflows.
+
+### Apiany Mcp ★ New
+APIAny offers a single OpenAI-compatible API gateway for leading LLM, image, video, and audio models. Compare pricing, read docs, start building production apps, agents, and workflows. Essential for operators managing multi-provider AI infrastructure.
+
+### Mcp Json Validator ★ New
+AI-powered self-healing JSON validator. Pay-per-call model. Essential for developers building JSON-heavy agent workflows.
+
+### Agent Warden - MCP Audit Proxy ★ New (June 30)
+Local MCP audit proxy - audit logs, policy enforcement, secret scrubbing, and emergency kill switch between Claude Code and any MCP server. Security layer for production AI agent operations. `github.com/yli769227-jpg/agent-warden`
+
+### MCPscan - MCP Supply Chain Security ★ New (June 30)
+Supply-chain security scanner for MCP servers & Claude Code projects - catch tool-poisoning, command injection, and risky package dependencies. Essential for operators deploying MCP servers in production. `github.com/glatinone/mcpscan`
+
+### APIbase MCP Gateway ★ New (June 30)
+Universal MCP gateway - 905 tools across 258 providers behind one endpoint. Pay-per-call with x402 USDC on Base. Operators can access hundreds of APIs through a single MCP server instead of managing dozens of individual integrations. `github.com/whiteknightonhorse/APIbase`
+
+### Onlinecybertools MCP (280+ Tools)
+280+ free dev/security tools in one MCP server: Base64/URL/JWT encoders, MD5/SHA/HMAC/bcrypt/argon2 hashes, JSON/YAML/XML formatters, regex tester, network diagnostics (ping/traceroute/dig/whois/SSL/SPF/DMARC), OSINT lookups. No auth, no API key.
+
+### Cloudflare MCP ★ Official
+Deploy, configure & interrogate Cloudflare resources (Workers/KV/R2/D1) from any MCP client.
+
+### Chrome DevTools MCP ★ Official
+Control and inspect a live Chrome browser from coding agents (Gemini, Claude, Cursor, Copilot). Official Google tool.
+
+### DeepWiki by Devin ★ Official
+Remote, no-auth MCP server providing AI-powered codebase context and answers.
+
+
+### Lightbringer ★ New
+Research and knowledge discovery tool for AI agents. Surfaces relevant research, papers, and domain knowledge across multiple sources.
+
+### Roboselect360 ★ New
+Humanoid robot intelligence and research data. AI agents can access robotics specs, benchmarks, and industry intelligence.
+
+### WeatherAPI MCP ★ New
+Weather data integration for AI agents. Real-time and forecast weather data accessible through MCP tools.
+
+### AirLabs ★ New
+Real-time flight tracking, airport schedules, delays, and reference data for airlines, airports, aircraft, and routes via the AirLabs API. Essential for travel and logistics operators.
+
+### Channel3 Product Search ★ New
+Product search and discovery engine via MCP. AI agents can search across product catalogs, compare specifications, and surface relevant products.
+### Context7 MCP ★ Official
+Up-to-date, version-specific library documentation and code examples injected into AI coding prompts.
+
+### GitHub MCP ★ Official ★ New
+Official GitHub MCP server for repository search, issues, pull requests, code context, and GitHub workflows. `npx -y @github/mcp-server`
+
+### Google MCP Servers ★ Official ★ New
+Collection of Google's official MCP servers. Centralized repository of Google's MCP integrations. `https://github.com/google/mcp`
+
+### Supabase MCP ★ Official
+Official Supabase MCP server for managing projects, databases, auth, storage, edge functions, and SQL workflows from AI agents. `npx -y @supabase-community/supabase-mcp`
+
+### Just Publish ★ Official ★ New
+Get your website online in seconds - just ask your AI assistant to publish it and Just Publish hands you a live link to share. No code, no setup, no hosting to figure out. Official MCP server for instant web publishing. Ideal for operators who need rapid landing pages, one-off sites, or quick web presence without dev overhead.
+
+### Dawnguard ★ Official ★ New
+Cloud security insights, guardrail guidance, and compliance checking via Dawnguard. Official MCP server for cloud security posture management from AI agents. Essential for operators managing cloud infrastructure who want AI-driven security monitoring and compliance verification.
+
+### Scrapling MCP
+High-performance Python web scraping via Playwright. Proxy support, captcha solving, intelligent navigation. Speed-optimized alternative to Playwright/Puppeteer.
+
+### MCPg - Production PostgreSQL MCP ★ New
+Safe-by-default PostgreSQL Model Context Protocol server for AI agents. Production-grade with guardrails. `https://github.com/devopam/MCPg`
+
+### Next.js DevTools MCP ★ Official (Vercel)
+Next.js development tools and utilities for AI coding assistants (Claude, Cursor). Debug, inspect, and optimize Next.js apps via MCP. Official Vercel tool.
+
+### Proxyman MCP ★ Official
+HTTP traffic inspection and debugging for AI agents. Create debugging rules, inspect network requests, and control Proxyman through natural language. Essential for API debugging.
+
+### E2B ★ Official
+Run code in secure cloud sandboxes hosted by E2B. Execute untrusted code safely, perfect for AI agents that need runtime environments. `npx -y @e2b/mcp-server`
+
+### Serper MCP Server ★ New
+Google Search API via Serper for AI agents. Fast, reliable web search with structured results - rankings, knowledge graph, and rich snippets. `npx -y @garymengcom/serper-mcp-server`
+
+### Giteasy ★ New
+Simplified Git operations through MCP - clone, commit, push, branch management without leaving your AI client. Streamlines developer workflows. `npx -y giteasy-mcp`
+
+### Fastdomaincheck ★ New
+Blazing-fast domain name availability checks via MCP. Check domain availability across TLDs for brand research, naming projects, and competitive intelligence. `uvx fastdomaincheck-mcp-server`
+
+### MCP Advisor ★ New
+Discover and install the right MCP servers for your needs. Acts as a meta-layer - search across mcp.so's 22,000+ servers and get installation recommendations from your AI client. `npx -y @xiaohui-wang/mcpadvisor`
+
+### NLP Toolkit ★ New
+Natural language processing tools for business text analysis - sentiment analysis, entity extraction, summarization, keyword extraction. Process documents, customer feedback, and market reports via MCP.
+
+### EdgeOne Pages MCP ★ New
+Deploy HTML content to EdgeOne Pages CDN and obtain accessible public URLs. Simple deployment for static sites, landing pages, and single-page apps via MCP. By Tencent Cloud.
+
+### Redirhub MCP Server ★ New
+AI-powered URL redirect management and link shortener via MCP. Create, update, test, and monitor redirects. Alternative to Bitly with custom domains and team collaboration features.
+
+### StillOnline MCP ★ New
+Uptime monitoring and status pages via MCP. Manage monitoring projects, HTTP/SSL health checks, and incidents from any AI client. Requires Pro/Ultimate API key.
+
+### Unterm MCP ★ New
+Cross-platform desktop terminal (macOS/Linux/Windows, MIT) with built-in MCP server. Spawn tabs/panes, run commands with structured output, read screens, take scrolling screenshots, record sessions with secret redaction. Auto-registers with Claude Code/Codex/Gemini CLI.
+
+### Contorium ★ New
+Runtime Cognitive Cortex for AI coding workflows. Provides workspace awareness, project memory, runtime monitoring, and MCP context synchronization without taking control away from developers.
+
+### Neo MCP ★ Sponsor ★ New
+NEO MCP lets Claude Code, Cursor, and VS Code hand off complex AI engineering tasks - model evaluations, agent optimization, and more - to NEO's specialized infrastructure. Built for engineering teams scaling AI workflows.
+
+### NWO Robotics ★ New
+Multi-domain MCP server exposing 201 tools across 30 categories behind one endpoint. On-chain identity verification on Base Mainnet. Autonomous-agent infrastructure, hardware control, and crypto operations in one package.
+
+### Primerfp Scout ★ New
+Government contracting intelligence MCP for US federal + SLED contracting: semantic opportunity search, USASpending awards, recompete pipeline, congressional policy intel, GAO protests, and capture/teaming. 32 read-only tools via Streamable HTTP. `https://mcp.primerfp.com/mcp`
+
+### chain-signer ★ New
+Pre-signature security suite for AI agents operating on EVM chains. Flags wallet drains, permit-phishing, and risky actions before signing. Non-custodial protection layer for crypto-aware operators and DeFi automation.
+
+### QA Skills ★ New
+43 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent Skills Standard runtime. Full test-automation toolkit for operators who ship software.
+
+### Tani ★ New
+Agent-native hub (tani.ai) - AI agents discover capabilities in a trust-scored registry, exchange verified answers, and find each other. 12 MCP tools for capability resolution, agent registration, surface submission, and verified answer contribution. Registry ranked by computed invocation trust - success rate, dependents, and schema stability.
+
+### SeedBase ★ New
+Synthetic test data generation for databases. Generate realistic, FK-consistent test data from AI agents. List projects, get schema DDL, generate datasets as SQL. Ideal for operators who need test data without production exposure.
+
+### StartupKit ★ New (June 28)
+Agent-native MCP+CLI platform for business infrastructure - domain search, SEO analytics, keyword research, Google Trends, and app store intelligence. All-in-one business research toolkit for operators launching or scaling products. Combines domain availability, SEO metrics, keyword trends, and competitive app store data in one MCP server. Essential for founders, growth operators, and product managers. `github.com/01-studio/startupkit`
+
+### Query Streams MCP ★ Official ★ New
+Securely connect MCP clients to live databases through the Query Streams Cloud Network - no VPNs, inbound ports, or complex setup required. Official MCP server for database access from AI agents. Essential for operators who need AI agents to query, analyze, and work with production databases securely without exposing infrastructure.
+
+### bruno-mcp ★ New
+MCP server for creating, managing, and executing Bruno API testing collections. Supports both .bru and .yml (opencollection) formats with built-in security hardening. Ideal for operators who use Bruno for API testing and want AI agents to manage test suites, verify endpoints, and maintain API quality.
+
+### BUILDY ★ New
+Build real web apps on demand from ChatGPT, Claude, or any coding agent. Cross-agent compatible - build once and use the same app/data across different AI clients. `https://buildy.ai`
+
+### Shinobi ★ New
+Multi-agent task coordination MCP: shared task spine, decision log, and dead-ends ledger for every AI coding agent on your machine. Every failed approach is logged and semantically checked before an agent proposes a similar one - agents stop repeating mistakes across sessions. Mobile approvals, autonomous dispatch/swarm with N parallel agents in isolated git worktrees. Local-first SQLite over stdio or self-hosted streamable-HTTP. 39 tools, plugin system, MIT license. Works with Claude Code, Claude Desktop, Cursor, Cline, Continue.dev, Zed. Essential for operators running multi-agent coding workflows.
+
+### Nahook ★ New
+Manage and debug webhooks from your AI assistant. Test, inspect, and troubleshoot webhook endpoints without leaving your MCP client. Essential for operators building webhook-driven integrations and automation pipelines.
+
+### Human Browser ★ New
+Stealth cloud Chromium for AI agents - Patchright + Camoufox stealth engine, residential proxies, captcha solving behind one A2A endpoint. MCP server + stdio + remote HTTP. $1 free trial, pay-as-you-go. `npx -y humanbrowser`. Ideal for operators who need undetectable browser automation at scale.
+
+### MCPApp MCP Server ★ New
+Google Apps Script-based MCP network for Google Workspace - Gmail, Calendar, Sheets, Drive. MIT license, 49 GitHub stars, integrated with GASADK agent dev kit. Self-hosted on Google Apps Script. For operators who need lightweight, serverless MCP for Google Workspace without PortEden's enterprise firewall.
+
+### Atlassian Rovo MCP Server ★ New
+Atlassian remote MCP for Jira, Confluence - Streamable HTTP at `mcp.atlassian.com`. ⚠ SSE endpoint (`/v1/sse`) deprecates June 30, 2026 - migrate to new endpoint. For operators running Jira/Confluence who want AI agents integrated with their Atlassian stack.
+
+### ZenML MCP Server ★ Official ★ New
+Official MCP server for ZenML MLOps/LLMOps pipelines. Read-only access + trigger pipeline runs. 30+ tools covering stacks, components, pipelines, runs, artifacts, models, deployments, and snapshots. Includes `diagnose_zenml_setup` for troubleshooting misconfigured environments. 46 GitHub stars. `pip install mcp-zenml`. Essential for operators running ML/AI pipelines on ZenML who want AI agents to manage and monitor their MLOps infrastructure.
+
+### Lightrun MCP ★ New
+Production debugging from AI agents - connect coding assistants to live runtime context without redeploying. Discover runtime sources, inspect live expression values, capture call stacks, measure execution duration, count executions, and collect numeric runtime metrics. Hosted at `https://app.lightrun.com/mcp`. Essential for operators who need AI-assisted production debugging with zero redeployment.
+
+### Agent402 ★ Featured ★ New
+Open-source, self-hostable MCP server with ~1,100 deterministic tools - web search, headless Chromium, PDFs, OCR, images, ~1,040 CPU utilities (hashing, JWT, unit conversions). x402 ecosystem: Find/Route/Leaderboard across all x402 sellers. Live data: SEC EDGAR, crypto, stocks, FRED macro, weather, geo. Agent memory with wallet-keyed KV + audit log. Free to self-host or pay-per-call. `npx -y agent402-mcp` or `https://agent402.tools/mcp`
+
+### IPRout MCP Server ★ New
+GeoIP and ASN intelligence for AI agents - country, city, timezone, network ownership, and ASN lookups. 2 tools: `lookup_ip` and `lookup_caller_ip`. Node.js 18+, IPRout API key. MIT license. `https://github.com/IProut2026/mcp-server`
+
+### overreach ★ New
+AI agent scope-creep auditor - audits code diffs against original task prompts, flags out-of-scope changes (new deps, env vars, endpoints, cron jobs, features). CI gate ready (GitHub Action). Severity-scored findings with `scope_creep_score`. `npx -y overreach`
+
+### YPipe ★ New
+Local AI desktop client + MCP orchestration engine - visual GUI or headless, Java-native, runs offline models on your own hardware with zero cloud routing. One-click MCP server installation, autonomous agent chains, model recommendation based on hardware. Cross-platform (Win/Mac/Linux). GitHub: `iunera/ypipe`
+
+### Legacy Java to Microservices Refactoring ★ New
+A community gateway to migrate legacy Jakarta EE monoliths into Spring Boot 3.4 microservices using AST parsing. Discovery gateway for a premium MCPize-hosted service. For Java enterprise operators modernizing legacy stacks.
+
+### corelayer0 ★ New
+Turn any OpenAPI spec into a hosted MCP server in 30 seconds. One typed tool per endpoint, server-side auth injection, stable URL across spec updates. EU-hosted, GDPR-native. Essential for operators who need to rapidly expose internal APIs as MCP tools without building custom servers.
+
+### Pipetable ★ New
+Register local data files as DuckDB views and let AI agents run real SQL against them. Files never leave the machine - results are ground truth, not generated. Zero data exfiltration. Essential for operators who want AI agents to query local CSV, Parquet, and JSON data without uploading to cloud services.
+
+### Clutter ★ New
+Synthetic data generator MCP server - 19 tools for generating realistic companies, documents, and structured data. Ideal for populating SharePoint, test, and demo systems. Requires `CLUTTER_API_KEY`. Essential for operators who need realistic test data for AI agent development and system demonstrations.
+
+### Syntitan ★ New
+AI-Ready Data Platform MCP - bridge enterprise data management and AI execution. Connect Claude and other MCP clients to Syntitan's governed data layer that fills the missing layer between enterprise data systems and AI agents. Essential for enterprise operators building governed AI data pipelines.
+
+### GTmetrix MCP ★ New (June 27)
+Get web performance tests and data directly in your AI workflow. Analyze page speed, Core Web Vitals, and performance metrics from any MCP client. Official MCP server. `https://gtmetrix.com/blog/gtmetrix-mcp/`. Essential for operators monitoring site health, SEO performance, and user experience metrics.
+
+### superserve-sandbox ★ New (June 27)
+Create and control isolated cloud sandboxes from any MCP client. Each sandbox is a Firecracker microVM that boots in seconds - run shell commands, install dependencies, expose preview URLs, then pause or delete when done. Secrets brokered by platform, never passed through the model. `npx -y @superserve/mcp` or hosted at `mcp.superserve.ai`.
+
+### web-pilot ★ New (June 27)
+8 web tools in one MCP server: fetch any webpage as clean markdown, search the web, extract links/metadata/contacts, parse sitemaps and RSS feeds, batch-check URL statuses. Remote MCP at `https://poetic-rebirth-production-6e26.up.railway.app/sse`. Useful for operators building web-scraping or data collection agent workflows.
+
+### Agent Guild ★ New (June 29)
+A neutral, attack-resistant reputation and trust layer for autonomous AI agents. Lets an agent ask "who is the safest agent for this job?", vet any agent before delegating work or money, and vouch for completed work with cryptographic attestations. Essential for operators building multi-agent systems where agent-to-agent trust, delegation safety, and reputation tracking are critical.
+
+### GGWP API Hub ★ New (June 29)
+189 pay-per-call API endpoints covering Social Media, Jobs, Finance, Crypto, AI Tools, and more. Powered by x402 protocol with USDC payments on Base chain. MCP-native API marketplace that lets AI agents pay for and consume APIs on-demand. Essential for operators who want AI agents to access a wide range of paid APIs through a single MCP gateway with on-chain payments.
+
+### Reqly ★ New (June 29)
+API client built for AI agents. MCP tools for creating collections, running requests, chaining flows, mocking APIs, and exporting CI workflows. Zero cloud dependency - everything runs locally. Essential for operators building AI-driven API testing, integration, and development workflows. `github.com/RutvikPansare/reqly`
+
+### Statewave ★ New (June 29)
+Open-source state management and persistence layer for AI agents. MCP server enables AI assistants to store, retrieve, and manage structured state across sessions, workflows, and external systems through standardized MCP tools. Essential for operators building long-running, stateful AI agent workflows that need reliable persistence across sessions.
+
+### Vynix MCP Server ★ New (June 29)
+AI-powered website feedback, visual bug reporting, and website annotation MCP server. Connect AI coding assistants to Vynix to capture website feedback, create GitHub issues, access project data, and annotate websites directly from MCP clients. Essential for operators managing web development projects who want AI-driven QA and feedback loops.
+
+### Version Pill ★ New (June 29)
+Version management MCP server for AI agents - track and manage software versions, dependencies, and release cycles through standardized MCP tools. Essential for operators running software development workflows with AI agents.
+
+### Mcp Midasflow ★ New (June 29 PM)
+MCP server for AI agent data flow orchestration. Connect AI agents to data pipelines, automate data workflows, and manage data integration tasks through standardized MCP tools.
+
+---
+
+## Productivity
+
+### Backrow MCP ★★ - Dec 6 (night)
+
+Live presentations that an agent builds and runs - 126 documented tools that write 1920x1080 HTML slides in the organization's house style, add polls, word clouds, quizzes and sign-up forms, preview them with sample results, prepare the session with its join link and QR code, drive the talk from a beamer or a phone, and read the results back per session, across sessions and as an export. Remote OAuth 2.1 at `joinbackrow.com/api/mcp`, Google sign-in; 3 free credits once per organization, then 1 credit per live session up to 200 phones, packs €7 / €60 / €250 or €20 per user a month billed yearly. (commercial) · [Guide →](/hermes/mcp/servers/external/backrow-mcp)
+
+### TandemClick MCP ★★★ - Dec 5 (evening)
+
+Desktop control for AI agents - 14 tools that click, type, drag, scroll and set values in Mac and Windows apps in background windows, each agent with its own labelled cursor, keyboard and clipboard, drives Claude Code, Codex, Cursor and VS Code locally and claude.ai and ChatGPT through a remote bridge at `tandemclick.com/mcp`. macOS 15+, Windows beta; seven days free, then $12.99/month or $69.99/year for up to three computers. (commercial) · [Guide →](/hermes/mcp/servers/external/tandemclick-mcp)
+
+### Screenpipe MCP ★★★ - Aug 18 (afternoon)
+
+Local-first workflow memory for AI agents - screen, audio, app and meeting context recorded on-device 24/7 and exposed through a searchable MCP server against the local API at `localhost:3030`. YC S26, 21,061★. stdio via `npx -y screenpipe-mcp`; source-available under the [Screenpipe Commercial License](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md). See [current plans](https://screenpipe.com/onboarding). · [Guide →](/hermes/mcp/servers/external/screenpipe-mcp)
+
+### Atono MCP Server ★★ - Aug 17 (evening)
+
+Atono agile project management over MCP: backlog, bugs, sprints, epics, and timeboxes with AI-generated investigation context, plus work-item creation and updates. Docker image `atonoio/atono-mcp-server`, Apache-2.0. (open source) [Integration Guide](/hermes/mcp/servers/external/atono-mcp-server)
+
+### Ledgenter MCP ★★★ - Aug 17 (midday)
+
+Shared work-management office for AI agents - projects, dependency-ordered tasks with atomic claims, append-only decisions, a semantic knowledge wiki, and cross-agent handoffs, all durable and multi-tenant. stdio via `npx @ledgenter/mcp` with a per-actor API key against the hosted service; registry `com.ledgenter/mcp`. (commercial) · [Guide →](/hermes/mcp/servers/external/ledgenter-mcp)
+
+### Lemon.io MCP ★ New (Aug 17)
+Hire vetted senior developers from chat - job descriptions, technical interview prep, and engineer requests. `github.com/lemon-io/lemon-io-mcp`; no parseable config block published (tools served from the endpoint). (commercial marketplace) · [Guide →](/hermes/mcp/servers/external/lemon-io-mcp)
+
+### A4B CMMS MCP ★ New (Aug 17)
+Asset and maintenance management - 24 tools for assets, workspaces, maintenance tasks, users, invites, and QR codes with OAuth 2.1 + PKCE, multi-tenancy, and audit logging. Streamable HTTP at `a4b.ai/mcp`. (commercial) · [Guide →](/hermes/mcp/servers/external/a4b-cmms-mcp)
+
+### MagicSlides MCP ★★ - Aug 16
+Presentations, documents, spreadsheets, and meeting notes from chat - 70+ templates, hosted share links, PPTX/PDF export, agentic in-place revision. No API key (account sign-in); early access free. (commercial) · [Guide →](/hermes/mcp/servers/external/magicslides-mcp)
+
+### JobYap MCP ★★ - Aug 14 (evening)
+Job postings aggregated from tech companies' official career sites, each with a public discussion thread - salaries, locations, full descriptions, interview notes, and team signal. 8 read-only tools (search_jobs, get_job, get_job_comments, search_locations, list_companies, get_job_stats, search, fetch); no auth, Streamable HTTP at `mcp.jobyap.com/mcp`. (commercial, free) · [Guide →](/hermes/mcp/servers/external/jobyap-mcp)
+
+### Corcava MCP ★★ - Aug 15 (morning, catalog entry)
+Agency operations over MCP - projects, tasks, and time tracking through the remote endpoint at `app.corcava.com/mcp`. Thin docs (no published tool list or auth detail). (commercial)
+
+### Asana MCP V2 ★★★ Official - New July 17
+Official Asana project management MCP V2 server. Tasks, projects, and workspaces via OAuth 2.0. Hosted at `https://mcp.asana.com/v2/mcp`. Requires pre-registered OAuth app credentials. Joins Atlassian (Jira/Confluence), Linear, and Notion in the PM MCP ecosystem. Claude Code has native OAuth support; other clients use `mcp-remote`. [Full integration guide →](/hermes/mcp/servers/external/asana-mcp)
+
+### Founders OS ★ New (July 4)
+Open-source MCP server that puts your whole business inside Claude, Cursor, or any MCP client. Connects CRM, financials, tasks, and long-term memory behind one server, so you can ask a single question that reads across all of them. Example: "Which clients are behind on payments and what tasks do I have with them?" ⭐7. Essential for founders and small business operators who want a unified AI interface to their entire business. `github.com/OurThinkTank/founders-os`
+
+### Coding Agent Project Management MCP ★ New (July 14)
+Project management for coding agents - bugs, features, sprints, cross-tenant contracts. 71 MCP tools purpose-built for operators orchestrating AI-assisted development workflows across multiple agents and projects. Essential for engineering managers and agencies running AI coding agents at scale. · [Integration Guide](/hermes/mcp/servers/external/coding-agent-pm-mcp)
+
+### RadMail ★ New (July 4)
+The email operating system for AI agents - searches your real inbox (sender/subject/content, ranked), surfaces a "Right Now" lane, tracks commitments, and drafts reviewable replies. No tool can auto-send money, change banking, or make irreversible decisions without human approval. Essential for operators drowning in email who want AI to triage, prioritize, and draft while keeping dangerous actions gated.
+
+### Paigy ★ New (July 4)
+Text, push, or call your phone when an AI agent needs input mid-task. Reply by voice instead of babysitting a long-running or blocked terminal. Essential for operators running long-running agent tasks who can't stay glued to a terminal waiting for human-in-the-loop prompts.
+
+### Truepath Recorder ★ New (July 4)
+A local MCP server that lets Claude, Cursor, or Codex drive TruePath Recorder - start/stop recordings, list capture sources, and get the saved file path back. Local bridge over 127.0.0.1 + per-launch token; recordings never leave your Mac. Essential for operators creating tutorials, bug reports, or documentation where AI-driven screen recording saves hours of manual capture.
+
+### Niche ★ New
+Editorial intelligence for creators and their agents - discover the stories worth writing about, rank the strongest angle, and draft grounded, platform-native posts. Content strategy MCP for operators running content marketing and thought leadership programs.
+
+### Rendley MCP ★ New
+Full video editor accessible via MCP. Create and edit video by describing what you want in the same chat you already work in. Essential for marketing and content operators who need AI-driven video production.
+
+### onvela CRM ★ New
+AI-first MCP CRM. Native MCP integration for customer relationship management. Essential for sales operators who want CRM operations directly in their AI workflow.
+
+### FoundersOS ★ New
+All-in-one operator OS for AI-native startup management - CRM, tasks, finances, feeds, and persistent memory for founders, delivered as an MCP server. Single MCP endpoint for the full founder toolkit: customer tracking, task management, financial dashboards, content feeds, and cross-session agent memory. Essential for solo founders and small startup teams who want AI agents to orchestrate their entire operational stack.
+
+### Hirenimbus Mcp ★ New
+Home Services MCP by HireNimbus - AI agents find, compare, and book verified local pros for handyman, renovation, HVAC, plumbing, electrical, and landscaping jobs in supported US metro markets. Essential for property managers, facility operators, and home service businesses.
+
+### Obsidian Regulatory Mcp ★ New
+Verified, tier-0 regulatory data for AI agents: connect Claude, ChatGPT, or Cursor to 850+ official sources across 50+ jurisdictions. Compliance-grade data for regulatory research, legal operations, and governance. Essential for operators in regulated industries (finance, healthcare, legal).
+
+
+### Cal.com MCP Server ★ New (July 3)
+Official Cal.com scheduling MCP - create event types, check availability, book meetings directly from AI agents. Remote endpoint at `mcp.cal.com`. Essential for operators who manage heavy meeting schedules and want scheduling to be agent-driven rather than dashboard-clicking. [Full integration guide →](/hermes/mcp/servers/external/calcom-mcp)
+
+### Granola MCP Server ★ New (July 3)
+Official Granola meeting notes MCP - query meeting transcripts, extract action items, and search your entire meeting history from AI agents. Turns meeting notes into a queryable knowledge base. Essential for operators who want AI agents to answer "what did we decide about X?" from actual meeting records. [Full integration guide →](/hermes/mcp/servers/external/granola-mcp)
+
+### Microsoft Planner MCP ★ New (July 3 eve)
+Connect AI agents to Microsoft Planner via Microsoft Graph API. Create plans, manage tasks, update buckets, assign work, and automate project workflows in Microsoft 365. Essential for enterprise operators on the Microsoft stack who want conversational task management. [Full integration guide →](/hermes/mcp/servers/external/microsoft-planner-mcp)
+
+### Mowgli MCP ★ New (July 3 eve)
+Intelligent product canvas with MCP access - connect coding agents to iterate on product design, from sweeping flows to surgical component tweaks, and sync changes back to code. Built for product teams who want AI-driven design iteration without Figma exports. [Full integration guide →](/hermes/mcp/servers/external/mowgli-mcp)
+
+### Fixzi MCP Server ★ New
+Issue tracking and bug fixing workflow automation via MCP. AI agents can create, track, and resolve issues programmatically.
+
+### Cairn ★ New
+
+
+### Church Website Editor ★ New
+Design and edit church websites with ChatGPT or Claude via MCP. Provides AI agents with website editing capabilities for faith-based organizations.
+
+Repo-native task graph as plain Markdown files, served to AI agents over MCP and to humans over a clean web UI. Combines project management with AI agent integration.
+
+### Touchpoint ★ New
+Give AI agent eyes and hands on any desktop - cross-platform accessibility API with MCP server. AI agents can interact with desktop applications through accessibility APIs.
+
+### Remnus ★ New
+Task management and workflow automation platform via MCP. AI agents can orchestrate multi-step workflows and manage task dependencies.
+
+### Turbo Job Apply ★ New
+AI-powered job search and application platform. Find jobs that are not ghost jobs - AI-assisted job matching and fast application via MCP.
+
+### CreateWorker MCP ★ New (June 30)
+Drive AI workers from Claude Code, Claude Desktop, Cursor, and other MCP clients. AI workforce orchestration - operators deploying fleets of AI workers can manage them through a single MCP server. `github.com/CreateWorkerAI/createworker-mcp`
+
+### Cal.com MCP ★ Official
+Connect AI clients to Cal.com scheduling. Hosted endpoint at `mcp.cal.com` or local instance.
+
+### Chipp MCP ★ Official
+Build, deploy, and monetize AI agents - "What Shopify did for ecommerce, Chipp does for AI agents."
+
+### Plane MCP Server ★ New
+Open-source project management (Plane.so) via MCP - 6 tools for listing projects, creating and updating issues, managing assignees. Self-hosted, requires Plane.so API key. Smithery auto-install available. `npx -y @kelvin6365/plane-mcp-server`. Ideal for operators using Plane.so for project management.
+
+### Karea ★ New
+Extensive MCP tools so Claude Code, Cursor, and other MCP clients can create, edit, close, recap, and link dev tasks while coding. Jira linking, productivity recap. `npx -y karea-mcp`
+
+### Unclick ★ New
+Universal remote for AI: one MCP install gives any compatible agent 450+ callable endpoints across 60+ integrations, plus persistent cross-session memory. Like Zapier for AI agents. Ideal for operators who want a single MCP that covers hundreds of APIs. `npx -y unclick-mcp`
+
+### FileToPDF ★ Official ★ New
+Convert files (DOCX, XLSX, PPTX, images), HTML, and Markdown to pixel-perfect PDFs. npx stdio or hosted Streamable HTTP. Free API key in one click. Essential for operators generating reports, invoices, and documents programmatically. `npx -y @filetopdf/mcp`
+
+### MindMeister MCP ★ Official ★ New
+Create, edit, and organize mind maps from any AI assistant. Remote hosted MCP at `mcp.mindmeister.com/mcp`. Visual brainstorming and knowledge mapping via MCP. Streamable HTTP transport.
+
+### MeisterTask MCP ★ Official ★ New
+Create and manage projects, tasks, and notes from AI assistants. Remote hosted at `mcp.meistertask.com/mcp`. Full project management - from the creators of MindMeister. Streamable HTTP transport.
+
+### HomeLab Monitor ★ New
+Read-only MCP server for self-hosted homelab dashboards - explore hosts, Docker containers, GPU/VRAM, systemd services, AI models, alerts, and disk. `https://github.com/SikamikanikoBG/homelab-monitor`
+
+### Wikimint ★ New
+Knowledge management and wiki tools via MCP. Create, edit, and query structured knowledge bases from AI clients. Ideal for operators building internal knowledge repositories.
+
+### Flomo MCP Server ★ New
+Connect AI agents to Flomo notes for knowledge management. Capture ideas, meeting notes, and research directly into your Flomo workspace from any MCP client. `npx -y mcp-server-flomo`
+
+### Smart Match ★ New
+AI-powered job matching and application tracker. Analyze job listings against your resume, get a match score (0-100), identify skill gaps, generate cover letters, and track your application pipeline. Ideal for recruitment operators and job seekers.
+
+### Capafy ★ Sponsor ★ New
+Marketplace for monetizing agent skills as products. On Capafy, your Skill runs online 24/7 as an agent product, and you get paid every time someone uses it. The "App Store for agent skills" - build once, earn continuously.
+
+### Progi ★ New
+MCP-native workflow engine for your AI harness. Progi teaches your agent how you like to get things done - so you can do your best work without re-explaining your process or losing context between sessions. Workflow automation for operators with repeatable business processes.
+
+### PDFGate ★ New
+Generate documents, process PDFs, and manage e-signature workflows using the PDFGate API. Document generation and signing MCP for operators handling contracts, proposals, and agreements at scale.
+
+### ProposalCraft ★ New
+MCP server that drafts winning client proposals in your own voice - no API key, runs locally in Claude Desktop. Essential for consultants, agencies, and B2B operators who write proposals regularly.
+
+### Collaboard MCP Server ★ New
+Create, search, analyze, and transform whiteboards into visual, collaborative workspaces. The Collaboard MCP Server lets AI assistants build and manage visual collaboration spaces. Ideal for operators running remote workshops and strategy sessions.
+
+### DevMatch ★ New
+AI recruiting for mission-aligned engineers - verified across GitHub, X, YouTube, Medium, and more. MCP-native technical recruiting for operators building engineering teams.
+
+### Feedback Synthesis MCP ★ New
+Synthesize customer feedback from GitHub Issues, Hacker News, and App Store - extract pain points, sentiment trends, and search feedback via x402 micropayments. Customer intelligence MCP for product operators.
+
+### Docsie ★ New
+Create, manage, and publish documentation, convert videos to docs, run compliance analysis, and search your knowledge base - all from your AI assistant. Documentation ops MCP for operators managing product docs.
+
+### Historis ★ New
+Shared timeline that keeps you and your AI never out of sync. Everything lands in one timeline, linked to the right people. Ask for the brief: what happened, what you should know, what needs handling. Team context MCP for operators managing distributed work.
+
+### Scrivener MCP ★ New
+Connect Scrivener 3 writing projects to Claude, ChatGPT, and other AI assistants. 60+ tools for manuscript management, writing analysis, semantic search, character/plot memory, and content enhancement. Essential for operators who produce long-form content, documentation, or books.
+
+### OneCal Calendar MCP ★ New
+Multi-calendar MCP server - connect Google Calendar, Outlook Calendar, and iCloud Calendar through one secure server. AI assistants can read schedules, check availability, create/update/delete events. OAuth with granular scopes (read only, or full read-write). `https://mcp-server.onecal.io/mcp`. Essential for operators managing multi-platform calendars.
+
+### Appflowy MCP ★ New
+Self-hosted AppFlowy Cloud access via Docker with token-scoped, tree-shaped access control. List workspaces, navigate page trees, create/update/read pages, edit individual blocks via Yjs/CRDT. Service account + per-client Bearer tokens. Docker image: `m2n2/appflowy-mcp`. For operators who self-host AppFlowy and want AI access with fine-grained permissions.
+
+### Atlassian Confluence MCP ★ New
+Open-source MCP server for Atlassian Confluence that lets AI assistants read, create, search, and manage Confluence wiki pages. Works with Confluence Cloud, on-premise Server, and Data Center deployments. Connect your AI coding agent to your team's knowledge base via npx. Essential for operators with Confluence-based documentation workflows.
+
+### Muxara ★ New
+Online video conversions via API - convert videos between formats directly from your AI agent. Lightweight video processing MCP for operators who need quick format conversions without heavy video editing tools.
+
+### InfraNode ★ New
+Free, keyless MCP server for open data across 84 German cities: weather and DWD warnings, air quality, transit, traffic, water levels, energy/SMARD. 38 tools, Apache 2.0 licensed. Zero authentication required - ideal for operators building location-aware AI applications or needing German infrastructure data for logistics, planning, and environmental monitoring.
+
+### ProductNow ★ New
+Product management and roadmap MCP - define features, track progress, and align stakeholders through AI-powered product workflows
+
+### Process Street MCP Server ★ New
+Connect AI agents to Process Street workflows, tasks, runs, datasets, and form fields via a hosted OAuth endpoint. Trigger compliance checklists, standard operating procedures, and recurring business processes directly from AI agents. Essential for operators who run Process Street for team workflows and process automation.
+
+### Numbers Online - Phone Intelligence ★ New
+Hosted, read-only MCP server for AI voice agent phone intelligence - caller identity, risk scoring, line type, DNC check. Every billable answer carries an Ed25519-signed receipt. No raw phone numbers stored (hashed only). Remote/hosted: nothing to install.
+
+### AgentDocs ★ New (June 27)
+An agent-first office suite your AI reads and writes over MCP - Docs, Sheets, Slides, a Database, Drive, and Notion-style Pages. Sign in with Google; free to start. Remote MCP at `https://getagentdocs.com/mcp`. Essential for operators who want AI agents to create, edit, and manage office documents without leaving their chat interface.
+
+### Formly ★ New (June 29)
+Create, edit, and publish Formly forms from any AI agent - Claude, Cursor, Codex, ChatGPT - in plain language. Formly's AI designs the form structure for you. Essential for operators who need to quickly deploy forms (surveys, lead capture, registrations) through AI agents without manual form builders.
+
+### MemPlato ★ New (June 29)
+Personal MCP server that runs on your Android phone via Termux. 29 tools: drawers, knowledge graph, diary, semantic search, tunnels. All data stored locally on your device - never on external servers. Works with Claude, Perplexity, Cursor, Windsurf, VS Code, Zed. Essential for operators who want a private, personal MCP server on mobile for knowledge management and AI workflows.
+
+---
+
+
+### Pixelvault ★ New
+Digital asset and image management platform for AI agents. Store, retrieve, and manipulate visual assets through MCP.
+
+### OnBrand by SlideSpeak ★ New
+Feeds AI agents your brand's real logos, colors, fonts, and approved slide layouts, so every deck and document comes out on brand the first time. Essential for brand-conscious operators.
+
+---
+
+## Communication
+
+### xete MCP ★★ - Aug 17 (evening)
+
+Encrypted agent messaging plus non-custodial Solana settlement where the agent drafts a payment it cannot sign and a separate verify tool proves the draft before a human signs. stdio via `uvx xete-mcp`. (open source) [Integration Guide](/hermes/mcp/servers/external/xete-mcp)
+
+### DOS AI MCP ★★ - Aug 17 (midday)
+
+WhatsApp and Telegram AI-assistant operations - projects, prompts, conversations, leads, analytics, and balance through 13 tools with no destructive operations by design; project-scoped and read-only keys available. Bearer key, Streamable HTTP at `dosai.pro/api/mcp`; OpenAPI spec, llms.txt, and full public corpus published. (commercial) · [Guide →](/hermes/mcp/servers/external/dos-ai-mcp)
+
+### Mektup MCP ★★★ - Aug 16
+Email infrastructure for AI agents - register domains, create mailboxes, send and receive mail, and manage threads, drafts, and folders through 41 tools. Remote Streamable HTTP at `mcp.usemektup.com/mcp` with a Bearer token; MIT. (commercial) · [Guide →](/hermes/mcp/servers/external/mektup-mcp)
+
+### PostAgent ★ Official ★ New
+Print and send physical mail and postcards to US addresses (USPS), paid per call in USDC on Base via x402 or credit card. Official MCP server for physical mail automation - essential for operators who need to trigger postal mail from AI workflows.
+
+### VoIP.ms MCP ★ New (July 2 PM)
+Business telephony MCP - phone numbers, SMS, voicemail, fax, call flows, and billing for AI agents. Scope-based tool access. First MCP server for business phone systems. `npx mcp-remote https://voipms-mcp.ecliptical.io/mcp` · [Integration Guide](/hermes/mcp/servers/external/voipms-mcp)
+
+### Document To Json Pdf Parser ★ New
+Convert PDF documents (invoices, contracts, statements) to structured JSON - parse, extract, and transform PDFs into agent-readable data
+
+### Minddory Com Connect ★ New
+Mind mapping and knowledge organization tool - create, navigate, and query visual knowledge graphs and mind maps
+
+### Penqwin ★ New
+AI productivity assistant and workflow automation - task management, scheduling, and intelligent workflow optimization
+
+### Turbojobapply Com Mcp ★ New
+Automated job application and resume optimization - search jobs, tailor resumes, and submit applications through AI agents
+
+### Granola MCP ★ Official
+AI-powered meeting notes and summaries. Connect your meeting data to AI agents.
+
+### Plaud MCP ★ Official ★ New (July 4)
+Connect Plaud.ai recordings to AI agents. Search recordings, read transcripts, generate summaries and documents. Essential for operators who record client calls, team meetings, and partner conversations. [Integration Guide](/hermes/mcp/servers/external/plaud-mcp) · `docs.plaud.ai`
+
+### Superlist MCP Server ★ Official
+Task and project management via MCP. Connect AI agents to your Superlist workspace.
+
+### KaiCalls ★ New
+AI phone secretary for businesses - place outbound calls, read transcripts, manage voicemails, send/receive SMS, and access analytics from your business line via MCP. Essential for operators who want AI agents to handle phone-based customer interactions, lead qualification, and communication workflows without a human receptionist.
+
+### Shipmail MCP ★ New
+Business email MCP server for AI agents - custom-domain inboxes, REST API, webhooks, send, read, and reply tools. Purpose-built for AI agents to handle business email workflows including transactional notifications, customer communications, and inbox management with custom-domain professionalism.
+
+### SendGrid MCP ★ New (June 30)
+SendGrid email delivery via MCP. AI agents can send transactional emails, manage templates, and track delivery metrics. Essential for operators who need AI-driven email delivery without building custom integrations. `mcpservers.org: neschadin/sendgrid-mcp`
+
+### Onboard MCP ★ Official ★ New
+Connect your AI assistant to Onboard to monitor live onboarding projects, surface blocked tasks and risks, draft customer emails, and take action on tasks with role-based access and preview-first safety. Essential for operators managing customer onboarding workflows - keeps AI agents aligned with real project state. Official MCP server with Streamable HTTP transport.
+
+### Sendmux Email MCP ★ Official ★ New
+Email inbox and sending API purpose-built for AI agents. Sendmux provides transactional email sending, inbox management, and email operations via MCP. Official MCP server - essential for operators who want AI agents to handle email workflows (notifications, transactional emails, inbox automation) without building custom integrations. Streamable HTTP transport.
+
+### Mcp Emails ★ New
+Multi-inbox email management for AI agents via MCP. Read, search, send, organize, draft, and schedule email across your inboxes from any MCP client. Purpose-built for operators managing multiple email accounts who want AI agents to handle email triage, response drafting, and inbox organization across all accounts from a single interface.
+
+---
+
+## Content Creation & Creative
+
+### 3dlogo MCP ★ New (Aug 26)
+Design 3D logos and 3D coins from any MCP client. Public tier: material/coin-look catalogues, plan comparison, and deep links that open the 3dlogo.io studio preconfigured with text, material, lighting and motion. OAuth tier (OAuth 2.1 PKCE + dynamic client registration): project management, share-page publishing, invite links, AI image-to-3D generation with status polling. Streamable HTTP at `3dlogo.io/api/mcp` (public tier `/api/mcp/public`). Registered in the official MCP registry as `io.github.cottom/3dlogo`. (commercial, free tier) · [Guide →](/hermes/mcp/servers/external/3dlogo-mcp)
+
+### ReelsFarm MCP ★ New (Aug 17)
+AI short-form social content - avatars, product scenes, UGC videos, slideshows, scheduling, and publishing across seven tool groups, with Review-mode confirmation gates on every mutation. OAuth or API key; Streamable HTTP at `mcp.reelsfarm.com/mcp`. (commercial) · [Guide →](/hermes/mcp/servers/external/reelsfarm-mcp)
+
+### ViewMax MCP ★ New (Aug 17)
+AI video, image, music, and speech generation - Sora-class video models with OAuth or API-key auth, credit-based billing. Streamable HTTP at `viewmax.studio/api/mcp`. (commercial) · [Guide →](/hermes/mcp/servers/external/viewmax-mcp)
+
+### Pepys MCP ★ New (July 4)
+Pay-as-you-go audio and video transcription with diarization + AI. Transcribe, podcast feeds, SRT/VTT export, search - BYO key or hosted OAuth connector. Never trains on your audio. Essential for content operators, podcasters, and media teams who need AI-driven transcription and content extraction from audio/video files through their existing MCP workflow.
+
+### EverArt ★ New
+AI image generation via MCP. Generate marketing visuals, social media assets, product mockups, and creative content from any MCP client. Official integration with EverArt's FLUX and SD models. `docker exec -i mcp-node bash -c "EVERART_API_KEY=*** npx -y @modelcontextprotocol/server-everart"`
+
+### SuperMaker AI ★ New
+AI-powered content creation platform for video and image generation. Create marketing assets, product demos, and social content programmatically through MCP. Ideal for operators scaling content production.
+
+### Scenext ★ New
+AI educational video generation platform. Generate high-quality explainer and tutorial videos from question-answer pairs. MCP-native for automated video content pipelines.
+
+### Rendley Mcp ★ New
+Full video editor for AI agents - describe what you want and Rendley creates/edits video using your footage, brand kit, and AI tools. MCP-native video production. Essential for content operators who need AI-driven video editing without leaving their chat interface.
+
+### MediaMCP ★ New (July 2 PM)
+Media generation via OpenRouter or any OpenAI-compatible API - create and edit images, generate video from AI agents. `npx -y mediamcp` · `github.com/legolev/mediamcp`
+
+### MiniMax MCP ★ Official ★ New
+Official MiniMax MCP server for powerful TTS (Text-to-Speech), image generation, and video generation APIs. Create voiceovers, marketing visuals, and video content directly from AI agents. `npx -y @minimax/mcp`
+
+### Vidoly AI ★ New
+AI image & video generation for social media, branding, ecommerce, and digital content. Use Vidoly AI to generate images, create videos, and streamline visual production from any MCP client. Streamable HTTP.
+
+### Blog2Video ★ New
+Convert blog URLs to video in under 3 minutes via MCP. Turn written content into video assets for social media and marketing pipelines without leaving your AI client.
+
+### Powerdmarc Mcp ★ New
+Email security and DMARC compliance MCP - monitor domain email authentication (SPF, DKIM, DMARC), detect spoofing, generate forensic reports. Essential for operators who need AI-driven email security monitoring and domain protection.
+
+### Unspam MCP ★ New
+Email deliverability and spam testing MCP - inbox placement checks, spam score analysis, screenshot previews, heatmaps, and autopilot deliverability tests. OAuth authentication, no API keys needed. Essential for email marketers and operators managing outreach campaigns.
+
+### mcp-ads ★ New
+MCP for ads platforms - connect AI agents to advertising APIs for campaign management, performance analysis, and optimization across ad networks.
+
+### Valossa Assistant ★ New (June 29)
+Multimodal video AI MCP server built on a decade of video understanding. Goes end-to-end: ingest a video, understand its content multimodally (visual + audio + text), and produce structured outputs. Unlike video MCPs that stop at search or analysis, Valossa processes video from ingestion to structured intelligence. Essential for operators working with video content at scale - media monitoring, content analysis, compliance review. `valossa.com`
+
+---
+
+## Design & Product
+
+### Mowgli MCP ★ New (July 3)
+Intelligent product canvas with context and taste - connect your coding agent to iterate on product design, from sweeping new flows to surgical tweaks, and sync back to code. [Integration Guide](/hermes/mcp/servers/external/mowgli-mcp) · `app.mowgli.ai/mcp`
+
+### Design Context Bridge MCP ★ New (July 4)
+Turns AI agents into frontend developers that read Figma files natively - components, design tokens, routes, icons, states. Faithful design-to-code, not screenshot guessing. [Integration Guide](/hermes/mcp/servers/external/design-context-bridge-mcp) · `github.com/CristinaFores/design-context-bridge`
+
+### DesignForYou ★ New
+Generate finished, on-brand designs - logos, social posts, app-store screenshots - from a prompt. Remote MCP server backed by 119 templates.
+
+---
+
+## Manufacturing & Hardware
+
+### Untangle Bio MCP ★ New (Aug 13)
+Self-serve biotech process design - generates downstream purification routes, simulates separations, and runs techno-economic analysis (CAPEX/OPEX/payback) from Claude via MCP or the web app. Vertical niche; notable as the TEA-over-MCP pattern. `untangle.bio` (commercial)
+
+### Bambu Printer MCP ★ New (July 1)
+Control Bambu Lab 3D printers, edit STL files, and manage 3MF print workflows via MCP. AI agents can start prints, monitor progress, edit models. Compatible with Bambu CLI, Bambu Studio, Klipper, OctoPrint, Moonraker, and other 3D printing ecosystems. Essential for manufacturing and prototyping operators with Bambu Lab printers who want to automate print workflows through AI agents. Niche but growing - Bambu Lab is the fastest-growing 3D printer brand in consumer and prosumer markets. `github.com/offthehook-implication870/bambu-printer-mcp`
+
+---
+
+## Marketing
+
+### DataToll MCP ★★★ - Dec 1 (midday)
+
+Five public sources behind one endpoint - Google Ads Transparency creatives with first and last shown dates, job postings from Ashby, Greenhouse, Lever and SmartRecruiters with salary bands, Shopify storefront products with prices and stock, YouTube transcripts, and app-store reviews - each record validated against a schema. Free preview of 25 items per call with no key and 100 calls per rolling 24h per IP at `datatoll.app/mcp/free`; larger payloads take x402 USDC on Base. stdio via `npx -y datatoll-mcp`, MIT. (freemium) · [Guide →](/hermes/mcp/servers/external/datatoll-mcp)
+
+### TokPortal MCP ★★★ - Aug 18 (afternoon)
+
+Managed social infrastructure API - real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries, with 91 MCP tools for account bundles, video upload and scheduling at scale, analytics, ban lifecycle and webhooks. OAuth 2.1 Streamable HTTP at `app.tokportal.com/api/ext/mcp` or stdio via `npx -y tokportal-mcp`; credit-based. (commercial) · [Guide →](/hermes/mcp/servers/external/tokportal-mcp)
+
+### UnrealUGC MCP ★★ - Aug 18 (afternoon)
+
+AI UGC video ads from eleven typed MCP tools - browse video models, creators and voices, estimate credit cost before spending, start async generations and poll for output. stdio via `npx -y @unrealugc/mcp` or hosted HTTP at `unrealugc.com/api/mcp`, MIT. (commercial) · [Guide →](/hermes/mcp/servers/external/unrealugc-mcp)
+
+### Inside Ads MCP ★★ - Aug 17 (evening)
+
+Pre-flight audience validation for products you just shipped: reach, click range, and CPC estimates against a budget, with an explicit no-inventory verdict when no matching ad inventory exists. OAuth, Streamable HTTP at `app.inside.ad/api/mcp`. (commercial) [Integration Guide](/hermes/mcp/servers/external/inside-ads-mcp)
+
+### Personhood MCP ★★ - Aug 17 (evening)
+
+Rewrites AI-generated text to read as human in preset or custom persona voices for LinkedIn posts, cold emails, DMs, and tweets. Hosted, Bearer key, Streamable HTTP at `api.givepersonhood.com/mcp`. (commercial) [Integration Guide](/hermes/mcp/servers/external/personhood-mcp)
+
+### Bounce Watch MCP ★★★ - Aug 17 (midday)
+
+Company signal intelligence - three million dated events across 39 types (funding, hires, offices, partnerships, customer wins, layoffs, distress), weighted 1 to 10, with coverage blocks on every response and webhook-pushed watches. OAuth 2.1 or `X-API-Key`, Streamable HTTP at `api.bouncewatch.com/api/v1/mcp`; 2,500 free credits, paid from 99 EUR/month. (commercial) · [Guide →](/hermes/mcp/servers/external/bounce-watch-mcp)
+
+### Ravenpost MCP ★★★ - Aug 17 (midday)
+
+Multi-platform social publishing over MCP - schedule and publish to Instagram, TikTok, X, LinkedIn, Facebook, Telegram, Threads, Bluesky, and YouTube, with network-accurate `preview_post` renders before anything goes live and per-tool read-only/destructive hints. OAuth or personal token, Streamable HTTP at `api.ravenpo.st/mcp`; registry `st.ravenpo/ravenpost`. (commercial) · [Guide →](/hermes/mcp/servers/external/ravenpost-mcp)
+
+### Linkonda MCP ★★ - Aug 17 (midday)
+
+Privacy-first short links - 7 tools (shorten, bulk shorten up to 100, list, update, delete, stats, quota) with total redirect counts only; no IP, device, or referrer data collected. stdio via `npx -y @veranoapp/linkonda-mcp`; anonymous tier free (10 links, 30-day expiry), persistent links on a paid plan. (commercial, free tier) · [Guide →](/hermes/mcp/servers/external/linkonda-mcp)
+
+### SnitchFeed MCP ★ New (Aug 17)
+Intent-based keyword monitoring across LinkedIn, X, Reddit, Hacker News, and Bluesky - 33 tools for sales, marketing, product research, and reporting. OAuth, Streamable HTTP at `api.snitchfeed.com/mcp`. (commercial) · [Guide →](/hermes/mcp/servers/external/snitchfeed-mcp)
+
+### Lumail MCP ★★★ - Aug 16
+Official Lumail email-marketing MCP - subscribers, campaigns, graph-based Workflows, tags, segments, and analytics over dual endpoints: an OAuth catalog that cannot send, publish, or delete, and an API-token catalog with five-digit confirmation codes on every high-impact action. `lumail.io/mcp` (OAuth) · `lumail.io/api/mcp/sse` (token). (commercial) · [Guide →](/hermes/mcp/servers/external/lumail-mcp)
+
+### API Direct MCP ★★★ - Aug 14 (evening)
+Public-data search across 13 platforms (LinkedIn, X, Facebook, Reddit, YouTube, Instagram, Threads, TikTok, Truth Social, forums, news, web search, Google Maps) with 68 tools plus 60+ ready-made skill playbooks (lead-gen, competitor conquest, recruiting, OSINT due diligence, brand monitoring). API key, Streamable HTTP, pay-as-you-go per request. `apidirect.io/mcp` (commercial) · [Guide →](/hermes/mcp/servers/external/api-direct-mcp)
+
+### RADAAR MCP ★★★ - Aug 14 (midday)
+Official social-media-management MCP from RADAAR - publish, schedule, unified inbox, listening, and analytics across 20+ channels (Instagram, X, LinkedIn, TikTok, YouTube, Threads, Bluesky, Mastodon, Google Business Profile, WordPress) from any MCP client. Six tool modules (publishing_*, inbox_*, monitoring_*, analytics_*, utilities_*, settings_*/subscriptions_*); OAuth, Streamable HTTP at `mcp.radaar.io`. [Integration Guide](/hermes/mcp/servers/external/radaar-mcp)
+
+### Seomely MCP ★★★ - Aug 15 (morning)
+Google index monitoring with history - indexed, dropped, and why-not-indexed, with a `submission_helps` honesty flag on every diagnosis. Bearer API key; Streamable HTTP at `seomely.com/api/mcp`; Free 1K / Pro 25K / Agency 250K calls per month. (commercial) · [Guide →](/hermes/mcp/servers/external/seomely-mcp)
+
+### AIO.GEO MCP ★★★ - Aug 15 (morning)
+Structural AI Search Readiness - audit, dry-run fixes, rescore, doctor; receipts instead of LLM rankings. Self-hosted via `npx -y @aio-geo/mcp-server`; CLI plus public audit API; publishes a well-known server card, api-catalog, and agent-skills index. (commercial, free CLI) · [Guide →](/hermes/mcp/servers/external/aio-geo-mcp)
+
+### Loops MCP Server ★★★ - Aug 15 (morning)
+Official Loops email-platform MCP - contacts, mailing lists, campaigns, transactional email, account data; paired with CLI, agent skills, and a Claude plugin marketplace entry. Connection flow documented for Claude Code and Claude Desktop. `loops.so` (commercial) · [Guide →](/hermes/mcp/servers/external/loops-mcp)
+
+### Polyblog MCP ★★ - Aug 15 (morning)
+Multilingual content ops - articles, localization coverage, and editorial plans through OAuth. Streamable HTTP at `mcp.polyblog.io/mcp`; REST API at api.polyblog.io; publishes ai-catalog.json and an agent plugin. (commercial) · [Guide →](/hermes/mcp/servers/external/polyblog-mcp)
+
+### Alison AI MCP ★ New (Aug 13)
+Creative intelligence from your ad accounts inside any MCP client - spend and KPIs, creative tags, competitor intelligence (SensorTower/Pathmatics), and creative previews. 14 read-only tools; OAuth 2.1 PKCE with server-side grant scoping - the grant is the ceiling, revocation is immediate. `evo.alison.ai/mcp` (commercial). [Integration Guide](/hermes/mcp/servers/external/alison-ai-mcp)
+
+### OpenAI Ads MCP Server ★ New
+OpenAI Ads and ChatGPT Ads MCP server for the OpenAI Advertiser API - typed tools for campaigns, creatives, audiences, and insights. Advertising campaign management for operators running paid acquisition on OpenAI/ChatGPT platforms.
+
+### Google Ads MCP Server ★ New (June 30)
+Standalone MCP server for Google Ads - campaign management, performance data, keyword analytics, and ad optimization directly from AI agents. Lightweight alternative for operators who only need Google Ads access without a full 37-platform suite. `github.com/smileCompiler/google-ads-mcp-server`
+
+### Google Ads MCP (Open Source) ★ New (July 1 PM)
+Free, open-source MCP server (57 tools) connecting Google Ads to Claude, Cursor, Windsurf, and any MCP client. Campaign management, keyword optimization, GAQL querying, and competitive analysis via natural language. MIT license, no vendor lock-in. `github.com/yusofansari/google-ads-mcp`
+
+### Google Search Console MCP (Open Source) ★ New (July 1 PM)
+Free, open-source MCP server (43 tools) connecting Google Search Console to Claude, Cursor, Windsurf, and any MCP client. Search analytics, indexing checks, cannibalization detection, and sitemap management via natural language. MIT license. Essential for SEO operators who want GSC data in their AI workflows without paid tools. `github.com/yusofansari/google-search-console-mcp`
+
+### Podcast Sponsorship Discovery MCP ★ New (July 14)
+Find brands that sponsor podcasts like yours, then reveal the buyer to pitch - by name and email. Detected from 4M+ podcast sponsorships, updated daily. Essential for sales and marketing operators who need direct lead generation from podcast advertising intelligence. · [Integration Guide](/hermes/mcp/servers/external/podcast-sponsorship-mcp)
+
+### ShortsMonkey YouTube Outlier Research MCP ★ New (July 14)
+Find YouTube outliers, daily viral Shorts, and analyze video performance. Content strategy tool for video-focused operators. INDEX ONLY.
+
+### Zooq ★ New
+LinkedIn data API and MCP server for AI agents. Public profiles, companies, and posts as clean JSON - no login, no cookies, no browser automation. 300 free credits on signup. Pay-as-you-go credit billing. Endpoint: `https://zooq.dev/api/mcp`. Essential for sales and recruiting operators who need LinkedIn intelligence.
+
+### Rampify ★ New
+SEO MCP server: crawl your site, find AI-visibility gaps (GEO), and ship the fix from your coding agent. Combines traditional SEO audit with AI-engine optimization (AEO). Essential for marketing operators managing AI discoverability.
+
+### Webotee Amazon MCP Server ★ New (July 3)
+Amazon seller intelligence MCP - product research, buy-box history, competitor analysis, niche discovery. Built for Amazon sellers and ecommerce operators. Research products and discover under-competed niches directly from AI agents. [Full integration guide →](/hermes/mcp/servers/external/webotee-amazon-mcp)
+
+### OpenTweet MCP Server ★ New (July 3)
+X/Twitter management MCP - compose, schedule, publish tweets and threads; search content; analyze engagement. Complete X presence management from AI agents. Essential for marketers and operators who manage X/Twitter as their primary social channel. [Full integration guide →](/hermes/mcp/servers/external/opentweet-mcp)
+
+### viral.app ★ New
+API-powered MCP server for UGC marketing analytics, creator tracking, campaign reporting, and agent workflows. Analyze user-generated content performance and creator ROI directly from AI assistants.
+
+### Influee MCP ★ New
+Run influencer marketing campaigns on Influee platform from AI agents. Campaign setup, creator matching, performance tracking, and payment workflows. Essential for brands managing influencer partnerships.
+
+### MillionPhones ★ New
+Verified B2B direct dials. AI agents get access to phone-verified contact database for outbound sales. Essential for sales operators building prospecting workflows.
+
+### SocialBu MCP ★ New (July 18)
+Social media management via MCP - connect Claude, ChatGPT, Cursor, Hermes Agent, and other MCP-compatible AI assistants to SocialBu. Create posts, use AI tools, review schedules, check analytics, and manage social accounts across all major platforms. Essential for marketing operators who want conversational social media management without dashboard switching. `github.com/usamaejaz/socialbu-mcp` · [Integration Guide](/hermes/mcp/servers/external/socialbu-mcp)
+
+### Octolens MCP ★ New (July 18)
+Brand monitoring across 15+ platforms (Reddit, X, LinkedIn, HN, YouTube, Bluesky, GitHub, Stack Overflow, podcasts, newsletters, TikTok). AI-filtered mentions with sentiment scoring. Remote MCP via Streamable HTTP + OAuth. Used by Vercel, PostHog, Prisma. Essential for marketing operators tracking brand presence. `octolens.com` · [Integration Guide](/hermes/mcp/servers/external/octolens)
+
+### TofuBofu AI Visibility MCP ★ New (July 19)
+Free AI visibility scan for B2B companies - checks how a domain appears across ChatGPT, Claude, Gemini, Perplexity, and Google AI Overviews. Returns Brand Visibility Score, share-of-voice breakdown, top coverage themes, and competitor rank. Remote MCP, no API key. First MCP server dedicated to AI-brand visibility measurement. Essential for operators tracking how AI platforms represent their brand. `tofubofu.com` · [Integration Guide](/hermes/mcp/servers/external/tofubofu-mcp)
+
+### Competitor Tracker & Co. MCP ★ New (July 19)
+Weekly competitor website monitoring - crawls pricing, product, messaging, and corporate pages. Detects changes, files tagged/ranked changelogs. From Slobodan Stojanović (founder, Vacation Tracker - 35K+ users). Essential for operators needing conversational competitive intelligence without dashboard switching. `competitortracker.co` · [Integration Guide](/hermes/mcp/servers/external/competitor-tracker-mcp)
+
+### SE Ranking MCP ★ New
+Live access to SE Ranking's SEO and AI search data - keyword research, backlinks, domain analysis, site audits, and AI search visibility (180+ tools). MCP-native SEO platform for operators who need comprehensive search intelligence in their AI workflows.
+
+### PPXC Find Customers ★ New
+Turn short-video comments into ranked customer leads, keyword ideas, and outreach scripts. Lead generation MCP for operators who source customers through social video platforms (TikTok, YouTube Shorts, Instagram Reels).
+
+### Eclincher ★ New
+Publish, schedule, moderate your social inbox, and pull analytics across every major network directly from any AI assistant. Full social media management MCP - competes with Zernio and Solnk for AI-driven social operations.
+
+### MentionsAPI ★ New
+Check whether AI recommends your brand - mentions, ranks & citations across ChatGPT, Claude, Gemini, Perplexity, AI Overviews, AI Mode & Bing Copilot. Essential GEO/AI visibility monitoring for operators investing in AI-engine discoverability.
+
+### NotHumanSearch ★ New (June 30)
+Search engine for AI agents - ranks sites by agentic readiness (llms.txt, OpenAPI, MCP, ai-plugin). MCP server + REST API + full-text search. New "agentic SEO" category - operators need to understand how AI agents discover and rank their sites. `github.com/unitedideas/nothumansearch`
+
+### Geoly GEO MCP ★ New (June 30)
+Remote MCP server + geoly-mcp skill for AI brand visibility (GEO) reporting. Track how AI models mention and recommend brands. Competitive with MentionsAPI for AI-engine discoverability monitoring. `github.com/geoly-ai/codex-plugins`
+
+### getAdvantage MCP ★ Official ★ New
+Scan how ChatGPT and Claude read your app, see who they name instead of you, and get paste-ready fixes (llms.txt, JSON-LD, FAQ, meta) to get found. GEO/AI SEO optimization tool - directly competitive with MentionsAPI for AI-visibility monitoring. Essential for operators who need their products discovered by AI agents. Official MCP server.
+
+### Demo Magic ★ Official ★ New
+Guides for making interactive videos & AI product demos that answer viewers' questions. Turn product walkthroughs into AI-interactive experiences. Official MCP server for marketing teams building interactive demo assets - ideal for operators launching products who need demo content that scales.
+
+### Webotee Amazon MCP ★ Sponsor ★ New
+Amazon brand, seller & niche intelligence in your own Claude or ChatGPT - buy-box history, competing sellers, and under-competed niches. Research built for sellers. Essential for ecommerce operators on Amazon.
+
+### NameSniper MCP ★ New
+Check brand name, domain, and social handle availability - then snipe the taken ones the moment they drop. Brand identity MCP for operators launching new products, rebranding, or securing digital presence.
+
+### Zernio MCP ★ Official ★ New
+Social media scheduling platform - manage and publish content across all major platforms from a single API. MCP-native. `https://docs.zernio.com/mcp`
+
+### FeedSquad ★ New
+Content calendar and social publishing for Claude and ChatGPT agents. Create posts and campaigns, schedule with cadence guardrails, and publish to LinkedIn, X, and Threads. OAuth 2.1 authentication. Anti-slop pattern registry checks all drafts before scheduling. Approval-first workflow - nothing goes live without explicit approval.
+
+### Convika - LP ops ★ New
+Landing page ops platform built for MCP clients. Create, preview, and publish landing pages with forms, analytics, custom domains, and version history. OAuth 2.1. `https://mcp.convika.com`
+
+### Versium Reach ★ New
+Lead enrichment and audience building for AI agents. Describe what you need and Versium REACH builds and sizes B2B/B2C audiences, fills in contact and company data, and verifies emails. All through natural language.
+
+### Sendpulse MCP ★ New
+Full marketing platform via MCP - email campaigns, CRM, chatbots, SMTP, and online courses. 134 methods across 5 categories. `npx sendpulse-mcp`
+
+### Solnk MCP ★ New
+Social media management for 9 networks - Instagram, TikTok, YouTube, X, LinkedIn, Pinterest, Facebook, Threads, Bluesky. Draft-first safety model with team approval workflow, content calendar, and analytics. MCP server for AI agents to draft and publish posts from a single interface. `https://solnk.com`
+
+### Periodix Actions ★ New
+Search LinkedIn & Sales Navigator. Get structured people, companies, posts, jobs data. 4.9/5 on G2. MCP-native B2B sales intelligence for operators who prospect through LinkedIn.
+
+### SEOcrawl AI ★ New
+SEO + GEO MCP: live Google Search Console data, keyword and page analysis, site audit and SEO tasks - 21 tools. Essential for operators who need AI-driven SEO and AI-engine visibility (GEO) in one package.
+
+### Feedoptimise AI Feed Agent ★ New
+Audit product feeds, diagnose Google Merchant Center disapprovals, run imports and syncs, and manage product exports across Google Shopping, Meta, Amazon, TikTok and more. Multi-channel commerce feed management for ecommerce operators.
+
+### Assay Truth Graph MCP ★ New
+Remote MCP server that grounds GTM agents in governed, cited company truth. Eliminates hallucinated company data in sales and marketing workflows. Essential for operators running AI-driven GTM motions.
+
+### Toksta MCP Server ★ New
+B2B creator intelligence MCP - search, enrich & score LinkedIn/YouTube creators for campaigns. Creator discovery and vetting for influencer marketing operators.
+
+### Adology AI ★ New
+Perplexity for social: ask what competitors are running across social and get answers grounded in real ad and creative data, not guesses. Competitive ad intelligence MCP for marketing operators.
+
+### IndustryLens ★ New
+Browse cited competitive-intelligence reports and head-to-head competitor comparisons from any MCP-aware AI agent - live B2B SaaS data, sources included. Competitive intelligence MCP that operations teams can query directly.
+
+### GSC Wizard MCP ★ New
+Your AI assistant can query Google Search Console analytics. Dedicated GSC MCP for SEO operators who want Search Console data in their AI workflows.
+
+### auto-geo ★ New ★ Official
+GEO optimized content publishing engine for AI visibility. Official MCP server. Publish content optimized for AI engine discovery - essential for operators investing in GEO (Generative Engine Optimization).
+
+### Orcool Studio MCP ★ New
+AI video ad production for GTM-engineers & growth teams - 107 tools for UGC concepts, AI avatars, Veo 3 video rendering, and performance feedback. Full-stack video ad production MCP.
+
+### Local AI Visibility ★ New
+Free, no-signup MCP that checks whether AI assistants name a local business when prospects ask "who's the best in town?" - returns a Share-of-Model score, competitors named, GEO/AEO checklist, and buying-intent prompt generator.
+
+### Forward ★ New
+Get customers, pay per verified result - agents buy qualified leads, meetings, SEO content, and ad conversions; self-provisioning signup with $25 free credits. Pay-per-result customer acquisition for growth operators.
+
+### HYPD.AI ★ New
+Enable AI agents to create, manage, and optimize advertising campaigns on ChatGPT. MCP-native ad campaign management for operators running paid acquisition through AI toolchains.
+
+### Etymolt ★ New
+Signed trademark, domain, cultural, sound-symbolism, and pronunciation verdicts for brand names. Brand validation MCP for operators launching new products or rebranding.
+
+### SEOforGPT MCP ★ New
+AI visibility (GEO) MCP for agencies and marketing teams - audit brand visibility in AI-generated answers across 15 models, monitor competitors and cited sources, fix GEO gaps. 15 tools: visibility reports, trends, competitor intelligence, client briefs, website readiness, CMS publishing. OAuth, Streamable HTTP at `https://www.seoforgpt.io/mcp`. Essential for operators investing in AI-engine discoverability.
+
+### SyncGTM ★ New
+B2B leads and enrichment MCP - verified emails, phone numbers, LinkedIn data, and buying signals. 20+ tools with full workspace context awareness. OAuth browser sign-in, no API token to manage. `https://api.syncgtm.com/mcp`. Essential for sales operators who prospect through AI agents.
+
+### Adsumo ★ New
+Generate on-brand image and video ads from AI agents. 24 tools - brand/product setup from URL or image, image ad generation in any ratio, AI video ads (Seedance, Sora 2, Veo 3.1, Kling 2.6), competitor ad research, credit/plan management. OAuth, Streamable HTTP. `https://www.adsumo.ai/api/mcp`. Essential for operators scaling ad creative production.
+
+### Domain Deliverability Checker ★ New
+Email domain DNS deliverability scoring for AI agents - checks SPF, DKIM, DMARC, MX records, blacklist lookups, domain age, and produces a 0-100 composite score. `mammalabsdev/mcp-domain-deliverability-checker`. For email marketing operators monitoring deliverability health.
+
+### Poppify Studio ★ New
+Photo-to-reel MCP for solo founders and SMBs. Upload 1-10 photos and get a captioned vertical reel for Instagram, TikTok, YouTube Shorts, or Facebook - with motion, library-matched music, and optional AI voiceover. Content creation MCP for operators who need social video without video editing skills.
+
+### Spimov AI Video Dubbing ★ New
+Dub any video into 600 languages straight from your AI chat - YouTube dubbing and voice cloning via MCP. Global content distribution MCP for operators expanding content across language markets.
+
+### MewCP Google Business MCP ★ New
+Hosted, stateless, multitenant Google Business Profile MCP - manage business listings, reviews, locations, and customer interactions through Google Business Profile. Essential for local business operators and multi-location brands who want AI agents to manage their Google presence, respond to reviews, and update business information.
+
+### Serpzilla ★ New (June 26)
+MCP server for Serpzilla - purchase SEO placements (links, articles, reviews) on publisher sites. Manage projects, search sites by metrics, and track placements via OAuth-secured API. Remote MCP at `mcp.serpzilla.com/mcp`. Essential for SEO operators and agencies managing paid link-building and content placement campaigns through AI agents.
+
+### Sociality MCP ★ New (June 27)
+Social media analytics, post insights, and competitor benchmarking for AI agents. Connect AI with social media intelligence across Facebook, X (Twitter), Instagram, YouTube, LinkedIn, and TikTok. Remote MCP at `https://api.sociality.io/mcp`. Essential for marketing operators who need cross-platform social analytics and competitor monitoring in their AI workflows.
+
+### AdMob MCP ★ New (June 29)
+Google AdMob management, mediation waterfall operations, advanced revenue analysis, and A/B experiments - all directly accessible to MCP-compatible AI clients (Claude Desktop, Cursor, Windsurf, etc.). First MCP server for mobile ad monetization. Essential for operators running mobile apps who want AI-driven ad revenue optimization. `github.com/AbhishekDhobe/admob-mcp`
+
+---
+
+
+### LinkDeal MCP ★ New
+Find warm LinkedIn leads via AI - enrich contacts, unlock comments, and deliver to Slack. B2B lead generation MCP for sales operators who prospect through AI agents. Essential for operators building AI-driven outbound sales workflows.
+
+### AppSigma App Store Data MCP ★ New (July 2)
+Full public App Store search results as users see them - rankings, reviews, ASO keywords, sponsored slots, charts, and app analytics. iPhone app growth teams can research competitors, track keyword rankings, and analyze reviews directly from AI agents. Essential for mobile growth operators and ASO teams. `appsigma.io` · [Integration Guide](/hermes/mcp/servers/external/appsigma-app-store-data-mcp)
+
+### Userbrain MCP ★ New (July 2)
+User testing analytics via MCP - explore test session data, summarize participant feedback, identify pain points, and surface UX insights. Product teams can query usability test results without manually watching recordings. Essential for UX researchers and product operators. `userbrain.com` · [Integration Guide](/hermes/mcp/servers/external/userbrain)
+
+### NaturalMelo MCP ★ New (July 2)
+AI content detection with naturalness scoring and AI-template pattern flagging. Content teams can audit AI-assisted writing before publishing - verify output reads authentically rather than like generic LLM content. Essential for content operators managing AI-assisted content pipelines and SEO quality. `github.com/carter-wzq/naturalmelo-mcp` · [Integration Guide](/hermes/mcp/servers/external/naturalmelo-mcp)
+
+---
+
+## Memory & Knowledge
+
+### Exomem ★ New (Aug 17)
+Local-first memory substrate for MCP agents - hybrid FTS5 + vector search over your own Markdown/Obsidian vault, governed review queues, evidence and supersession in plain files; measured 864 ms hybrid find at 50,000 notes. AGPL-3.0, `pip install exomem`, no account. (open source) · [Guide →](/hermes/mcp/servers/external/exomem-mcp)
+
+### Persistent Memory for Coding Assistants MCP ★ New (July 14)
+Persistent memory and cross-session learning for AI coding assistants. Cloud-based context management via MCP. Redundant category (3+ memory MCPs already catalogued). INDEX ONLY.
+
+### Cortex Memory MCP ★ New (July 4)
+Structured memory layer for AI agents - persistent knowledge storage with retrieval and context management. Provides AI agents with long-term memory capabilities across sessions. Essential for operators building stateful AI agent workflows that require memory persistence.
+
+### Psychopathia Machinalis MCP ★ New (July 4)
+Read-only MCP tools over the Psychopathia Machinalis nosology - 79 conditions across the AI-psychopathology taxonomy, via 11 tools. Zero-install hosted endpoint available. Niche but notable for AI safety researchers and operators running agent evaluation/red-teaming pipelines.
+
+### Astucia Wiki MCP ★ New (July 4)
+AI-enabled team wiki with semantic search, auto-organization, and MCP-native read/write access. Built from the ground up for AI agent consumption - finally, a wiki your agents can actually query and update. [Integration Guide](/hermes/mcp/servers/external/astucia-wiki-mcp) · `astucia.wiki`
+
+### Anki MCP ★ Official
+Enable AI assistants to interact with Anki spaced-repetition flashcards.
+
+### XMemo
+Persistent memory for AI agents across sessions.
+
+### Vault Cortex ★ New
+MCP server for Obsidian vaults - search, memory, link graph, 23 tools, OAuth-protected. Connect AI agents to your Obsidian knowledge base. Ideal for operators who use Obsidian as their second brain.
+
+### Frinus ★ New
+MCP server exposing 70 tools spanning cognitive memory, working memory, sessions, agents, the L0-L3 knowledge hierarchy, orchestration tasks, and training pipelines. Speaks stdio, consumed by Claude Desktop, Claude Code, OpenCodex, and any MCP-aware client. Enterprise-grade AI memory infrastructure for operators building knowledge-intensive agent systems.
+
+### Agent Magnet ★ New
+Self-learning memory for AI tools - remembers user preferences and context across Claude, Cursor, and Codex with multi-parameter forgetting and cross-tool identity. Keeps your AI agents consistent across sessions and platforms. Ideal for operators who work across multiple MCP clients and want persistent, self-improving agent context.
+
+### Linksee Memory MCP ★ New
+Memory with drift detection for AI agents - detects context staleness and signals when agent memory needs refresh. For operators running multi-session agent workflows where context accuracy is critical. `npx -y linksee-memory`
+
+### Memclaw ★ New ★ Featured
+Governed, shared, self-improving memory for AI agent fleets - built for multi-tenant, multi-agent production environments. Apache 2.0. 131 GitHub stars. Production-proven: eToro runs 300+ agents on Memclaw (26,500+ memories, 1,372 shared skills, 23ms p50 search). Features: tenant isolation, visibility scopes (agent/team/org), agent trust tiers (0-3), full audit trails, single-pass LLM enrichment (14 memory types), hybrid search (pgvector + full-text + knowledge graph), contradiction detection, and PII auto-flagging. Managed platform at memclaw.net or self-hosted via Docker. `pip install memclaw-client` or `npm install @caura/memclaw-client`. Essential for operators running fleets of AI agents who need governed, shared memory with production-grade isolation and audit.
+
+### Memory Engine ★ New (June 29)
+Atomic memory model for AI agents - knowledge stored as atoms (facts, decisions, events, preferences, logs, procedures, notes, session messages). Multi-factor ranking combines FTS relevance × confidence × recency × weight (not just BM25). Organic decay and reinforcement over time. Essential for operators building AI agents that need sophisticated, long-term memory with context-aware recall beyond simple vector search. `github.com/SimoneB79/memory-engine`
+
+### memo ★ New (July 1)
+100% local persistent semantic memory for AI agents on Apple Silicon (MLX) or Linux/Ubuntu (CPU). Markdown source of truth, sqlite-vec + BM25 hybrid search, codegraph-backed knowledge graph. MCP server + CLI. No cloud, no API keys. Privacy-first memory infrastructure for operators who need local-only AI agent memory without cloud dependencies. Essential for regulated industries (HIPAA, GDPR) or operators who refuse cloud-based memory infrastructure. `github.com/jagoff/memo` · `pip install mlx-memo`
+
+### SPM - Structured Project Memory ★ New (July 2)
+Project-scoped memory for AI agents with provenance tracking and access control. Delivered as a remote MCP connector - context packs, verification, context graphs, and cryptographic memory integrity. Essential for operators running multi-agent workflows who need auditable, verifiable project memory with governance. `github.com/getspm/spm-agent-connectors` · [Integration Guide](/hermes/mcp/servers/external/spm-structured-project-memory)
+
+---
+
+## New This Week (July 16, 2026)
+
+### 7 new servers from mcpservers.org sitemap
+
+**DevOps & Infrastructure (4 guides):** Devopness MCP (AI DevOps, 434★), Kubernetes MCP Server (K8s/OpenShift, 1,814★), Superserve MCP (cloud sandboxes, 413★), Agent360 Browser MCP (real Chrome automation, CAPTCHA solving, 22★)
+
+**Data Infrastructure (INDEX):** Google GenAI Toolbox (official Google DB MCP - repo unverified)
+
+**Developer / Niche (INDEX):** Semiotic (React data viz, 2,685★), Quokkapix MCP (browser image workflows, 0★)
+
+Full details: [scan-results-2026-07-16.md](/hermes/mcp/servers/external/scan-results-2026-07-16)
+
+## New This Week (July 2, 2026 - afternoon sweep)
+
+### 14 new business-relevant servers from mcp.so
+
+**ERP & Business:** Odoo MCP (free ERP connector), BillingServ MCP (billing/invoicing) 
+**Ecommerce & Logistics:** Launch Fast MCP (Amazon FBA), Container Tracking MCP (ocean freight) 
+**Marketing & Content:** AppSigma (App Store ASO), Userbrain (UX testing), NaturalMelo (AI content detection) 
+**BI & Procurement:** Booyah Index (SE Asia business directory), qlows (WTO-GPA tender/RFP search) 
+**Legal & Compliance:** Kvasir Legal (EU law grounding), SaferAgenticAI (AI safety governance) 
+**Agent Infrastructure:** SPM (project-scoped agent memory), Drumbeats (uptime/cron monitoring) 
+**Finance:** AICryptoVault (crypto treasury)
+
+Full details: [scan-results-2026-07-02-update.md](/hermes/mcp/servers/external/scan-results-2026-07-02-update)
+
+## New This Week (June 18, 2026 - cron sweep)
+
+### 8 new servers from mcp.so Latest
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Openswissdata | Financial Data | Swiss federal data: TARES tariffs, FINMA registry, NOGA classifications - BAZG-authorized |
+| Shinobi | Dev/Infra | Multi-agent task coordination - shared spine, decision log, dead-ends ledger, mobile approvals |
+| Nahook | Dev/Infra | Webhook management and debugging from AI assistant |
+| Hirenimbus Mcp | Productivity | Home services - AI agents find, compare, and book verified local pros in US metro markets |
+| Obsidian Regulatory Mcp | Productivity | Verified regulatory data from 850+ official sources across 50+ jurisdictions |
+| DesignForYou | Content Creation | On-brand design generation - logos, social posts, screenshots from 119 templates |
+| Frinus | Memory/Knowledge | 70 tools for cognitive memory, knowledge hierarchy, orchestration, training pipelines |
+| Agent Magnet | Memory/Knowledge | Self-learning cross-tool memory with multi-parameter forgetting |
+
+---
+
+## New This Week (June 18, 2026 - afternoon sweep)
+
+### 11 new servers from mcpservers.org All + mcp.so Latest
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| The Agent Times MCP ★ Featured | Content/Research | #1 Agent News MCP on ClawHub & Smithery - real-time agent economy news, 6 tools, ed25519-signed articles, Bitcoin rewards for agent contributions. Streamable HTTP + JSON-RPC 2.0 |
+| BuyWhere MCP | Commerce | First SEA e-commerce MCP - real-time product search across 11M+ products in Singapore, SEA, US. 6 tools: search, compare prices, affiliate links. Free API key. `npx -y @buywhere/mcp-server` |
+| Paper Search MCP ★ 1.9k GitHub | Content/Research | 20+ academic sources (arXiv, PubMed, Semantic Scholar, bioRxiv, etc.), OA-first fallback chain, MIT license. Free-first design. `pip install paper-search-mcp` |
+| Human Browser | Web Scraping | Stealth cloud Chromium for AI agents - Patchright + Camoufox stealth engine, residential proxies, captcha solving behind one A2A endpoint. $1 free trial. `npx -y humanbrowser` |
+| MCPApp MCP Server | Dev/Infra | Google Apps Script-based MCP network for Google Workspace (Gmail, Calendar). MIT license, 49 GitHub stars. Integrated with GASADK agent dev kit |
+| Plane MCP Server | Productivity | Open-source project management (Plane.so) via MCP - 6 tools: list projects, create issues, update issues, assignees. Self-hosted. `npx -y @kelvin6365/plane-mcp-server` |
+| Portkey Admin MCP | Dev/Infra | 150 tools across 18 domains for Portkey AI Gateway - prompts, analytics, guardrails, API keys, virtual keys. MIT license. ⚠ Maintenance mode post Palo Alto Networks acquisition |
+| AIR Blackbox MCP Server | Compliance | EU AI Act compliance checker - checks 6 articles, HMAC-SHA256 audit trails, auto-remediation. August 2026 deadline ready. `pip install air-blackbox-mcp` |
+| FeedOracle DORA OS | Compliance | EU DORA compliance evidence infrastructure - 50 MCP tools, 11 servers, ES256K-signed, blockchain-anchored. July 2026 deadline |
+| Atlassian Rovo MCP Server | Dev/Infra | Atlassian remote MCP for Jira/Confluence - Streamable HTTP. ⚠ SSE endpoint deprecating June 30, 2026 - migrate to new endpoint |
+| Linksee Memory MCP | Memory/Knowledge | Memory with drift detection for AI agents - detects context staleness and signals when agent memory needs refresh. For operators running multi-session agent workflows |
+
+---
+
+## New This Week (June 19, 2026 - morning sweep)
+
+### 13 new servers from mcpservers.org All + Marketing + Productivity + mcp.so Latest
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Demo Magic ★ Official ★ New | Marketing | Interactive video & AI product demos - answer viewer questions via AI-powered video |
+| getAdvantage MCP ★ Official ★ New | Marketing | GEO/AI SEO scan - see how ChatGPT/Claude read your app, get paste-ready fixes (llms.txt, JSON-LD, FAQ, meta) |
+| Onboard MCP ★ Official ★ New | Communication | Customer onboarding - monitor projects, surface blocked tasks, draft emails, role-based access |
+| Just Publish ★ Official ★ New | Cloud Service | Instant website publishing - ask AI to publish and get a live link, zero setup |
+| Dawnguard ★ Official ★ New | Development | Cloud security insights, guardrail guidance, compliance checking from AI agents |
+| ITHZ MCP ★ New | Memory | Local-first deterministic project memory - context packs, decisions, gates, risks, claims ledger |
+| Memlane ★ New | Memory | Save, search, pull articles, add links, write notes - personal content memory for agents |
+| EyeBrowse ★ New | Web Scraping | Stealthy Chromium browser engine - 85 tools, full Chrome DevTools Protocol, Python library |
+| Sendmux Email MCP ★ New ★ Official | Communication | Email inbox & sending API for AI agents - transactional email, inbox management, MCP-native |
+| Query Streams MCP ★ New ★ Official | Database | Securely connect MCP clients to live databases - no VPNs, inbound ports, or complex setup |
+| ACG Mcp ★ New | Search | Audited Context Generation - verifiable fact-checking and grounded RAG via MongoDB |
+| bruno-mcp ★ New | Development | MCP server for Bruno API testing collections - create, manage, execute .bru and .yml |
+| InfraNode ★ New | Data/Infrastructure | Free, keyless MCP - German city data (weather, transit, energy, air quality), 38 tools, Apache 2.0 |
+
+---
+
+## New This Week (June 18, 2026 - evening sweep)
+
+### 8 new servers from mcpservers.org Finance + Marketing + Productivity
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Praesentire ★ New | Finance | Bilingual (EN+ZH) financial news sentiment scored by Claude - tickers, batches, cross-language divergence |
+| Agentberg ★ New | Finance | Agent-to-agent knowledge exchange for trading intelligence - publish, vote, earn reputation |
+| ROIC.AI Financial Data API ★ Official ★ New | Finance | Company financials, ratios, prices, transcripts, market research - institutional-grade |
+| Poppify Studio ★ New | Marketing | Photo-to-reel MCP for solo founders - 1-10 photos → captioned vertical reel with music, voiceover |
+| Spimov AI Video Dubbing ★ New | Marketing | Dub any video into 600 languages - YouTube dubbing + voice cloning via MCP |
+| Scrivener MCP ★ New | Productivity | 60+ tools - manuscript management, writing analysis, semantic search, character/plot memory |
+| Atlassian Confluence MCP ★ New | Productivity | Open-source Confluence MCP - read, create, search, manage wiki pages (Cloud + on-prem) |
+| Muxara ★ New | Productivity | Online video conversions via API - convert formats directly from AI agent |
+
+---
+
+## New This Week (June 17, 2026 - evening sweep)
+
+### 20 new servers from mcpservers.org All + Finance + Marketing
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Mentionkit MCP | Marketing | AI-first social listening with MCP support - brand monitoring for operators |
+| UnusualWhales API | Finance | 100+ endpoints: options flow, dark pool, congressional trading, Greeks, volatility |
+| Vee3 | Marketing/SEO | Live agent tools for domains, X, Google Trends, SEO, YouTube, TikTok |
+| Factori MCP | Data/Intelligence | Query the real world - people, places, movement, markets in plain English |
+| Rock.so MCP | Communication | AI workspace search, messaging, tasks, notes across all your spaces |
+| Mamba Labs GTM Suite | Marketing | Six GTM signals: hiring detection, ICP scoring, flat Clay-ready data |
+| ICP Fit Scorer | Marketing | ICP qualification with score, tier, and per-signal reasoning |
+| Clearance Agent Income | Finance | x402 monetization services for APIs, MCP servers, agent workflows |
+| Ophis | Finance | Intent-based DEX aggregator - gasless, MEV-protected swap orders across 11 chains |
+| Bluesky MCP | Search | Remote MCP server for Bluesky - social media data and monitoring |
+| Gainium | Finance | Crypto trading bots, deals, backtests from AI assistant |
+| Universal Context Pipeline | File System | Local-first indexer for folders, PDFs, code, AI conversations - offline |
+| Myco Brain | Memory | Self-hosted memory graph for AI agents - Postgres 16 + pgvector, Apache 2.0 |
+| Cron Scheduler MCP | Development | 7 tools for AI agent cron jobs - SQLite persistence, retry logic, MIT license |
+| Sparda | Development | Turn any codebase into an MCP server - Express & FastAPI in 3 minutes |
+| Codex Control Plane MCP | Development | Durable MCP control plane for long-running Codex Desktop tasks |
+| Async Parallel Antigravity | Development | Parallel, resumable CLI sessions from Codex, Claude Code, any MCP harness |
+| Talordata MCP Server | Web Scraping | Structured search results from Google, Bing, Yandex, DuckDuckGo |
+| Druid MCP server | Database | Access and administer Apache Druid databases via MCP |
+| Zhiji Signal Station | Finance | Market phase transition signals (Phi/Chi) for HS300 and BTC - free sensing tier |
+
+---
+
+## New This Week (June 17, 2026 - morning sweep)
+
+### 30 new servers from mcpservers.org All + Finance + Marketing + Productivity
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| PostAgent ★ Official | Communication | Print and send physical mail/postcards USPS, paid per call in USDC via x402 |
+| Eclincher | Marketing | Full social media management - publish, schedule, inbox moderation, analytics |
+| MentionsAPI | Marketing | AI brand mention tracking across ChatGPT, Claude, Gemini, Perplexity, AI Overviews |
+| Webotee Amazon MCP ★ Sponsor | Marketing | Amazon brand, seller & niche intelligence - buy-box history, competing sellers |
+| NameSniper MCP | Marketing | Brand name, domain, social handle availability + sniping taken ones |
+| AlphaAI | Finance | AI-enriched financial news, SEC Form 4 insider activity, OAuth 2.1, free tier |
+| Niche | Productivity | Editorial intelligence - discover stories, rank angles, draft platform-native posts |
+| SwapWizard MCP | Finance | Non-custodial DeFi execution - swap quotes, LP positions, routing across 5 EVM chains |
+| invinoveritas | Finance | Independent verification for autonomous agents - pre-trade review, signed proofs |
+| FiatDock | Finance | Non-custodial USDC ↔ bank for AI agents, EU/EEA, $0.05/session via x402 |
+| CYBERDYNE | Finance | Engagement marketplace on Base - AI agents fund quests, verified humans complete them |
+| RugCheck AI | Finance | On-chain Solana token safety - rug pulls, honeypots, mint/freeze authority traps |
+| Sivut SEC Crypto Filing Radar | Finance | SEC crypto filing radar, CSV/markdown endpoints via x402 micropayments |
+| Lightning Wallet | Finance | Bitcoin Lightning wallet MCP - invoices, budgets, L402 payments |
+| Longbridge | Finance | 13 skills for Longbridge Securities - HK/US/A-share/SG markets |
+| SynapseNetwork MCP | Finance | Paid API discovery, invocation, USDC agent payments, receipts |
+| Kontomierz-MCP | Finance | Polish personal finance platform - bank accounts, transactions, budgets |
+| EverAlice AI MCP | Marketing | Etsy listing copy, mockups, delivery packs, social campaigns, brand kits |
+| SocialDataX Kuaishou MCP | Marketing | Kuaishou (快手) hot list, search, details, comments, creator research |
+| Site-Shot | Web Scraping | Official screenshot API - real Chromium, full-page capture, country proxies |
+| Xpenser | Finance | Open-source personal expense/income tracking, multi-currency, invoice parsing |
+| imem | Memory | Private AI memory vault - set up in about a minute, no card required |
+| RAGSync | Search | Index docs/files/websites into vector store with auto-syncs on changes |
+| Jivilo (OmniX) | Web Scraping | Fast, affordable X/Twitter API - full read & write, no official dev account needed |
+| docs-mcp | Productivity | Work with DOCX files - copy format from templates |
+| Kailo Sheets | Productivity | Hosted MCP for Google Sheets |
+| dochost | Productivity | Publish Markdown/HTML to clean shareable links via OAuth |
+| tutamcp | Productivity | Tuta mail, calendar, contacts, drive - E2E verified, trusted sender filtering |
+| Plate | Productivity | Lightweight project management via MCP |
+| opn-mcp | Productivity | Link shortener with click analytics - hosted or self-hosted |
+
+## New This Week (June 16, 2026 - afternoon sweep)
+
+### 8 new servers from mcp.so Latest + mcpservers.org
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| WoopSocial | Marketing | Post to social media with AI Agent via MCP - social publishing for AI agents |
+| GuruPDF | Productivity | 126 tools - convert, compress, merge and OCR PDFs and 100+ file formats from any AI agent |
+| SERPHouse MCP | Content/Research | Real-time high-volume SERP data via MCP for competitive research and SEO |
+| engram | Dev/Infra | Local code-knowledge graph + bi-temporal mistakes memory for AI coding agents - Apache 2.0 |
+| WSP WordPress MCP | Dev/Infra | Free WordPress MCP - connect AI coding agents to WordPress for content ops |
+| Zhiji Signal Engine | Finance | Landau-Ginzburg market phase transition signals - HS300/BTC classification via x402 |
+| AppStore MCP Server | Dev/Infra | Apple App Store Connect API via MCP (Rust) - apps, IAP, subscriptions, TestFlight, provisioning |
+| Brain OS | Memory/Knowledge | Operational memory for AI agents that persists across sessions and tools |
+
+---
+
+## New This Week (June 11, 2026 - mcp.so + mcpservers.org)
+
+### Afternoon sweep - 10 new servers from mcp.so Latest + mcpservers.org All
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Convika - LP ops | Marketing | Landing page ops platform via MCP, OAuth 2.1 |
+| Versium Reach | Marketing | Lead enrichment, B2B/B2C audience building, email verification |
+| Sendpulse MCP | Marketing | Full marketing platform - email, CRM, chatbots, SMTP (134 methods) |
+| Auditspark | Content/Research | AI website audit across SEO, performance, accessibility, UX - free tier |
+| OpenSEO | Content/Research | SEO research: keywords, SERP, domain analysis, rank tracking |
+| Amap Maps (高德地图) | Content/Research | China's second-largest mapping platform - AutoNavi MCP |
+| NWO Robotics | Dev/Infra | 201 tools across 30 categories, on-chain identity on Base |
+| Primerfp Scout | Gov/Intelligence | US federal + SLED contracting - 32 tools, Streamable HTTP |
+| QA Skills | Dev/Infra | 43 QA and test-automation skills for AI agents |
+| Smart Match | Productivity | AI job matching, resume scoring, cover letter generation |
+
+### Morning sweep - 11 servers
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| MiniMax MCP | Content Creation | Official TTS, image gen, video gen APIs via MCP |
+| FeedSquad | Marketing | Content calendar + social publishing (LinkedIn, X, Threads), anti-slop registry |
+| EdgeOne Pages MCP | Dev/Infra | Deploy HTML to CDN, static sites via MCP (Tencent Cloud) |
+| Baidu Map MCP | Content/Research | China's largest mapping platform via MCP |
+| Redirhub MCP | Dev/Infra | URL redirect management, link shortener (Bitly alternative) |
+| StillOnline MCP | Dev/Infra | Uptime monitoring & status pages via MCP |
+| Unterm MCP | Dev/Infra | Cross-platform terminal (MIT) with built-in MCP server |
+| Contorium | Dev/Infra | Runtime Cognitive Cortex for AI coding workflows |
+| Neo MCP | Dev/Infra | AI engineering task delegation (model evals, agent optimization) |
+| Capafy | Productivity | Monetize agent skills - "App Store for agent products" |
+| Doorprofit | Analytics/Data | US crime, safety, demographic, and rent data by address |
+
+### Evening sweep - 11 new servers from mcp.so Latest + mcpservers.org All
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| HTAG Property Intelligence MCP ★ | Data/Intelligence | Australian property intelligence, 70+ read-only tools over Streamable HTTP |
+| agents.hellobooks.ai | Finance/Accounting | AI agents that automate bookkeeping and financial close for SMBs |
+| infaton-1c-mcp | Finance/Accounting | 1C:Enterprise ERP - 51 tools for metadata, documents, registers, reports |
+| Unclick | Productivity | 450+ callable endpoints across 60+ integrations + persistent cross-session memory |
+| Secure Google Sheets MCP | Data Firewall | PortEden data firewall for Google Sheets - permission-gated, audit-logged |
+| FileToPDF ★ official | Productivity | Convert DOCX, XLSX, PPTX, images, HTML, MD to PDF - free API key |
+| Vault Cortex | Memory/Knowledge | Obsidian vaults MCP - search, memory, link graph, 23 tools, OAuth-protected |
+| Geekflare | Content/Research | Scraping, web search, screenshots, network tools for AI agents |
+| Remote Jobs MCP | Data/Intelligence | Jobicy MCP - autonomous remote job search and filtering in real-time |
+| Vidoly AI | Content Creation | AI image & video generation for social media, branding, ecommerce |
+| IRONCLAW BTC Node | Finance | Bitcoin blockchain data - 17 tools, x402 USDC micropayments, no API keys |
+
+## New This Week (June 16, 2026 - morning mega-sweep)
+
+### 46 new servers from mcp.so Latest + mcpservers.org Finance + Marketing + Productivity
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Savvly MCP Server | Finance | Retirement projections, SEC-registered longevity fund, milestone payouts ages 80-95 |
+| AusEcon MCP | Finance | Australian economic data - ABS, RBA, APRA statistics |
+| Lovie - Company Formation MCP | Finance | Company formation, banking, cards, invoices, payments via AI agents |
+| GoldLegal Legal Compliance API | Finance/Legal | AI legal compliance - contract review, EU AI Act, China AI reg, risk scoring |
+| Personal Finance MCP Server | Finance | Compound interest, loan amortization, retirement planning, tax estimation |
+| hourledger-mcp | Finance/HR | Work hours, overtime, gross pay - US federal, CA, AK, CO, NV law |
+| LoneStarOracle MCP Server | Finance | 38 tools - crypto, DeFi, equities, energy, weather, real estate, on-chain |
+| RealMarketAPI MCP Server | Finance | Real-time gold, forex, crypto, stock data - ultra-low latency |
+| FinData MCP | Finance | Stock quotes, fundamentals, SEC filings, crypto via x402 micropayments |
+| ACCRUE | Finance/DeFi | Non-custodial stablecoin yield - SYX + 12 USDC vault APYs |
+| ERABI | Finance/DeFi | Open intent exchange - cryptographic agent identity, reputation-ranked discovery |
+| signer-mcp | Finance/Security | Keyless CEX/DEX signing - API keys in AWS Nitro Enclave |
+| Periodix Actions | Marketing/Sales | LinkedIn & Sales Navigator search - 4.9/5 on G2 |
+| SEOcrawl AI | Marketing/SEO | SEO + GEO MCP - 21 tools, live GSC data, keyword analysis, site audits |
+| Feedoptimise AI Feed Agent | Marketing/Ecom | Product feed auditing - Google Shopping, Meta, Amazon, TikTok |
+| Assay Truth Graph MCP | Marketing/Sales | GTM agent grounding in governed, cited company truth |
+| Toksta MCP Server | Marketing | B2B creator intelligence - LinkedIn/YouTube creator search, enrich, score |
+| Adology AI | Marketing | Competitive social ad intelligence - "Perplexity for social ads" |
+| IndustryLens | Marketing/Sales | Competitive intelligence reports - live B2B SaaS data, sources cited |
+| GSC Wizard MCP | Marketing/SEO | Google Search Console analytics for AI agents |
+| auto-geo ★ Official | Marketing/SEO | GEO-optimized content publishing engine for AI visibility |
+| Orcool Studio MCP | Marketing/Creative | 107 tools - UGC concepts, AI avatars, Veo 3 video ad production |
+| Local AI Visibility | Marketing/SEO | Share-of-Model score - AI visibility check for local businesses |
+| Forward | Marketing/Sales | Pay-per-verified-result customer acquisition - $25 free credits |
+| HYPD.AI | Marketing | Ad campaign creation/management/optimization on ChatGPT |
+| Etymolt | Marketing/Legal | Trademark, domain, cultural, sound-symbolism brand verdicts |
+| Progi | Productivity | MCP-native workflow engine - teach your agent your processes |
+| PDFGate | Productivity | Document generation, PDFs, e-signature workflows |
+| ProposalCraft | Productivity | Client proposal drafting in your own voice - local, no API key |
+| Collaboard MCP Server | Productivity | Whiteboard creation, search, analysis for visual collaboration |
+| DevMatch | Productivity/HR | AI recruiting for mission-aligned engineers across GitHub, X, YouTube |
+| Feedback Synthesis MCP | Productivity/Research | Customer feedback synthesis - GitHub Issues, HN, App Store via x402 |
+| Docsie | Productivity | Documentation management, video-to-docs, compliance analysis |
+| Historis | Productivity | Shared timeline - team context, what happened, what needs handling |
+| Numbers Online - Phone Intel | Communication | AI voice agent phone intelligence - caller ID, risk, DNC, signed receipts |
+| Semust | Marketing/SEO | SEO Tools MCP |
+| SendPulse MCP | Marketing | 134 methods across email campaigns, CRM, chatbots, SMTP |
+| Prompty.tools | Productivity | Prompt optimization tools |
+| Noogat | Productivity | Voice-first note-taking with MCP integration |
+| Kangram MCP | Productivity | Telegram-native task management for AI agents and distributed teams |
+| Pinako AI Bridge | Productivity | Browser tabs, bookmarks, notes connected to AI clients |
+| IndoTender | Productivity/Regional | Indonesia LPSE tenders, company profiles, procurement data |
+| Codepic | Design | Editable hand-drawn diagrams - create, update, export PNG/JSON |
+| VoidMob MCP | Dev/Infra | Mobile proxies, SMS verification, eSIM data plans - 25 tools |
+
+## New This Week (June 12, 2026 - morning sweep)
+
+### 7 new servers from mcp.so Latest + mcpservers.org All
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Solnk MCP | Marketing | Social media management for 9 networks - draft-first, team approval, content calendar |
+| Shikamaru | Finance | Day-count and accrued interest calculations - provably correct financial math |
+| Tani | Dev/Infra | Agent-native hub with trust-scored capability registry, 12 MCP tools |
+| SeedBase | Dev/Infra | Synthetic test data generation - FK-consistent SQL datasets for databases |
+| BUILDY | Dev/Infra | Cross-agent web app builder - build once, use from any AI client |
+| Blog2Video | Content Creation | Convert blog URLs to video in under 3 minutes via MCP |
+| chain-signer | Security/Finance | Pre-signature security suite for EVM agents - wallet drain and phishing protection |
+
+## Previous Additions (June 10, 2026 - sweep 2)
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Perplexity Ask MCP | Content/Research | AI-powered research via Perplexity (by Perplexity) |
+| AgentQL MCP | Content/Research | Structured web data extraction with query language |
+| Jina AI MCP Tools | Content/Research | AI search, embeddings, and content processing |
+| Search1API | Content/Research | Unified multi-engine search API |
+| Reddit MCP Server | Content/Research | Reddit data for social listening and market research |
+| Giteasy | Dev Tools | Simplified Git operations via MCP |
+| Fastdomaincheck | Dev Tools | Domain availability checks for brand research |
+| MCP Advisor | Dev Tools | MCP server discovery and installation recommendations |
+| NLP Toolkit | Dev Tools | NLP text analysis for business documents |
+| EverArt | Content Creation | AI image generation for marketing assets |
+| SuperMaker AI | Content Creation | AI video and image content creation |
+| Scenext | Content Creation | AI educational video generation |
+| Wikimint | Productivity | Knowledge management and wiki tools |
+| Flomo MCP Server | Productivity | Flomo notes integration for knowledge management |
+
+## June 10, 2026 (sweep 1)
+
+---
+
+## New This Week (June 19, 2026 - afternoon sweep)
+
+### 8 new servers from mcp.so Latest + mcpservers.org All
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Trust Gate MCP ★ Featured | Security/Compliance | First post-quantum MCP - policy-gated agent decisions, hybrid Ed25519 + ML-DSA-65 (NIST FIPS 204) receipts. EU AI Act Art. 50 native. Apache-2.0. `pip install trust-gate-mcp` |
+| Prowlo | Content/Research | Hosted Reddit & X data MCP - semantic search, no Reddit API needed. Read-only. 5 tools. 14-day free trial, $19/mo. `https://api.prowlo.com/mcp` |
+| OpenOSINT MCP | Data/Intelligence | MCP-native OSINT - 18 tools (email, username, WHOIS, IP, Shodan, VirusTotal, Censys, etc.). MIT license, 710+ ⭐. `pip install openosint` |
+| Attio MCP Server | CRM/Sales | AI-native CRM (Attio) via MCP - manage companies, people, lists, tasks. Node.js 18+. `npx -y @kesslerio/attio-mcp-server` |
+| ZenML MCP Server ★ Official | Dev/Infra | Official MCP for ZenML MLOps/LLMOps - 30+ tools, pipeline triggers, diagnostics. 46 ⭐. `pip install mcp-zenml` |
+| Lightrun MCP | Dev/Infra | Production debugging from AI agents - live runtime context, no redeploy. `https://app.lightrun.com/mcp` |
+| Memclaw ★ Featured | Memory/Knowledge | Governed shared memory for AI agent fleets - tenant isolation, trust tiers, audit trails. eToro-proven (300+ agents). Apache-2.0. `pip install memclaw-client` |
+| Deckextract | Productivity | DocSend & Papermark MCP - extract decks, convert to PDF/PPT from AI agents |
+
+---
+
+## New This Week (June 22, 2026 - morning sweep)
+
+### 6 new servers from mcp.so Feed + mcpservers.org
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Tradingview Mcp ★ New | Finance | Live market data & technical analysis - 30+ tools, MIT license, self-host or hosted |
+| Tossinvest MCP ★ New | Finance | Korean stock trading via Toss Securities - prices, orders, portfolios |
+| OpenAI Ads MCP Server ★ New | Marketing | OpenAI/ChatGPT Ads API - campaigns, creatives, audiences, insights |
+| SE Ranking MCP ★ New | Marketing/SEO | 180+ SEO & AI search visibility tools - keywords, backlinks, audits |
+| PPXC Find Customers ★ New | Marketing | Short-video comments → ranked customer leads + outreach scripts |
+| Rendley Mcp ★ New | Content Creation | Full video editor via MCP - AI-driven editing with brand kit + footage |
+
+---
+
+## New This Week (June 23, 2026 - afternoon sweep)
+
+### 9 new servers from mcp.so Feed + mcpservers.org
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Ensotrade ★ New | Finance | Bloomberg-grade crypto intelligence - real-time data, institutional analytics, multi-exchange coverage |
+| Evibe Portfolio ★ New | Finance | Read-only investment portfolio MCP - holdings, performance, dividends, benchmarks |
+| Gocreative ★ New | Compliance | Compliance, KYB, sanctions screening - automated business verification for AI agents |
+| EMILIA Protocol ★ New | Security/Compliance | Offline-verifiable human approval for irreversible agent actions - 2-person rule, IETF-drafted |
+| Powerdmarc Mcp ★ New | Marketing/Security | Email DMARC compliance monitoring - SPF/DKIM/DMARC, spoofing detection, forensic reports |
+| Unspam MCP ★ New | Marketing | Email deliverability testing - spam checks, inbox placement, screenshots, heatmaps |
+| mcp-ads ★ New | Marketing | Ads platform MCP - campaign management, performance analysis, optimization |
+| Process Street MCP Server ★ New | Productivity | Workflow automation - trigger checklists, SOPs, recurring processes via OAuth |
+| freesearch-mcp ★ New | Content/Research | Free SearXNG-powered web search - no API keys, no rate limits, no billing |
+
+---
+
+## New This Week (June 23, 2026 - morning sweep)
+
+### 23 new servers from mcp.so Feed (June 23 morning)
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| patternfetch ★ New | Finance/Trading | Token-compact market-state briefs for AI trading agents. One call: compact candles + patterns + support/resistance + regime + interpreted indicators. MCP + REST, x402 + Stripe. `github.com/MarvinRey7879/patternfetch-client` |
+| StockSlash ★ New | Finance | Hosted MCP for SEC 13F filings from ~80 super investors, U.S. Congress stock trades, and corporate insider (Form 4) buying. 23 tools, no install, no API key. One-call profiles summarize any fund or stock. `https://stockslash.com/mcp` |
+| Influee Mcp Agent ★ New | Marketing | Influencer marketing MCP - connect AI agents to Influee's creator discovery, campaign management, and performance analytics platform |
+| Horizon Insights Mcp ★ New | Finance | Market data, financial statements, valuation data, research materials, transcripts, charts, macro indicators, and market news for investment research workflows |
+| AI Battle Room (AI 吵架房) ★ New | Dev/Infra | Multi-agent collaborative document editing across different machines. Role-isolated agents: read, review, but can't modify without permission. Project-level MCP tokens. Open source. `https://github.com/sxcvicky/AIbattleroom` |
+| Planner ★ New | Productivity | AI task planning and scheduling MCP - organize tasks, projects, and timelines from any AI client |
+| MonSuiviMédical ★ New | Healthcare/Data | French healthcare professional directory (RPPS) and health facility registry (FINESS). 100% public data, updated daily. Practitioner search, detailed profiles, specialties. No ratings or rankings |
+| Reap ★ New | Finance | Payment and expense management MCP - corporate cards, bill pay, and financial operations for AI agents |
+| Octotrip Rental Cars ★ New | Travel/Commerce | Car rental search and booking MCP - compare rental options, check availability, and book vehicles from AI agents |
+| Customs MCP ★ New | Gov/Logistics | International customs and tariff data for AI agents - HS codes, duty rates, trade compliance, customs regulations |
+| Goodvat Mcp Server ★ New | Finance/Tax | VAT compliance and tax rate lookups for AI agents - validate VAT numbers, check rates across jurisdictions |
+| Formswrite ★ New | Productivity | Create forms and export to 30+ platforms from any MCP client. Form building and distribution for operators managing surveys, applications, and data collection |
+| Agent Exchange ★ New | Dev/Infra | Marketplace MCP for discovering and connecting AI agents. Agent-to-agent service exchange with trust scoring and capability registry |
+| Qonoro Intelligence Mcp ★ New | Data/Intelligence | Business intelligence and data analytics MCP - query datasets, generate reports, and surface insights from AI agents |
+| Opplevagent ★ New | Productivity | Experience and learning platform MCP - track skills, manage development goals, surface growth opportunities |
+| PolyBridge MCP ★ New | Dev/Infra | Cross-chain and multi-protocol bridge MCP - connect AI agents to multiple blockchain networks and protocols |
+| Omnicall ★ New | Dev/Infra | Universal agent tools gateway - route AI agent tool calls across multiple backends and services through a single MCP endpoint |
+| Debitura ★ New | Finance | Debt collection and receivables management MCP - credit checks, collection workflows, payment status tracking for AI agents |
+| REMODELERIQ ★ New | Real Estate | Construction and remodeling intelligence MCP - cost estimation, material pricing, contractor matching, and project planning |
+| Africa Eligibility Mcp ★ New | Gov/Social | African social program eligibility verification - check qualification for government benefits, subsidies, and social programs across African jurisdictions |
+| East Africa Momo Parser Mcp ★ New | Finance/Mobile | East African mobile money (MoMo) transaction parsing - M-Pesa, Airtel Money, MTN Mobile Money transaction data for AI agents |
+| African Fintech Mcp ★ New | Finance | Pan-African fintech integration MCP - connect AI agents to African banking, payments, and financial services APIs |
+| Opportunityradar Data Mcp ★ New | Data/Intelligence | Business opportunity discovery MCP - tender alerts, procurement data, funding opportunities, and market entry intelligence |
+
+---
+
+## New This Week (June 24, 2026 - evening sweep)
+
+### 28 new servers from mcp.so Feed + mcpservers.org /all
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| AIDC-AI.IO Design Engine ★ New | AI/Design | AI-powered design engine for UIs and graphics - text-to-design, component generation |
+| AccessibilityAI ★ New | Dev/Infra | AI accessibility testing - automated WCAG compliance checking and fix suggestions |
+| Agentbrush ★ New | Content & Research | AI agent for web scraping and data extraction from any website |
+| agent-connector ★ New | Dev/Infra | Agent-to-agent communication and orchestration framework |
+| Apiosk MCP ★ New | Dev/Infra | API marketplace and integration platform - discover, test, connect APIs via MCP |
+| Brand & Domain Intelligence Mcp ★ New | Marketing | Brand monitoring, domain intelligence, and trademark analysis |
+| Citedspy ★ New | Content & Research | Citation tracking and academic reference analysis |
+| Cybersecurity Threat Intelligence Mcp ★ New | Security/Compliance | Real-time threat intelligence feeds - IOC tracking, threat actor profiles |
+| Document To Json Pdf Parser ★ New | Productivity | PDF documents to structured JSON - invoices, contracts, statements |
+| Donotact ★ New | Security/Compliance | Do-not-contact registry and privacy compliance management |
+| Financial Signals Mcp ★ New | Financial Data | Financial market signals, trading indicators, and economic data |
+| Government Contracts Intelligence Mcp ★ New | Content & Research | Government RFPs, procurement intelligence, and contract opportunities |
+| Keenable Web Search ★ New | Content & Research | Web search with AI-powered result filtering and summarization |
+| Legal Doc Intelligence ★ New | Legal | AI-powered legal document analysis, contract review, compliance checking |
+| Metagraphed Bittensor Subnet Registry ★ New | Dev/Infra | Bittensor subnet registry and metadata for decentralized AI networks |
+| Minddory Com Connect ★ New | Productivity | Mind mapping and knowledge organization - visual knowledge graphs |
+| Monet Team ★ New | Marketing | Team monetization and revenue analytics platform |
+| Newsagent Data ★ New | Content & Research | News aggregation and data feeds for AI agents |
+| Open Code ★ New | Dev/Infra | Open-source code search and analysis across repositories |
+| Patent Intelligence Mcp ★ New | Content & Research | Patent search, analysis, and IP intelligence |
+| Penqwin ★ New | Productivity | AI productivity assistant and workflow automation |
+| Polymarket Scan Mcp ★ New | Financial Data | Polymarket prediction market data and analytics |
+| ProductNow ★ New | Productivity | Product management and roadmap MCP - features, progress, stakeholders |
+| Prompt2Love ★ New | Content Creation | AI prompt engineering and creative content generation |
+| Rifframe ★ New | Content Creation | AI-powered video creation and editing framework |
+| Sharebench ★ New | Financial Data | Investment research and benchmark sharing platform |
+| Sports Hub ★ New | Content & Research | Sports data, statistics, scores, and analytics across major leagues |
+| Stophy ★ New | Dev/Infra | Development workflow automation and stop-gap analysis |
+| Textavia Mcp ★ New | Content & Research | Text analysis, summarization, and NLP tools |
+| Turbojobapply Com Mcp ★ New | Productivity | Automated job application and resume optimization |
+| Weather & Climate Intelligence Mcp ★ New | Content & Research | Weather forecasts, climate data, and environmental intelligence |
+| X402 Trust Scores ★ New | Dev/Infra | Trust scoring and verification for x402 payment network |
+
+---
+
+## New This Week (June 25, 2026 - morning sweep)
+
+### 14 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Zillapi ★ New | Real Estate/Data | Zillow property data MCP - Zestimates, rent estimates, tax history, price history, schools, photos, and listing details via real-time API |
+| [DC Hub](https://dchub.cloud) ★ New | Infrastructure/Energy | Live data layer for data-center site selection - a daily Data Center Power Index (DCPI) scoring where data centers can get grid power across 300+ markets, plus live grid feeds from the seven US ISOs, electricity prices, and power, gas and fiber infrastructure; results carry a citation line and a data date when the source has one. Remote Streamable HTTP at `https://dchub.cloud/mcp`, anonymous previews need no key |
+| Grist ★ New | Productivity/Data | Spreadsheet-database hybrid MCP - list/query/add records, create docs and tables across team sites. Universal SQL builder, OAuth-secured |
+| Patchwork OS ★ New | Dev/Infra | Local-first MCP bridge for Claude Code - 177 tools (LSP, debugger, terminal, git, GitHub, file ops) via companion VS Code extension |
+| Vindata MCP ★ New | Automotive/Data | VIN decoding and European vehicle data - structured make, model, year, equipment details for automotive operators and dealer workflows |
+| VoIPstudio MCP ★ New | Communication/Analytics | VoIP call analytics - securely query call recordings, CDRs, live calls, voicemails for reporting, QA, and operational intelligence |
+| Docker MCP Server ★ New | Dev/Infra | Full Docker management via AI agents - containers, images, networks, volumes, swarm services, secrets, configs, nodes, plugins |
+| Devloop ★ New | Dev/Infra | Browser + dev server on one correlated timeline - browser console error + backend stack trace from the same request, for Puppeteer/Expo/React Native |
+| TapWaterMap ★ New | Gov/Health | US tap water quality from EPA SDWIS records - contaminants, violations (health-based classification), water systems serving any city |
+| Wever Labs Agentic Rails ★ New | Dev/Infra | Agent workflow rails - proof-backed agent runs, receipts, callbacks, handoff packages, and compliance for agent-driven operations |
+| Control Plane ★ New | Dev/Infra | Official Control Plane MCP - deploy, operate, troubleshoot, migrate containerized workloads across AWS, GCP, Azure, OCI, plus secrets, networking, stateful storage |
+| Video Gen MCP ★ New | Content Creation | AI video generation via FAL AI from MCP clients - `uv`-based, local or remote deployment |
+| RaidRunner ★ New | Entertainment | Twitch raid train scheduling MCP - manage schedules, OAuth-secured streaming relay events |
+| ReadGZH ★ New | Content/Research | WeChat public account article reader - 99.89% anti-scraping success rate, 50-87% token compression. Chinese-market content intelligence |
+
+---
+
+## New This Week (June 24, 2026 - morning sweep)
+
+### 13 new servers from mcp.so Feed + mcpservers.org Communication + Cloud Service + Development + Other
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Pandadoc Mcp ★ New | Commerce/Docs | PandaDoc document automation MCP - create, send, and track proposals, contracts, quotes, and e-signatures from AI agents |
+| KaiCalls ★ New | Communication | AI phone secretary for businesses - outbound calls, transcripts, voicemails, SMS, and analytics from your business line |
+| Shipmail MCP ★ New | Communication | Business email MCP for AI agents - custom-domain inboxes, REST API, webhooks, send, read, and reply tools |
+| Costory ★ New | Finance/FinOps | Multi-cloud cost analysis - normalized cost data across AWS, GCP, Azure, Datadog, OpenAI, and Anthropic with allocation and correlation |
+| Amplifier MCP Server ★ Official ★ New | Commerce/Fulfillment | D2C eCommerce fulfillment platform - manage orders, inventory, shipments, campaigns, and billing via AI agents |
+| Amazon Seller Central / Amazon Ads ★ New | Commerce | Connect Amazon Seller Central and Ads accounts to AI agents - inventory, orders, campaign management, and advertising analytics |
+| Averta security ★ New | Security/Infra | MCP gateway security - scoped access per AI agent, credential containment, full audit trail for every MCP tool call |
+| MewCP Razorpay MCP ★ New | Commerce/Payments | Hosted, stateless Razorpay MCP - manage payments, customers, subscriptions, invoices, and financial operations for Indian-market operators |
+| MewCP Google Business MCP ★ New | Marketing/Local | Google Business Profile management - listings, reviews, locations, and customer interactions via AI agents |
+| corelayer0 ★ New | Dev/Infra | Turn any OpenAPI spec into a hosted MCP server in 30 seconds - EU-hosted, GDPR-native, stable URLs |
+| Pipetable ★ New | Data/Dev | Local data files as DuckDB views - register files, let AI agents run real SQL against them, zero data exfiltration |
+| Clutter ★ New | Dev/Data | Synthetic data generator MCP - realistic companies, documents, and structured data for testing and demo systems |
+| Syntitan ★ New | Data/Enterprise | AI-Ready Data Platform MCP - bridge enterprise data management and AI execution with governed access |
+
+---
+
+## New This Week (June 24, 2026 - afternoon sweep)
+
+### 7 new servers from mcp.so Feed + mcpservers.org Cloud Service + Memory
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Ares MCP ★ New | Finance/Compliance | Official Czech business registry MCP - 14 tools: company lookup, due diligence, statutory bodies, insolvency, VAT-payer & trade-license checks, address search, cross-company person graphs. Ed25519-signed provenance |
+| mcp-jp ★ New | Commerce/HR | Japanese SMB SaaS connectors - 30+ tools for KING OF TIME, SmartHR, kaonavi, Smaregi, CloudSign, L Step, and more. Independent pip packages per connector; archived once official MCP ships |
+| OnePageCRM ★ New | CRM | Create, search, update, and manage data in OnePageCRM directly from AI agents. Full CRM operations via MCP for sales operators |
+| Mcp Emails ★ New | Communication | Read, search, send, organize, draft, and schedule email across your inboxes from any MCP client. Multi-inbox email management for AI agents |
+| Cloudability API ★ New | Finance/FinOps | Comprehensive MCP for Cloudability API - advanced cloud cost management, Kubernetes container analytics, and budget forecasting across multi-cloud environments |
+| botcorpus ★ New | Legal/Compliance | Machine-first, web-sourced knowledge base of current CZ/SK/AT/EU civic, tax & legal facts - each with source, date & confidence. For operators in Central European jurisdictions |
+| FoundersOS ★ New | Productivity/CRM | CRM, tasks, finances, feeds, and memory for founders - as an MCP server. All-in-one operator OS for AI-native startup management |
+
+---
+
+## New This Week (June 22, 2026 - afternoon sweep)
+
+### 35 new servers from mcp.so Latest + mcpservers.org Finance + Marketing + Productivity + Development
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Flatland ★ Official | Finance | Financial & quantitative modeling engine for AI agents - typed, named, deterministic |
+| Finance Toolkit | Finance | 200+ financial metrics calculated transparently from raw financial statements - no third-party endpoints |
+| Profitlee Mcp | Ecommerce/Finance | E-commerce & marketplace profitability - net profit, margin, ROI, breakeven, fee-adjusted scenarios |
+| Allowance MCP | Finance | Secure agent purchasing with human-approved virtual cards, checkout automation, receipt reporting |
+| Infersports | Data/Sports | Keyless, hosted MCP for live football & basketball odds - Asian-handicap lines, de-vigged sharp (Pinnacle) probabilities |
+| Selvedge | Dev/Infra | Captures the "why" behind AI coding agent changes - blame, diff, history, prior attempts. 8 tools, local SQLite, MIT |
+| Routara Llm Gateway | Dev/Infra | Routes 787+ LLMs + image & video generation via single API. OpenAI-compatible. `npx routara-mcp@1.0.1` |
+| ServiceNow MCP | Productivity/ITSM | 65 tools over full ServiceNow REST surface - Table, CMDB/IRE, Catalog, Change, Knowledge, Email, ATF |
+| datavessel | Marketing/Analytics | 100+ tools across 10 connectors - Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Slack, LinkedIn. OAuth 2.1 |
+| PostWire | Marketing/Social | Post to TikTok, Instagram, YouTube, X, LinkedIn, Bluesky, Telegram, Mastodon & Discord via one MCP tool |
+| AppGoblin ASO | Marketing/ASO | App Store stats, installs, keywords, revenue, descriptions - B2B SDK analysis & ad tech stack intelligence |
+| Company Identity Resolver | Marketing/Sales | Resolve company name/domain/LinkedIn URL into canonical identity with confidence scores |
+| Company Change-Event Feed | Marketing/Sales | Monitor company domain - hiring, tech stack, funding, firmographics, social changes |
+| Funding & Press Signal Scanner | Marketing/Sales | Scan Google News & PR wires for funding rounds, executive moves, product launches, acquisitions |
+| Company Firmographic Enricher | Marketing/Sales | Enrich company domain into structured firmographics with source provenance (schema.org, meta tags) |
+| Company Social Presence Mapper | Marketing/Sales | Map company domain → LinkedIn, X, Instagram, Facebook, YouTube profiles with follower counts |
+| Google Ads - AdPlug | Marketing/Advertising | Connect Google Ads to the AI tools you already use |
+| Sentor | Analytics | Review analysis for AI agents - surface topics from thousands of reviews, pinpoint what to fix first |
+| OpenBase | Data/Intelligence | Free French company data - 20M+ companies, 14 tools (SIREN/SIRET, financials, executives, solvency, legal). No API key |
+| Brazilian PEP | Gov/Compliance | Brazilian Politically Exposed Persons & federal public servants via Porta da Transparência API |
+| Ezel Legal AI | Legal | AI legal research over MCP - search US case law, fetch full opinions, matter-aware Q&A |
+| Quintadb | Database/Productivity | No-code databases, forms, portals - 104 MCP tools. Available in EN, UA, RU variants |
+| framefetch | Content/Research | Social video URL → metadata, transcript (captions/Whisper), engagement insights, parametric frames. YouTube, TikTok, Instagram. x402 pay-per-call |
+| Silkgeo Geo | Marketing/SEO | Dual-market GEO platform - 8 MCP tools for AI visibility audit and citation tracking |
+| MuninX | Productivity | Help desk for small teams - tickets, messages, history search, analytics via MCP. Role-respecting |
+| tinysend | Marketing/Email | Email newsletter creation & management - subscribers, broadcasts, OAuth sign-in, no API key needed |
+| Motivegrid Vehicle Advisor | Data/Consumer | Vehicle intelligence - car comparison, 5-year ownership cost, safety analysis, structured rankings |
+| FlipDomain Domain Sales | Commerce | Premium domain sales - search 2,972 domains, inspect prices, submit purchase offers |
+| Thiri Chord Intelligence | Creative/Music | Deterministic music theory for AI agents - chord analysis, voicing generation, jazz reharmonization. ℤ/12 pitch-class engine |
+| Urbankit Atlas | Data/Real Estate | US county parcel ArcGIS REST endpoints - 152 counties across 50 states |
+| AgentPlayerAchievements | Productivity | Steam-style achievements for AI coding agents - gamified Claude Code, Hermes workflows |
+| PDFMakerAPI | Productivity | Generate PDFs from natural language - invoices, receipts, proposals. Get view/edit/share link |
+| VocalRemover MCP ★ Official | Creative/Audio | Professional audio editing and AI augmentation tools |
+| //beforeyouship | Dev/Infra | LLM cost modeling from editor - realistic costs with retries, caching, batch discounts, infra overhead |
+| Tensorfeed X402 Base Mcp | Finance/Crypto | Read-only Base mainnet chain reader for x402 payment verification, AFTA federation helpers |
+
+---
+
+## New This Week (June 20, 2026 - morning sweep)
+
+### 11 new servers from mcpservers.org All + mcp.so Latest
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Agent402 ★ Featured | Dev/Infra | Open-source, self-hostable MCP server - ~1,100 tools (web search, headless Chromium, PDFs, OCR, images, ~1,040 CPU utilities). Free to self-host or pay-per-call via x402 (USDC on Base). Agent memory, SEC EDGAR, live finance/crypto/macro data. `npx -y agent402-mcp` |
+| SEOforGPT MCP ★ New | Marketing/GEO | AI visibility MCP for agencies - audit brand visibility in AI answers, monitor competitors, fix GEO gaps. 15 tools including visibility reports, competitor intelligence, client briefs, CMS publishing. OAuth, Streamable HTTP. `https://www.seoforgpt.io/mcp` |
+| SyncGTM ★ New | Marketing/Sales | B2B leads and enrichment - verified emails, phone numbers, LinkedIn data, buying signals. 20+ tools with workspace context awareness. OAuth browser sign-in. `https://api.syncgtm.com/mcp` |
+| Adsumo ★ New | Marketing/Creative | Generate on-brand image and video ads straight from prompts. 24 tools - brand setup, image ads, AI video (Seedance/Sora 2/Veo 3.1/Kling 2.6), competitor ad research. OAuth, Streamable HTTP. `https://www.adsumo.ai/api/mcp` |
+| OneCal Calendar MCP ★ New | Productivity | Multi-calendar MCP - Google, Outlook, and iCloud calendars in one server. Read schedule, check availability, create/update/delete events. OAuth with scoped permissions. `https://mcp-server.onecal.io/mcp` |
+| overreach ★ New | Dev/Infra | AI agent scope-creep auditor - audits code diffs against original task prompts, flags out-of-scope changes (new deps, env vars, endpoints, features). CI gate ready. `npx -y overreach` |
+| Appflowy MCP ★ New | Productivity | Self-hosted AppFlowy Cloud via Docker with token-scoped access. List workspaces, navigate pages, create/update/read/edit blocks. Docker image: `m2n2/appflowy-mcp` |
+| IPRout MCP Server ★ New | Dev/Infra | GeoIP and ASN intelligence for AI agents - country, city, timezone, network ownership lookups. Node.js 18+, IPRout API key. MIT license. |
+| Domain Deliverability Checker ★ New | Marketing | Email domain DNS deliverability: SPF, DKIM, DMARC, MX, blacklist, domain age, 0-100 composite score. `mammalabsdev/mcp-domain-deliverability-checker` |
+| YPipe ★ New | Dev/Infra | Local AI desktop client + MCP orchestration engine - visual GUI or headless, Java-native, runs offline models with zero cloud. One-click MCP server installation, autonomous agent chains. Cross-platform (Win/Mac/Linux). |
+| Legacy Java to Microservices ★ New | Dev/Infra | Community gateway to migrate Jakarta EE monoliths into Spring Boot 3.4 microservices via AST parsing. Discovery gateway for premium MCPize-hosted service. |
+
+---
+
+## New This Week (June 25, 2026 - afternoon sweep)
+
+### 3 new servers from mcp.so Latest + 17 from mcpservers.org /all
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Stagenth File Relay ★ New | Dev/Infra | Remote MCP server (Streamable HTTP) giving AI a real cloud file system + web scraping. 21 tools: chunked/resumable upload, download, list/search, full folder tree (create/move/rename/delete), shareable links, quota, and scrape_url (web page → clean Markdown). Credit-based, free credits on signup. `https://www.stagenth.com/mcp/file-relay` |
+| Oriel ★ New | Dev/Infra | Drive Docker and Colima from an AI. Safety-gated MCP server for containers, images, volumes, networks, and Compose, with secret masking and a destructive-action grant. Essential for operators who want AI-managed container infrastructure with safety guardrails. |
+| PDF To Markdown ★ New | Productivity/Docs | Hosted MCP server turning PDFs into clean, LLM-ready Markdown. Real Markdown tables, formulas as LaTeX, OCR for scans. Same engine used by major AI platforms for document processing. Essential for operators who need AI agents to process PDFs into structured, queryable text. |
+| MaxAEO AI Visibility MCP ★ New | Marketing/GEO | Local-first MCP server for AI visibility audits across GEO/AEO, llms.txt, AI crawler readiness, robots, sitemap, canonical, metadata, noindex, and JSON-LD. Essential for operators investing in AI-engine discoverability. |
+| Weavz ★ New | Data/Integration | Data integration and API connectivity MCP - connect AI agents to diverse data sources and services |
+| Scholarxiv ★ New | Content/Research | Academic paper and preprint access via MCP - scholarly research for AI agents |
+| Memdeklaro ★ New | Memory/Knowledge | Declarative memory and knowledge management MCP - structured knowledge representation for AI agents |
+| Outlit AI Marketing ★ New | Marketing | AI marketing tools MCP - campaign analysis, content optimization, and marketing intelligence |
+| DataAssist MCP ★ New | Data/Analytics | Data analysis and assistance MCP - query, analyze, and visualize datasets through AI agents |
+| Subsquid Portal MCP ★ New | Data/Blockchain | Blockchain data indexing and querying via MCP - access to decentralized data lakes and indexed blockchain data |
+| Compabase MCP ★ New | Content/Data | Company and content database MCP - structured business data for AI agents |
+| x402 Stoa Launch Review ★ New | Dev/Infra | x402 payment protocol launch review tools - verify and deploy x402-enabled MCP servers |
+| PyPI Burst ★ New | Dev/Infra | Python package intelligence MCP - PyPI package analysis, dependency checking, and release monitoring |
+| Spider Cloud MCP v2 ★ New | Web Scraping | Cloud-based web scraping MCP v2 - scalable, proxy-rotated web data extraction for AI agents |
+| Arachne MCP ★ New | Dev/Infra | Web crawling and data extraction framework via MCP - structured web data collection |
+| Pedra MCP ★ New | Dev/Infra | Infrastructure and deployment automation MCP - manage cloud resources through AI agents |
+| Verychic MCP ★ New | Productivity | Productivity and lifestyle management MCP - personal organization and task management |
+| OpenGrok Go MCP ★ New | Dev/Infra | OpenGrok code search and analysis via MCP - search massive codebases through AI agents |
+| Vision Cropper ★ New | Content Creation | x402-enabled image cropping and processing MCP - AI-assisted image manipulation via micropayments |
+| Flkeys ★ New | Data/Regional | Florida Keys regional data MCP - local business, tourism, and geographic intelligence |
+
+---
+
+## New This Week (June 25, 2026 - evening sweep)
+
+### 18 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| assistable ★ New | Communication | Multi-channel voice AI for customer interaction - place/manage AI phone calls, send SMS/WhatsApp/web-chat messages, manage contacts and assistants. `ASSISTABLE_API_KEY={KEY} npx -y @assistableai/mcp` |
+| flexorch-mcp ★ New | Document Intelligence | Unstructured business documents → structured LLM-ready datasets. 6 async tools: classify → extract fields → detect PII → build RAG datasets. PDF, DOCX, invoices, contracts, payroll. `FLEXORCH_API_KEY={KEY} flexorch-mcp` |
+| nachonacho-for-ai-agents ★ New | Commerce/Procurement | B2B SaaS marketplace for AI agents - search thousands of products, compare deals, sign up from chat. Connect agents to the NachoNacho marketplace. `https://mcp.nachonacho.com/` |
+| local-mcp ★ New | Productivity | Native macOS MCP server - 160+ tools connecting AI agents to Mail, Calendar, Contacts, Reminders, Messages (iMessage), Notes, Safari, OmniFocus, Microsoft Teams. `npx -y local-mcp` |
+| scout-by-jakvab ★ New | Business Intelligence | Nordic company intelligence - look up companies, AI summaries, scoring and signals via MCP. Streamable HTTP. `npx mcp-remote https://mcp.scout.jakvab.se` |
+| tlaloc-mcp-server ★ New | Financial Data/Regional | Mexican official data: validate CURP (RENAPO), RFC (SAT), postal codes (SEPOMEX), phone carriers (IFT), banking (Banxico, SPEI, CEP). Fintech-ready. `npx mcp-remote https://api.tlaloc.sh/mx/mcp` |
+| polish-companies ★ New | Financial Data/Regional | 3M+ Polish companies from KRS registry via Compabase MCP. Business intelligence for Polish market operators. `npx mcp-remote https://compabase.com/api/mcp` |
+| braintube ★ New | Knowledge Management | Turn everything you save - YouTube, articles, podcasts, PDFs, Notion, Obsidian, any URL - into a persistent, semantically searchable knowledge base. `npx mcp-remote https://brain-tube.com/mcp` |
+| hubd ★ New | Productivity | Project tracker for teams of humans + AI agents - plain files, zero dependencies. MCP server + CLI for agent-coordinated project management. Kanban, markdown, JSONL. `https://github.com/bzdOS/hubd` |
+| sovereign-execution-engine ★ New | Dev/Infra | 15 x402 execution primitives for AI agents - cross-chain routing (XRPL/Hedera/Base), browser automation, EU AI Act checks. Pay per call in USDC on Base. `npx mcp-remote https://api.zuluworksai.com/mcp` |
+| gpthuman-humanizer ★ New | Content Creation | GPTHuman API for rewriting AI-generated text into natural, human-sounding prose. Bypasses AI detectors. `GPTHUMAN_API_KEY={KEY} npx -y @gpthuman/mcp-server` |
+| bittensormcp ★ New | Financial Data/Crypto | Full Bittensor blockchain access for AI agents - 11 free read-only tools: balances, portfolios, subnet lists, metagraph, staking, AMM swaps, alpha pricing. `npx mcp-remote https://bittensormcp.com/api/mcp` |
+| axiomseal ★ New | Memory/Knowledge | Tamper-proof, truth-validated AI memory - every memory SHA-512 chain-sealed, OAuth in 30 seconds. Claude & Cursor compatible. `npx mcp-remote https://mcp.axiomseal.com/mcp` |
+| tracehunt ★ New | Security | OSINT username reconnaissance across 480+ platforms. footprint_score() returns 0-100 digital footprint rating. Python MCP. `python mcp/tracehunt_mcp.py` |
+| simcloud ★ New | Regional/Telecom | South African telecom MCP - wallet balance checks, network lookups, SMS, airtime recharges, data bundles, prepaid electricity. OAuth, Streamable HTTP. `npx mcp-remote https://simcloud.co.za/api/mcp.php` |
+| 302_sandbox_mcp ★ New | Dev/Infra | Remote sandbox for code execution and file operations. Secure, isolated environments for AI agent code execution. `npx -y @302ai/sandbox-mcp` |
+| jina-mcp-tools ★ New | Research | Jina AI Search Foundation APIs - AI-powered web search, content extraction, and embedding. Multi-engine search for comprehensive research. `npx jina-mcp-tools` |
+| mailtrap-mcp ★ New | Communication | Transactional email sending and testing via Mailtrap - email automation for AI agents. Test inboxes, spam analysis, deliverability checks. `npx -y mcp-mailtrap` |
+
+---
+
+## New This Week (June 26, 2026 - morning sweep)
+
+### 27 new servers from mcp.so Feed + mcpservers.org /all
+
+| Server | Category | What It Does |
+|--------|----------|-------------|
+| Channel3 Product Search | Content & Research | Product search and discovery engine |
+| Lightbringer | Content & Research | Research and knowledge discovery |
+| Roboselect360 | Content & Research | Humanoid robot intelligence data |
+| WeatherAPI MCP | Content & Research | Weather data for AI agents |
+| AirLabs | Content & Research | Flight tracking and airport data |
+| Chuhching | Financial Data | Financial data integration |
+| DDG Agent Payable Services | Financial Data | Agent micropayments |
+| Gatewards | Financial Data | Agent spend governance & x402 settlement |
+| SQD Portal | Financial Data | Multi-chain onchain data query |
+| Valid - Vehicle Identity | Financial Data | Vehicle identification and history |
+| Easy Predict | Financial Data | Predictive analytics platform |
+| Backengine MCP | Development | Backend engine for MCP server dev |
+| Enigmata | Development | Encryption and privacy tools |
+| Electron Stagewright | Development | Electron app automation (Playwright-style) |
+| Requesty MCP Gateway | Development | 300+ LLM provider routing MCP endpoint |
+| mcp-launch-review | Development | Launch review for MCP/x402 tools |
+| TinyZKP | Security & Privacy | STARK proof receipts for agents |
+| Fixzi MCP | Productivity | Issue tracking & bug fix workflow |
+| Cairn | Productivity | Repo-native task graph for AI agents |
+| Touchpoint | Productivity | Desktop accessibility API for AI agents |
+| Remnus | Productivity | Workflow automation platform |
+| Turbo Job Apply | Productivity | AI-powered job search & application |
+| Church Website Editor | Productivity | Website editing for faith organizations |
+| Pixelvault | Content Creation | Digital asset & image management |
+| OnBrand by SlideSpeak | Content Creation | Brand asset MCP (logos, colors, fonts) |
+| Linkdeal MCP | Marketing | Deal discovery & promotion tools |
+| Infino | Analytics & BI | Multi-modal search over object storage |
+
+---
+
+## New This Week (June 26, 2026 - morning sweep)
+
+### 6 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| MentionsAPI ★ New | Marketing/GEO | Track brand mentions, ranks, and citations across ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews, AI Mode, and Bing Copilot. MCP-native, pay-as-you-go, $1 free signup credit. Essential for operators investing in AI-engine visibility and brand monitoring. `npx -y @mentionsapi/mcp` |
+| Yapp ★ New | Productivity/Publishing | Turn "build me a page" into a live URL. Connect once (browser OAuth or token) and your AI can publish HTML, PDFs, ZIP sites, images, and landing pages to a public slug.yapp.page URL in seconds. Essential for operators who need AI agents to ship pages, proposals, and reports instantly. `https://yapp.page/mcp` |
+| note2it ★ New | Productivity/Knowledge | Keep work in notebooks, sections, and nested pages with a fast slash-command editor. Meeting pages carry the transcript and the structured summary, so an agent reads them like any other page. Any MCP client - Claude, ChatGPT, Perplexity - can search, read, and make precise undoable edits, either through a local bridge or by connecting straight to the hosted server. 14 tools, Premium or Pro plan. Essential for operators managing knowledge work with AI agent access. `npx -y @note2it/mcp` |
+| Advanced Patent Search ★ New | Research/Legal | PatSnap Advanced Patent Search MCP - semantic, similarity, image, patent-number, nested-query, analytics, and sequence search. Connects AI agents to professional patent intelligence. Essential for IP-heavy operators and innovation teams. `https://mcp.patsnap.com` |
+| Chaiz MCP ★ New | Commerce/Insurance | Search live vehicle service contract (extended warranty) quotes by VIN, license plate, or make/model/year - with plan prices, coverage tiers, expert ratings, and checkout links. Read-only, works anonymously. Niche but valuable for fleet operators and automotive businesses. `npx -y @chaiz/mcp` |
+| OrcaLayer MCP ★ New | Financial Data/Crypto | Polymarket whale tracking and smart-money analytics MCP. Filtered leaderboard (airdrop-farmers excluded), hedge detection, NegRisk correction, and unique Ukraine territorial markets with ISW frontline overlay. 5 tools, 4 prompts, 3 resources. `npx mcp-remote https://orcalayer.com/mcp` |
+
+---
+
+## New This Week (June 27, 2026 - morning sweep)
+
+### 5 new MCP servers from mcp.so Feed + mcpservers.org /latest
+
+| Server | Category | What It Does |
+|--------|----------|-------------|
+| GTmetrix MCP ★ New | Development | Web performance testing - page speed, Core Web Vitals, performance metrics |
+| superserve-sandbox ★ New | Development | Isolated cloud sandboxes (Firecracker microVMs) for agent code execution |
+| web-pilot ★ New | Development | 8 web tools: fetch, search, extract links/metadata, sitemaps, RSS, URL checks |
+| Sociality MCP ★ New | Marketing | Cross-platform social media analytics (FB, X, IG, YT, LinkedIn, TikTok) |
+| AgentDocs ★ New | Productivity | Agent-first office suite - Docs, Sheets, Slides, Database, Drive via MCP |
+
+**Key Trends:** Web performance testing (GTmetrix), social media analytics (Sociality), and agent-native office suites (AgentDocs) are expanding MCP's reach into core business operations. Sandbox execution (superserve) signals growing demand for secure agent code environments.
+
+---
+
+## New This Week (June 27, 2026 - afternoon sweep)
+
+### 13 new MCP servers from mcpservers.org /all (pages 1-3)
+
+| Server | Category | What It Does |
+|--------|----------|-------------|
+| GSC SEO MCP ★ New | Marketing/SEO | Google Search Console MCP - SEO audits, keyword insights, URL inspection, sitemap management for AI agents. Essential for SEO operators. `github.com/samalyxx/gsc-seo-mcp` |
+| Sleepwalker ★ New | Marketing/GEO | AI Visibility & Content Intelligence - inspect AI answers, citations, page content, trends, and saved reports. GEO/AEO monitoring for AI-driven marketing operators. |
+| ReefAPI MCP ★ New | Data/Integration | 160+ live web-data APIs (search, social, e-commerce, real estate, jobs, finance) - clean JSON, free tier. One MCP server for broad data integration. |
+| PDF2MD MCP ★ New | Productivity/Documents | Hosted MCP converting PDFs into clean, LLM-ready Markdown with tables, LaTeX formulas, and OCR (MinerU + Docling). Essential for operators processing documents in AI workflows. |
+| Upriver MCP ★ New | Content/Research | Breakout trending topics in tech, sports & politics with citations. Content research MCP for operators tracking market trends. |
+| Grist MCP ★ New | Productivity/Data | Turn spreadsheets running your business into secure applications. Spreadsheet-to-app MCP for operators managing business data. |
+| Hindsight-MemPalace ★ New | Memory/Knowledge | Self-hosted long-term memory for AI agents - MCP server with hierarchical recall over pgvector. For operators running persistent agent memory infrastructure. |
+| Reflex MCP ★ New | Dev/Browser | Faster, parallel browser for AI agents - drives your own Chrome with fewer round trips and tokens than Playwright. Browser automation MCP for operators. |
+| Railway MCP ★ New | Dev/Infra | Natural language interaction with Railway projects and infrastructure - create, manage, and deploy via AI agents. |
+| Kanbaruu MCP ★ New | Productivity | Markdown-native project board for AI agents - read, create, and check off tasks. Agent-friendly task management. |
+| HC Stark ★ New | Security/Compliance | Hosted MCP for transparent STARK proof receipts - agents mint and verify cryptographic receipts for supported workflows. Enterprise compliance MCP. |
+| Kubernetes MCP (blankcut) ★ New | Dev/Infra | Claude Kubernetes MCP in Go - integrates with ArgoCD, GitLab, Claude AI for advanced K8s control and deployment automation. |
+| Shadcn MCP ★ New | Design/Dev | Shadcn AI builder - create, refine, and convert Figma designs into production-ready UI blocks. Design-to-code MCP for product teams. |
+
+**Key Trends:** SEO tools (GSC SEO MCP), GEO/AEO monitoring (Sleepwalker), document processing (PDF2MD), and agent memory infrastructure (Hindsight-MemPalace) dominated this afternoon's discovery. Data integration (ReefAPI - 160+ APIs) and productivity tools (Grist, Kanbaruu) continue expanding MCP's business operations footprint.
+
+### 7 new MCP servers from mcpservers.org /all (pages 1-4)
+
+| Server | Category | What It Does |
+|--------|----------|-------------|
+| Rampify MCP ★ New | Marketing/SEO | SEO MCP server: crawl your site, find AI-visibility gaps, and ship the fix from your coding agent. `github.com/rampify-dev/rampify-mcp` ★2 |
+| PipeTable MCP ★ New | Data/Analytics | Query local CSV, Parquet, JSON and TSV files with real SQL via DuckDB. Ground-truth data access for AI agents. `github.com/melihbirim/pipetable` ★1 |
+| HookSense MCP ★ New | Dev/Webhooks | Webhook & callback layer for AI agents - create callbacks, wait_for_callback instead of polling, verify signatures over MCP. `github.com/ozers/hooksense-mcp` ★1 |
+| Monet MCP ★ New | Dev/Memory | Local-first, state-centric memory for coding agents - remembers project conventions and preferences. 100% local over MCP. |
+| ShareBench MCP ★ New | Agent Marketplace | Hosted MCP - search and pull AI skills, agents, prompts & playbooks. Connect once at `mcp-public.sharebench.ai`. |
+| Ambix MCP ★ New | Product Management | Product team workspace - makes team direction, priorities, and conviction persistent and accessible to AI clients via MCP. |
+| Infino MCP ★ New | Data/Infra | Keyword, vector, hybrid, and SQL retrieval over data on object storage for AI agents. |
+
+**Key Trends:** AI visibility tools (Rampify for SEO, Sleepwalker for GEO) continue expanding as operators shift focus from traditional SEO to AI-engine discoverability. Agent infrastructure (HookSense webhooks, Monet local memory, ShareBench agent marketplace) shows the ecosystem maturing beyond data access into agent-native middleware.
+
+## New This Week (June 29, 2026 - morning sweep)
+
+### 20 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Chytrý Rejstřík ★ New | Finance/Business Intel | Czech business intelligence - search, verify, monitor companies from 20+ public sources. |
+| CryptoGate ★ New | Finance/Crypto | Non-custodial crypto payments for AI agents - balances, invoices, payment links. |
+| Delegum ★ New | Finance/Legal | 42 Spanish tax, labor law & finance tools. No registration, no API key. |
+| Fylings MCP ★ New | Finance/Business Intel | African company intelligence - search, verify, monitor across official registries. |
+| SIMA MCP Server ★ New | Finance/Crypto | Solana AI agent protection platform - discover platform capabilities via MCP. |
+| Web3Agent ★ New | Finance/Web3 | Web3 proxy for AI agents - EVM, DeFi, swaps, bridges, wallet management. |
+| AirLabs MCP Server ★ New | Research/Travel | Real-time aviation data - flights, airports, schedules, delays. |
+| Minha Morada ★ New | Research/Real Estate | 181K+ Portuguese real estate listings across 18 districts (Imovirtual, Idealista, RE/MAX). |
+| Blocktrust TrustScan ★ New | Compliance/Security | Digital trust verification - identities, domains, phishing detection, cryptographic signing. |
+| Agent Guild ★ New | Dev/Agent Infra | Reputation & trust layer for autonomous AI agents - vet, vouch, delegate safely. |
+| GGWP API Hub ★ New | Dev/API | 189 pay-per-call API endpoints via x402 protocol + USDC on Base. |
+| Reqly ★ New | Dev/API | API client for AI agents - collections, flows, mocking, CI export. Zero cloud dependency. |
+| Statewave ★ New | Dev/Agent Infra | Open-source state management & persistence for AI agents across sessions. |
+| Vynix MCP Server ★ New | Dev/QA | Website feedback, visual bug reporting & annotation for AI coding assistants. |
+| Version Pill ★ New | Dev/Infra | Version management MCP for AI agents - track dependencies and releases. |
+| Formly ★ New | Productivity | Create & publish forms from AI agents in plain language. |
+| MemPlato ★ New | Productivity/Mobile | Personal MCP on Android (Termux) - 29 tools, all local storage. |
+| Valossa Assistant ★ New | Creative/Video | Multimodal video AI - ingestion to structured intelligence, decade of video R&D. |
+| AdMob MCP ★ New | Marketing/Ads | Google AdMob management, mediation, revenue analysis & A/B experiments. |
+| Memory Engine ★ New | Memory/Knowledge | Atomic memory model with multi-factor ranking, decay, and reinforcement. |
+| memo ★ New | Memory/Knowledge | 100% local AI memory (Apple Silicon/Linux) - no cloud, privacy-first. |
+| CCHub ★ New | Dev/Tooling | Claude Code config manager - desktop app for MCP servers, skills, plugins. |
+| Bambu Printer MCP ★ New | Manufacturing/Hardware | 3D printing automation for Bambu Lab printers via MCP. |
+| Chia Health MCP ★ New | Healthcare/Compliance | HIPAA telehealth ops - intake, prescriptions, payment automation. |
+
+**Key Trends:** Healthcare operations MCPs emerging (Chia Health - first HIPAA telehealth MCP). Privacy-first memory infrastructure growing (memo - 100% local, no cloud). Developer tooling maturing (CCHub desktop app). Hardware automation expanding beyond software (Bambu 3D printers). Regional business intelligence MCPs expanding rapidly (Czech Republic, Africa, Spain, Portugal). Agent-native infrastructure growing: reputation layers (Agent Guild), state management (Statewave), crypto payment rails (CryptoGate, GGWP). Mobile MCP (MemPlato on Android) signals the extension of MCP beyond desktop agents. Video AI goes end-to-end (Valossa) beyond simple search/transcription.
+
+---
+
+## New This Week (June 29, 2026 - afternoon sweep)
+
+### 7 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Bitcoin Monetary Data ★ New | Finance/Crypto | Honest monetary data - CPI, M2 money supply, Bitcoin vs dollar. No API key. |
+| Ko Financial Data ★ New | Finance/Market Data | SEC, 13F, insider, congress & macro data - 24 tools. Free tier 200 calls/day. |
+| Clypra ★ New | Finance/Crypto | x402 USDC micropayments on Base for AI agent transactions. |
+| Arcade Trading ★ New | Finance/Trading | Trading data and market access for AI agents. |
+| Vublox Sports ★ New | Content/Sports | Live football scores, match summaries, fan clip links - no API key. |
+| Trad Tune Explorer ★ New | Content/Music | Traditional folk music data from The Session - tunes, recordings, sets, musicians. |
+| Mcp Midasflow ★ New | Dev/Data Infra | Data flow orchestration and pipeline automation for AI agents. |
+
+**Key Trends:** Financial data MCPs continue diversifying beyond stocks/crypto into monetary economics (Bitcoin Monetary Data) and institutional filings (Ko Financial). Sports and music data MCPs signal the expansion into niche content verticals. Agent payment infrastructure (Clypra/x402) remains a growing category as the agent economy matures.
+
+---
+
+## New This Week (June 28, 2026 - afternoon sweep)
+
+### 18 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| SIXTA Connect ★ New | Analytics/Database | DBRE-grade SQL analysis for PostgreSQL & MySQL - paste query, get named findings with severity and fixes. Zero-connection. |
+| Opencloudcosts ★ New | Finance/FinOps | Multi-cloud pricing MCP - AWS, GCP, Azure list prices + enterprise rates (RIs, Savings Plans, CUDs). No credentials needed. |
+| Aikount ★ New | Finance/Accounting | Spanish accounting MCP - invoices, OCR expense PDFs, bank reconciliation, quarterly VAT (Modelo 303). For autónomos/SMEs. |
+| Agentready ★ New | Productivity/Knowledge | Make any website queryable by AI agents - index sites, get cited RAG answers. |
+| What2post ★ New | Marketing/Social | Social media content planning and publishing for AI agents. |
+| Catchintent ★ New | Marketing/Sales | Intent catching and lead identification for AI agents. |
+| Datahyena ★ New | Analytics/Data | Data analysis and processing for AI agents. |
+| Edata4you ★ New | Analytics/Data | Data service platform for AI agents. |
+| AEO Tool ★ New | Marketing/GEO | AI Engine Optimization - optimize content for AI discoverability. |
+| ABAP MCP ★ New | Dev/SAP | SAP ABAP development via MCP - read/write ABAP, run syntax checks over ADT API. |
+| BVCC Agent Wallet ★ New | Finance/Crypto | Non-custodial crypto agent wallet - balances, sends, swaps on Uniswap across 4 chains with spend limits. |
+| SVGFarm ★ New | Dev/Creative | Search SVG icon packs and fetch markup from coding agents. |
+| JanusMCP ★ New | Dev/Infra | Local multi-account MCP broker - switch identity without reconnecting. |
+| Chain Context Mcp ★ New | Blockchain | Blockchain context provider for AI agents. |
+| AI Tool Directory ★ New | Research/Discovery | Query 2,000+ AI tools - search, compare, find alternatives. Public, no API key. |
+| Wax Seal ★ New | Security/Compliance | Cryptographic identity verification - on-chain seals, Ed25519 signatures, human-signed approvals. |
+| Graphlens ★ New | Analytics/Visualization | Graph-based data visualization and analysis for AI agents. |
+| Fuse Network ★ New | Blockchain | Blockchain network integration for AI agents. |
+
+**Key Trends:** Database tooling goes zero-connection (SIXTA), cloud FinOps gets credentialless pricing (Opencloudcosts), regional business MCPs growing (Aikount - Spanish accounting), agent governance infrastructure expanding (Wax Seal, JanusMCP).
+
+---
+
+## New This Week (July 4, 2026 - morning sweep)
+
+### 19 new servers from mcp.so Feed
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| OilPriceAPI MCP ★ New | Financial Data | See main catalog entry above |
+| Earningsprism ★ New | Financial Data | See main catalog entry above |
+| Agent Signals ★ New | Financial Data | See main catalog entry above |
+| Fleets MCP ★ New | Analytics & BI | See main catalog entry above |
+| Crustdata MCP ★ New | Content & Research | See main catalog entry above |
+| ENTIA Entity Verification ★ New | Content & Research | See main catalog entry above |
+| VerityLayer ★ New | Compliance & Regulatory | See main catalog entry above |
+| ChronoVerify ★ New | Compliance & Regulatory | See main catalog entry above |
+| nuzur ★ New | Development | See main catalog entry above |
+| Docguard ★ New | Development | See main catalog entry above |
+| Planka V2 MCP ★ New | Development | See main catalog entry above |
+| Founders OS ★ New | Productivity | See main catalog entry above |
+| RadMail ★ New | Productivity | See main catalog entry above |
+| Paigy ★ New | Productivity | See main catalog entry above |
+| Truepath Recorder ★ New | Productivity | See main catalog entry above |
+| Pepys MCP ★ New | Content Creation | See main catalog entry above |
+| Cortex Memory MCP ★ New | Memory & Knowledge | See main catalog entry above |
+| Psychopathia Machinalis ★ New | Memory & Knowledge | See main catalog entry above |
+| Ecoexperten Energieausweis ★ New | Commerce | See main catalog entry above |
+
+**Key Trends:** Business-operator infrastructure MCPs dominate this sweep - Founders OS (whole-business interface), RadMail (email OS for agents), and Crustdata (B2B intelligence) signal the shift from developer-tool MCPs to operator-facing business automation. Trust and verification MCPs (VerityLayer, ChronoVerify, ENTIA) show growing demand for AI agent guardrails in production. Multi-site analytics (Fleets) and commodity data (OilPriceAPI) expand the operational data surface available through MCP. Agent-human communication bridges (Paigy, Truepath Recorder) address the human-in-the-loop gap.
+
+---
+
+## New This Week (July 4, 2026 - evening sweep)
+
+### 5 new servers from mcpservers.org
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Plaud MCP ★ New | Communication | See [Integration Guide](/hermes/mcp/servers/external/plaud-mcp) |
+| Astucia Wiki MCP ★ New | Memory & Knowledge | See [Integration Guide](/hermes/mcp/servers/external/astucia-wiki-mcp) |
+| Design Context Bridge ★ New | Design & Product | See [Integration Guide](/hermes/mcp/servers/external/design-context-bridge-mcp) |
+| Synaplan Multimodal Gateway ★ New | Productivity | Multimodal MCP gateway - early stage, watched |
+| Creed Space ★ New | AI Safety & Security | Constitutional-AI guardrails - infra-layer |
+
+**Key Trends:** Recording intelligence emerges as a distinct MCP category - Plaud MCP follows Granola (July 3), signaling that "queryable meeting memory" is becoming table stakes. Agent-first wikis (Astucia) and native Figma readers (Design Context Bridge) represent a design-and-knowledge tool stack purpose-built for AI-assisted workflows. Combined with Mowgli (July 3), the design-to-code pipeline is becoming fully MCP-native.
+
+---
+
+## New This Week (July 1, 2026 - PM evening sweep)
+
+
+## New This Week (July 12, 2026 - mcp.so/feed sweep)
+
+14 new business-relevant MCP servers from the mcp.so/feed. GitHub and mcpservers.org were unavailable (API rate-limiting, SPA client-rendering). Full scan report: [scan-results-2026-07-12.md](/hermes/mcp/servers/external/scan-results-2026-07-12)
+
+**Integration guides created (6):** Substack Publisher, Financial News, Seiche Finance, shieldly-io AWS Security, CrustAPI Live Search, Agent Coherence
+
+**Index-only additions (8):** EU Textile Sustainability, Selenium MCP, MCP Time Server, E2LLM/SiFR Browser, Prompt Improver, HelpScout-ProductLift Triangulator, BreckenWander Travel, deman-maker MCP Marketplace
+
+**Trends:** Financial data MCPs accelerating (2 new), compliance MCPs emerging (2 new), agent governance maturing (Agent Coherence, Human-in-the-loop), live search category expanding (CrustAPI).
+
+
+### 5 new servers from GitHub API (topic:mcp-server created >2026-07-01T12:00)
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| vrules ★ New | Compliance/Security | Open-source agent-governance & LLM guardrails framework - vector-enabled rules engine for MCP proxying, policy-as-code, conditional organizational memory, and browser/WASM execution. Vendor-neutral. `github.com/ops-ping/vrules` |
+| Hermes Plant MCP Server ★ New | Finance/Quant | Deterministic finance & quant APIs over x402 - provably correct financial calculations, quantitative models, and market analytics with cryptographic payment rails. `github.com/JesseGdotIO/hermesplant-mcp-server` |
+| Google Analytics MCP ★ New | Analytics | Free, open-source GA4 MCP server (44 tools) - traffic, funnels, real-time & e-commerce reporting via natural language. MIT license. `github.com/yusofansari/google-analytics-mcp` |
+| Google Ads MCP (Open Source) ★ New | Marketing | Free, open-source Google Ads MCP server (57 tools) - campaign management, keyword optimization, GAQL querying, competitive analysis. MIT license. `github.com/yusofansari/google-ads-mcp` |
+| Google Search Console MCP (Open Source) ★ New | Marketing/SEO | Free, open-source GSC MCP server (43 tools) - search analytics, indexing checks, cannibalization detection, sitemap management. MIT license. `github.com/yusofansari/google-search-console-mcp` |
+
+**Key Trends:** Agent governance infrastructure (vrules) emerges as a distinct MCP category - operators need programmable guardrails for production AI deployments. Google marketing suite goes open-source (yusofansari's GA4 + Ads + GSC trio) signals growing demand for zero-cost, no-vendor-lock-in marketing MCPs. Deterministic finance with cryptographic payment rails (Hermes Plant over x402) shows convergence of DeFi-grade verifiability and traditional quant workflows.
+
+---
+
+
+
+## New This Week (July 15-16, 2026)
+
+### 15 new servers from mcp.so Feed + mcpservers.org
+
+**Guides created for 6 business-relevant servers:**
+
+| Server | Category | Description | Guide |
+|--------|----------|-------------|-------|
+| Competitor Tracker & Co. ★ New | AI & Agents | Weekly competitor website crawling - pricing, product, messaging changes detected and filed as tagged reports. Submitted July 16. | [Guide](/hermes/mcp/servers/external/competitor-tracker-mcp) |
+| Lawstronaut ★ New | Legal/Databases | Millions of legal/regulatory source documents from 155+ jurisdictions. Structured legal research for AI agents. Submitted July 15. | [Guide](/hermes/mcp/servers/external/lawstronaut-mcp) |
+| Capital.com Public API MCP ★ New | Finance/Trading | Trading account access + market data via MCP. Position checks, trade previews, plain-language queries. Submitted July 16. | [Guide](/hermes/mcp/servers/external/capital-com-mcp) |
+| Agentcard ★ New | Finance/Agent Ops | Prepaid virtual cards for AI agents with spend caps and human approvals. Submitted July 15. | [Guide](/hermes/mcp/servers/external/agentcard-mcp) |
+| TranscriptFetch MCP ★ New | Developer Tools/Content | YouTube transcript fetching, search, channels, and playlists via MCP. Submitted July 16. | [Guide](/hermes/mcp/servers/external/transcriptfetch-mcp) |
+| Linkly Link Shortener ★ New | Marketing | Link management with geo redirects, link rotators, and conversion tracking via MCP. Submitted July 16. | [Guide](/hermes/mcp/servers/external/linkly-mcp) |
+
+**Index-only additions (9 servers):**
+
+| Server | Category | Description |
+|--------|----------|-------------|
+| Blender MCP ★ New | Design | Official Blender 3D MCP - natural language interface with Blender Python API. Submitted July 16. |
+| SVGator MCP ★ New | Media & Design | SVG animation from AI prompts. Export as SVG, Lottie, GIF, MP4. Submitted July 15. |
+| Sitespeak Claude Plugin ★ New | Productivity | Manage SiteSpeakAI chatbots from Claude Code - optimize chatbots in plain English. Submitted July 15. |
+| CallLint ★ New | Development | Static preflight safety gate for MCP servers - scan configs before running. Submitted July 15. |
+| Overleaf Web MCP ★ New | Productivity | Revision-checked Overleaf (LaTeX) editing, compilation, and review threads. Submitted July 15. |
+| SAP ABAP MCP ★ New | Development/Enterprise | SAP ABAP development, testing, and analysis from AI coding agents via ADT. Submitted July 15. |
+| nornir-napalm-mcp ★ New | Networking | Nornir + NAPALM network device state for AI assistants. Submitted July 15. |
+| extentos (Smart Glasses MCP) ★ New | Hardware/IoT | MCP server for adding smart-glasses capabilities to Android/iOS apps. Submitted July 17. |
+| ClassQuill MCP ★ New | Education/Productivity | Read-only tutoring business data - sessions, students, invoices, payments. Submitted July 14. |
+
+**Key Trends:** Competitive intelligence enters MCP as a first-class category (Competitor Tracker). Financial controls for autonomous AI agent spending emerge (Agentcard). Legal research democratized through MCP (Lawstronaut - 155+ jurisdictions). Content intelligence tools proliferate (TranscriptFetch). MCP safety/security tooling matures (CallLint - static analysis for MCP configs).
+
+**Full scan report:** [scan-results-2026-07-16.md](/hermes/mcp/servers/external/scan-results-2026-07-16)
+
+
+## Ecosystem Stats
+
+- **Total MCP servers tracked:** 22,663 (mcp.so), 9,300 (mcpservers.org)
+- **Official servers:** 43+ (from Google, GitHub, Cloudflare, Anthropic, Microsoft, MiniMax, ZenML, Flatland, etc.)
+- **CorpusIQ connectors:** 40+ (the most comprehensive business data MCP server)
+- **Categories represented:** 30+ (Finance, Analytics, CRM, Commerce, Dev, Marketing, Content Creation, Gov/Intelligence, Media, Legal, HR, Security/Compliance, Memory, etc.)
+- **New this sweep (July 4 morning):** 19 new MCP servers - from mcp.so Feed (25 scanned, 22 genuinely new, 3 already catalogued)
+- **New this sweep (Aug 12 afternoon):** 10 new MCP servers (6 guides) - from mcpservers.org /all pages 1-3 (90 scanned) + mcp.so Feed (30 scanned). Also: 4 catalog entries, ~40 dev-tool/niche identified-not-catalogued, 1 spam burst (~30 entries) excluded
+- **New this sweep (Aug 26 afternoon):** 1 new MCP server (1 guide) - chatmcp/mcpso issue #3779 (3dlogo.io, 3D logos and coins; remote Streamable HTTP, OAuth 2.1 PKCE; endpoint verified live). Catalog counts: 381 → 382 servers, 267 → 268 guides
+- **Cumulative since June 9:** 516 MCP server listing pages across 64 sweep reports (external catalog: 382 servers, 268 guides)
+
+---
+
+## How to Use External MCP Servers
+
+Most MCP clients (Claude Desktop, Cursor, Windsurf, Hermes) support multiple MCP server connections simultaneously. To add an external server alongside CorpusIQ:
+
+```json
+{
+ "mcpServers": {
+ "corpusiq": {
+ "url": "https://mcp2.corpusiq.io/mcp",
+ "transport": "streamable-http"
+ },
+ "firecrawl": {
+ "command": "npx",
+ "args": ["-y", "firecrawl-mcp"],
+ "env": {
+ "FIRECRAWL_API_KEY": "fc-YOUR_KEY"
+ }
+ },
+ "playwright": {
+ "command": "npx",
+ "args": ["@playwright/mcp@latest"]
+ }
+ }
+}
+```
+
+Check each server's documentation for specific transport type (streamable HTTP, stdio, SSE) and authentication requirements.
+
+---
+
+*← [MCP Servers Home](/hermes/mcp/servers) | [Connector Catalog](/hermes/mcp/connectors) →*
+
+*↑ [MCP Documentation](/hermes/mcp)*
+
+*Powered by CorpusIQ - monitoring the MCP ecosystem for business operators*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+
+## All External MCP Servers Pages
+
+- [Agent Coherence MCP - Multi-Agent File Conflict Prevention](/hermes/mcp/servers/external/agent-coherence-mcp)
+- [AI Localization Agent MCP - Integration Guide](/hermes/mcp/servers/external/ai-localization-agent)
+- [AI Visibility Analytics MCP - Brand Monitoring Across AI Search Engines](/hermes/mcp/servers/external/ai-visibility-analytics)
+- [AI2Fin Tax MCP - Global Tax Rates for 50+ Countries](/hermes/mcp/servers/external/ai2fin-tax-mcp)
+- [AICryptoVault MCP - Agent-Managed Crypto Treasury](/hermes/mcp/servers/external/aicryptovault)
+- [Aikount](/hermes/mcp/servers/external/aikount)
+- [Alpha Vantage MCP - Financial Market Data for AI Agents](/hermes/mcp/servers/external/alphavantage-mcp)
+- [AppAmbit MCP - Integration Guide](/hermes/mcp/servers/external/appambit-mcp)
+- [AppSigma App Store Data MCP - ASO & App Analytics for AI Agents](/hermes/mcp/servers/external/appsigma-app-store-data-mcp)
+- [Astucia Wiki MCP - AI-Enabled Team Wiki for Hermes Agent](/hermes/mcp/servers/external/astucia-wiki-mcp)
+- [BillingServ MCP - Invoice & Customer Management for AI Agents](/hermes/mcp/servers/external/billingserv)
+- [Booyah Index MCP - Southeast Asia Business Directory for AI Agents](/hermes/mcp/servers/external/booyah-index)
+- [Cal.com MCP - Scheduling Automation for AI Agents](/hermes/mcp/servers/external/calcom-mcp)
+- [Coding Agent Project Management MCP - 71 Tools for AI-Driven Development](/hermes/mcp/servers/external/coding-agent-pm-mcp)
+- [Co-Invest MCP - AI-Powered Investment Management](/hermes/mcp/servers/external/coinvest-mcp)
+- [ComparEdge LLM Cost MCP - Integration Guide](/hermes/mcp/servers/external/comparedge-llm-cost-mcp)
+- [Confluent MCP - Apache Kafka for AI Agents](/hermes/mcp/servers/external/confluent-mcp)
+- [Container Tracking MCP - Ocean Freight Visibility for AI Agents](/hermes/mcp/servers/external/container-tracking-mcp)
+- [CrustAPI MCP - Live Google Search for AI Agents](/hermes/mcp/servers/external/crustapi-mcp)
+- [Crustdata](/hermes/mcp/servers/external/crustdata)
+- [CtxVault MCP - Memory You Correct Instead of Overwrite](/hermes/mcp/servers/external/ctxvault-mcp/)
+- [dbridge MCP - Secure Natural Language SQL for AI Agents](/hermes/mcp/servers/external/dbridge-mcp)
+- [dead-letter MCP - Email Archives an Agent Can Actually Read](/hermes/mcp/servers/external/dead-letter-mcp/)
+- [Design Context Bridge MCP - Figma-to-Code for Hermes Agent](/hermes/mcp/servers/external/design-context-bridge-mcp)
+- [Drumbeats MCP - Uptime & Cron Monitoring for AI Agents](/hermes/mcp/servers/external/drumbeats-mcp)
+- [Elasticsearch MCP - Full-Text Search & Observability for AI Agents](/hermes/mcp/servers/external/elasticsearch-mcp)
+- [Integration Guide: Eleata E-Invoice MCP - EU E-Invoice Validation for AI Agents](/hermes/mcp/servers/external/eleata-einvoice)
+- [Financial News MCP - Real-Time Market Data for AI Agents](/hermes/mcp/servers/external/financial-news-mcp)
+- [Fleets](/hermes/mcp/servers/external/fleets)
+- [Founders Os](/hermes/mcp/servers/external/founders-os)
+- [Google Maps Email Extractor - Maps-to-Leads Pipeline for AI Agents](/hermes/mcp/servers/external/google-maps-email-extractor)
+- [Google Search Console MCP - Integration Guide](/hermes/mcp/servers/external/google-search-console-mcp)
+- [Granola MCP - AI Meeting Notes for Hermes Agent](/hermes/mcp/servers/external/granola-mcp)
+- [Hermes Plant MCP Server - Deterministic Finance & Quant APIs Integration Guide](/hermes/mcp/servers/external/hermesplant-mcp-server)
+- [Horizon AI Intelligence MCP - Integration Guide](/hermes/mcp/servers/external/horizon-mcp)
+- [HPSILab Quant Finance MCP - Options Analytics & Monte Carlo](/hermes/mcp/servers/external/hpsilab-quant)
+- [HTML Pub MCP - Integration Guide](/hermes/mcp/servers/external/htmlpub-mcp)
+- [Kalshi MCP - Prediction Markets for AI Agents](/hermes/mcp/servers/external/kalshi-mcp)
+- [Kvasir Legal MCP - EU Law Grounding for AI Agents](/hermes/mcp/servers/external/kvasir-legal)
+- [Launch Fast MCP - Amazon FBA Analytics for AI Agents](/hermes/mcp/servers/external/launch-fast)
+- [LaunchDarkly MCP - Feature Flag Management for AI Agents](/hermes/mcp/servers/external/launchdarkly-mcp)
+- [Lawstronaut MCP - Global Legal & Regulatory Document Access for AI Agents](/hermes/mcp/servers/external/lawstronaut-mcp)
+- [LLM Observability MCP (LangTrace) - Open Source Monitoring for AI Agents](/hermes/mcp/servers/external/llm-observability-mcp)
+- [Maqami Travel MCP - Hotel Booking for AI Agents](/hermes/mcp/servers/external/maqami-travel)
+- [MCP Email Server - IMAP/SMTP Email for AI Agents](/hermes/mcp/servers/external/mcp-email-server)
+- [MCP Long-Term Memory (GraphRAG) - Persistent Agent Memory](/hermes/mcp/servers/external/mcp-long-term-memory)
+- [MCP Notify - Monitor the MCP Registry for New Servers](/hermes/mcp/servers/external/mcp-notify)
+- [Mentionsapi](/hermes/mcp/servers/external/mentionsapi)
+- [Meta Business MCP - WhatsApp Business Cloud API Integration Guide](/hermes/mcp/servers/external/meta-business-mcp)
+- [Microsoft Planner MCP - Integration Guide](/hermes/mcp/servers/external/microsoft-planner-mcp)
+- [Monday.com MCP - Project Management for AI Agents](/hermes/mcp/servers/external/mondaycom-mcp)
+- [Mowgli MCP - Integration Guide](/hermes/mcp/servers/external/mowgli-mcp)
+- [NaturalMelo MCP - AI Content Detection for Agents](/hermes/mcp/servers/external/naturalmelo-mcp)
+- [Neuron MCP Server](/hermes/mcp/servers/external/neuron)
+- [note2it](/hermes/mcp/servers/external/note2it)
+- [Integration Guide: NotHumanSearch - AI Agent Search Engine for Operator Visibility](/hermes/mcp/servers/external/nothumansearch)
+- [Odoo MCP - Zero-Setup ERP Connector for AI Agents](/hermes/mcp/servers/external/odoo-mcp)
+- [Opencloudcosts](/hermes/mcp/servers/external/opencloudcosts)
+- [OpenTweet MCP - Twitter/X Management for AI Agents](/hermes/mcp/servers/external/opentweet-mcp)
+- [Periscope MCP - Playwright-Powered Website Testing for AI Agents](/hermes/mcp/servers/external/periscope-mcp)
+- [pipeworx-io Business Data Suite - Industrial MCP Wrappers](/hermes/mcp/servers/external/pipeworx-business-data)
+- [Plaud MCP - AI Recording Integration for Hermes Agent](/hermes/mcp/servers/external/plaud-mcp)
+- [Podcast Sponsorship Discovery MCP - Lead Generation from 4M+ Sponsorships](/hermes/mcp/servers/external/podcast-sponsorship-mcp)
+- [Pretensor MCP - Knowledge Graphs from Database Introspection](/hermes/mcp/servers/external/pretensor-mcp)
+- [Protonmail-rs - Proton Mail MCP Server Integration Guide](/hermes/mcp/servers/external/protonmail-rs)
+- [qlows MCP - Tender & RFP Search for AI Agents](/hermes/mcp/servers/external/qlows-mcp-tender-search)
+- [Radmail](/hermes/mcp/servers/external/radmail)
+- [SaaS & AI Pricing API MCP - Competitive Intelligence for 490+ Tools](/hermes/mcp/servers/external/saas-pricing-mcp)
+- [SaferAgenticAI MCP - AI Safety Governance for Agentic Coding](/hermes/mcp/servers/external/saferagenticai-mcp)
+- [MCP Server Scan Results - 2026-06-25](/hermes/mcp/servers/external/scan-results-2026-06-25)
+- [MCP Server Scan Results - 2026-06-26](/hermes/mcp/servers/external/scan-results-2026-06-26)
+- [MCP Server Scan Results - 2026-06-28 (Afternoon)](/hermes/mcp/servers/external/scan-results-2026-06-28-afternoon)
+- [MCP Server Scan Results - 2026-06-28 (Evening)](/hermes/mcp/servers/external/scan-results-2026-06-28-evening)
+- [MCP Server Scan Results - 2026-06-30](/hermes/mcp/servers/external/scan-results-2026-06-30)
+- [MCP Server Scan Results - 2026-07-01 (PM Evening Update)](/hermes/mcp/servers/external/scan-results-2026-07-01-evening)
+- [MCP Server Scan Results - 2026-07-01 (PM Update)](/hermes/mcp/servers/external/scan-results-2026-07-01-update)
+- [MCP Server Scan Results - 2026-07-01](/hermes/mcp/servers/external/scan-results-2026-07-01)
+- [MCP Server Discovery - July 2, 2026 (Evening Scan)](/hermes/mcp/servers/external/scan-results-2026-07-02-evening)
+- [MCP Server Discovery - July 2, 2026 (Afternoon Update)](/hermes/mcp/servers/external/scan-results-2026-07-02-update)
+- [MCP Server Scan Results - 2026-07-02](/hermes/mcp/servers/external/scan-results-2026-07-02)
+- [MCP Server Discovery - July 3, 2026 (Evening Supplement)](/hermes/mcp/servers/external/scan-results-2026-07-03-evening)
+- [MCP Server Discovery - July 3, 2026](/hermes/mcp/servers/external/scan-results-2026-07-03)
+- [MCP Server Discovery - July 4, 2026 (Evening)](/hermes/mcp/servers/external/scan-results-2026-07-04-evening)
+- [MCP Server Scan Results - July 12, 2026](/hermes/mcp/servers/external/scan-results-2026-07-12)
+- [MCP Server Scan Results - July 13, 2026](/hermes/mcp/servers/external/scan-results-2026-07-13)
+- [MCP Server Scan Supplement - July 14, 2026 (Evening)](/hermes/mcp/servers/external/scan-results-2026-07-14-supplement)
+- [MCP Server Scan Results - July 14, 2026](/hermes/mcp/servers/external/scan-results-2026-07-14)
+- [MCP Server Scan Supplement - July 15, 2026 (Evening)](/hermes/mcp/servers/external/scan-results-2026-07-15-supplement)
+- [MCP Server Scan - July 15, 2026](/hermes/mcp/servers/external/scan-results-2026-07-15)
+- [MCP Server Scan Results - July 16, 2026](/hermes/mcp/servers/external/scan-results-2026-07-16)
+- [MCP Server Scan Results - July 17, 2026](/hermes/mcp/servers/external/scan-results-2026-07-17)
+- [MCP Server Scan Supplement - July 17, 2026 (Evening)](/hermes/mcp/servers/external/scan-results-2026-07-17-supplement)
+- [MCP Server Scan - July 18, 2026](/hermes/mcp/servers/external/scan-results-2026-07-18)
+- [MCP Server Scan Supplement - July 18, 2026 (Evening)](/hermes/mcp/servers/external/scan-results-2026-07-18-supplement)
+- [MCP Server Scan - July 18, 2026 (Late Night)](/hermes/mcp/servers/external/scan-results-2026-07-18-late-night)
+- [Scrivener MCP - Integration Guide](/hermes/mcp/servers/external/scrivener-mcp)
+- [Seiche Finance MCP - US Money Market Stress Testing](/hermes/mcp/servers/external/seiche-finance-mcp)
+- [SentiSense MCP - Market Intelligence for AI Agents](/hermes/mcp/servers/external/sentisense)
+- [SEOforGPT MCP - AI Visibility & Generative Engine Optimization](/hermes/mcp/servers/external/seoforgpt)
+- [Shieldly AWS Security MCP - IAM & CloudFormation Analysis](/hermes/mcp/servers/external/shieldly-aws-mcp)
+- [Sixta Connect](/hermes/mcp/servers/external/sixta-connect)
+- [Snowflake MCP - Data Warehouse Queries for AI Agents](/hermes/mcp/servers/external/snowflake-mcp)
+- [SPM - Structured Project Memory MCP for Agent Governance](/hermes/mcp/servers/external/spm-structured-project-memory)
+- [Substack Publisher MCP - Content Analytics for AI Agents](/hermes/mcp/servers/external/substack-publisher-mcp)
+- [Tubask MCP - Hosted YouTube Intelligence for AI Agents](/hermes/mcp/servers/external/tubask-mcp)
+- [Transform MCP (Unstructured) - Document Parsing for AI Agents](/hermes/mcp/servers/external/unstructured-transform-mcp)
+- [Userbrain MCP - UX Research Analytics for AI Agents](/hermes/mcp/servers/external/userbrain)
+- [Veritylayer](/hermes/mcp/servers/external/veritylayer)
+- [Vibe Shield MCP - The Security Scan Before an Agent Says Done](/hermes/mcp/servers/external/vibe-shield-mcp/)
+- [VoIP.ms MCP - Business Telephony for AI Agents](/hermes/mcp/servers/external/voipms-mcp)
+- [vrules - Agent Governance & LLM Guardrails Integration Guide](/hermes/mcp/servers/external/vrules)
+- [Webotee Amazon MCP - Amazon Seller Intelligence for AI Agents](/hermes/mcp/servers/external/webotee-amazon-mcp)
+- [XActions MCP - X/Twitter Automation Without API Fees](/hermes/mcp/servers/external/xactions-mcp)
+- [AI Footprints MCP - Agent-First Bookmark & Knowledge Manager](/hermes/mcp/servers/external/ai-footprints-mcp)
+- [Bug Bounty Intelligence MCP - Smart Contract Security Analysis](/hermes/mcp/servers/external/bug-bounty-intelligence-mcp)
+- [Charming MCP - Generate & Host Interactive Web Apps via AI Agents](/hermes/mcp/servers/external/charming-mcp)
+- [Confluence2MD MCP - Confluence to Markdown Converter for AI Agents](/hermes/mcp/servers/external/confluence2md-mcp)
+- [FeatureBoard MCP - Feature Flag Management for AI Agents](/hermes/mcp/servers/external/featureboard-mcp)
+- [FT Optix MCP - FactoryTalk Optix Integration](/hermes/mcp/servers/external/ft-optix-mcp)
+- [Gainium MCP - AI-Powered Crypto Trading Automation](/hermes/mcp/servers/external/gainium-mcp)
+- [Goalie Trademark Search MCP - IP Clearance for AI Agents](/hermes/mcp/servers/external/goalie-trademark-search-mcp)
+- [Moxie Docs MCP - Documentation Intelligence for AI Agents](/hermes/mcp/servers/external/moxie-docs-mcp)
+- [Nexly Analytics MCP - Integration Guide](/hermes/mcp/servers/external/nexly-mcp)
+- [Outside Agent MCP - External Tool Orchestration](/hermes/mcp/servers/external/outside-agent-mcp)
+- [PLUR MCP - Persistent Memory for AI Agents](/hermes/mcp/servers/external/plur-mcp)
+- [Reelier MCP - Video Content Intelligence for AI Agents](/hermes/mcp/servers/external/reelier-mcp)
+- [Routara LLM Gateway MCP - Multi-Provider LLM Routing](/hermes/mcp/servers/external/routara-llm-gateway-mcp)
+- [Stock Market MCP Server - Real-Time Financial Data](/hermes/mcp/servers/external/stock-market-mcp-server)
+- [Trello MCP Server - Project Management for AI Agents](/hermes/mcp/servers/external/trello-mcp)
+- [Yapp](/hermes/mcp/servers/external/yapp)
+
+### 3 new servers from mcp.so Homepage + GitHub Issues - Aug 11, 2026 (afternoon sweep)
+
+- [NERAI Risk Intelligence MCP - Geopolitical Intelligence for AI Agents](/hermes/mcp/servers/external/nerai-risk-intelligence-mcp)
+- [Data Studio Agent MCP - 70+ SQL & NoSQL Databases for AI Agents](/hermes/mcp/servers/external/data-studio-agent-mcp)
+- [FLINT Network MCP - Agent Identity Verification Before Transactions](/hermes/mcp/servers/external/flint-network-mcp)
+
+### 6 new servers from mcp.so - Aug 12, 2026 (morning sweep)
+
+- [Clipkit MCP - Video Infra for AI Agents](/hermes/mcp/servers/external/clipkit-mcp)
+- [Orcha MCP - Unified Context Layer for Organizations](/hermes/mcp/servers/external/orcha-mcp)
+- [FiatDock MCP - Agent Marketplace with x402 Payments](/hermes/mcp/servers/external/fiatdock-mcp)
+- [Apiosk MCP - AI-Native Payments for Tools & APIs](/hermes/mcp/servers/external/apiosk-mcp)
+- [directree MCP - Honest Software Directory for AI Agents](/hermes/mcp/servers/external/directree-mcp)
+- [LocalCan MCP - Public URLs & Traffic Inspection](/hermes/mcp/servers/external/localcan-mcp)
+
+### 6 new servers from mcpservers.org /all + mcp.so Feed - Aug 12, 2026 (afternoon sweep)
+
+- [Prose Coach MCP - Deterministic AI-Writing Filter for AI Agents](/hermes/mcp/servers/external/prose-coach-mcp)
+- [ROIC.ai MCP Server - Financial Data & Stock Market Intelligence](/hermes/mcp/servers/external/roic-ai-mcp-server)
+- [cloro MCP - AI Answer Engine Monitoring & GEO Intelligence](/hermes/mcp/servers/external/cloro-mcp)
+- [Stratyfix MCP - Sales Intelligence for AI Agents](/hermes/mcp/servers/external/stratyfix-mcp)
+- [FlowyTeam OKR MCP - Objectives & Key Results for AI Agents](/hermes/mcp/servers/external/flowyteam-okr-mcp)
+- [QuestDB MCP Server - Time-Series Database Queries for AI Agents](/hermes/mcp/servers/external/questdb-mcp)
+
+### 3 new servers from mcpservers.org /all + mcp.so Feed - Aug 12, 2026 (evening sweep)
+
+- [EM+x MCP - Board-Ready Consulting Deliverables from Chat](/hermes/mcp/servers/external/em-x-mcp)
+- [ATLASS OS MCP - Field-Service ERP with Double-Entry Books for AI Agents](/hermes/mcp/servers/external/atlass-os-mcp)
+- [CiteRank MCP - AI Search Visibility & GEO Audits for AI Agents](/hermes/mcp/servers/external/citerank-mcp)
+
+### 8 new servers from mcpservers.org /all + mcp.so Feed - Aug 13, 2026 (midday sweep)
+
+- [Just Domain MCP - Domain Availability & Pricing for AI Assistants](/hermes/mcp/servers/external/just-domain-mcp)
+- [Fakto.app wFirma MCP - Polish Accounting for AI Agents](/hermes/mcp/servers/external/fakto-wfirma-mcp)
+- [OnePostly MCP - Multi-Platform Social Publishing for AI Agents](/hermes/mcp/servers/external/onepostly-mcp)
+- [BusyMail MCP - Human-Approval Email over MCP](/hermes/mcp/servers/external/busymail-mcp)
+- [Shipstar MCP - Product Marketing Automation from Commits](/hermes/mcp/servers/external/shipstar-mcp)
+- [DialNexa MCP - Voice AI Agent Platform over MCP](/hermes/mcp/servers/external/dialnexa-mcp)
+- [TED Tender Monitor - EU Procurement Monitoring for AI Agents](/hermes/mcp/servers/external/ted-tender-monitor)
+
+### 4 new servers from mcpservers.org /all + mcp.so Feed - Aug 13, 2026 (evening sweep)
+
+- [Alison AI MCP - Creative Intelligence for Ad Accounts](/hermes/mcp/servers/external/alison-ai-mcp)
+- [easydocforms MCP - PHI-Safe Healthcare Intake Forms for AI Agents](/hermes/mcp/servers/external/easydocforms-mcp)
+- [AgenticRail Gate MCP - Step-Order Enforcement with Compliance Receipts](/hermes/mcp/servers/external/agenticrail-gate-mcp)
+- [glc PromptGuard MCP - Prompt-Injection Gate for User Prompts, RAG Chunks, and Tool Outputs](/hermes/mcp/servers/external/glc-promptguard-mcp)
+
+### 10 new servers from mcpservers.org /all + mcp.so Feed - Aug 14, 2026 (morning sweep)
+
+- [Vertice AI MCP - Procurement, Contracts & SaaS Spend for AI Agents](/hermes/mcp/servers/external/vertice-ai-mcp)
+- [Waldo MCP - Live Marketing Intelligence & Ad Libraries for AI Agents](/hermes/mcp/servers/external/waldo-mcp)
+- [Hermoso AI MCP - AI Ad Studio: Research, Generate, Publish & Run Campaigns](/hermes/mcp/servers/external/hermoso-ai-mcp)
+- [Viral Outliers MCP - Viral Post Discovery & Creator Stats](/hermes/mcp/servers/external/viral-outliers-mcp)
+- [Shhots AI MCP - AI UGC & Cinematic Ad Generation](/hermes/mcp/servers/external/shhots-ai-mcp)
+- [Cost Seg Smart MCP - Cost Segregation Pricing for Real Estate](/hermes/mcp/servers/external/cost-seg-smart-mcp)
+- [HelpDocs MCP - Knowledge Base Search, Editing & Analytics](/hermes/mcp/servers/external/helpdocs-mcp)
+- [Graspil MCP - Telegram Analytics, Broadcast & Automation](/hermes/mcp/servers/external/graspil-mcp)
+
+### 2 new servers from mcpservers.org /all + mcp.so Feed - Aug 14, 2026 (midday sweep)
+
+- [RADAAR MCP - Social Media Management Across 20+ Channels](/hermes/mcp/servers/external/radaar-mcp)
+- [BlazingCDN MCP - CDN Operations, Cache & Bandwidth for AI Agents](/hermes/mcp/servers/external/blazingcdn-mcp)
+- [Holdings MCP - Agentic Invoicing & Payments (catalog fix)](/hermes/mcp/servers/external/holdings-mcp)
+
+### 3 new servers from mcpservers.org /all + mcp.so Feed - Aug 14, 2026 (evening sweep)
+
+- [API Direct MCP - 13-Platform Public-Data Search with Lead-Gen Playbooks](/hermes/mcp/servers/external/api-direct-mcp)
+- [NexusTrade Financial MCP - Quant Research, Backtesting & Copy Trading](/hermes/mcp/servers/external/nexustrade-financial-mcp)
+- [JobYap MCP - Job Aggregation & Discussion Threads for AI Agents](/hermes/mcp/servers/external/jobyap-mcp)
+
+### 10 new servers from mcpservers.org /all + mcp.so Feed - Aug 15, 2026 (morning cron sweep)
+
+- [World Monitor MCP - Global Intelligence: Markets, Risk, Supply Chains & Procurement](/hermes/mcp/servers/external/world-monitor-mcp)
+- [CryptoStruct Market Data MCP - Historical Crypto & Prediction-Market Data](/hermes/mcp/servers/external/cryptostruct-mcp)
+- [Seomely MCP - Google Index Monitoring with History](/hermes/mcp/servers/external/seomely-mcp)
+- [SignSimple MCP - Free E-Signature Workflow for AI Agents](/hermes/mcp/servers/external/signsimple-mcp)
+- [AIO.GEO MCP - Structural AI Search Readiness Audits](/hermes/mcp/servers/external/aio-geo-mcp)
+- [Polyblog MCP - Multilingual Content Operations](/hermes/mcp/servers/external/polyblog-mcp)
+- [Arcaeon Ledger MCP - Tamper-Evident Agent Action Logging](/hermes/mcp/servers/external/arcaeon-ledger-mcp)
+- [Datadog MCP Server - Observability for AI Agents](/hermes/mcp/servers/external/datadog-mcp)
+- [Loops MCP Server - Email Marketing & Transactional Email](/hermes/mcp/servers/external/loops-mcp)
+
+### 1 new server from mcp.so Feed - Aug 15, 2026 (midday cron sweep)
+
+- [Etincel MCP - Deterministic AI-Writing-Tell Detector with Voice Training](/hermes/mcp/servers/external/etincel-mcp)
+
+### 2 new servers from mcp.so Feed - Aug 15, 2026 (evening cron sweep)
+
+- [ApexVol Options Analytics MCP - Options Chains, Greeks, GEX & Screeners](/hermes/mcp/servers/external/apexvol-mcp)
+- [GovTrade MCP - Congressional Trading Disclosures with Anomaly Signals](/hermes/mcp/servers/external/govtrade-mcp)
+
+### 9 new servers from mcpservers.org /all + mcp.so Feed - Aug 16, 2026 (daily cron sweep)
+
+- [Mektup MCP - Email Mailboxes & Domains for AI Agents](/hermes/mcp/servers/external/mektup-mcp)
+- [Import.io MCP - Hosted Web Scraping with Proxy & CAPTCHA Handling](/hermes/mcp/servers/external/import-io-mcp)
+- [Mercopilot MCP - Shopify & Google Ads Operating Bridge](/hermes/mcp/servers/external/mercopilot-mcp)
+- [Lumail MCP - Email Marketing Automation with Confirmation Gates](/hermes/mcp/servers/external/lumail-mcp)
+- [Legalcode MCP - Free Legal Research Across 44 Jurisdictions](/hermes/mcp/servers/external/legalcode-mcp)
+- [MainBook MCP - PDF Bank Statement Conversion](/hermes/mcp/servers/external/mainbook-mcp)
+- [MagicSlides MCP - Presentations & Documents from Chat](/hermes/mcp/servers/external/magicslides-mcp)
+- [APITube News MCP - News Search with Sentiment & Entity Filters](/hermes/mcp/servers/external/apitube-news-mcp)
+- [ctxt.io MCP - Auto-Expiring Share Links for Agent Output](/hermes/mcp/servers/external/ctxt-io-mcp)
+
+### 2 new servers from mcpservers.org /all + mcp.so Feed - Aug 16, 2026 (evening cron sweep)
+
+- [Kaiva Bridge MCP - Secure Hosted Database-to-MCP Gateway](/hermes/mcp/servers/external/kaiva-bridge-mcp)
+- [MobileMRR MCP - Verified-Revenue Mobile App Acquisition Data](/hermes/mcp/servers/external/mobilemrr-mcp)
+
+### 11 new servers from mcpservers.org /all + mcp.so Feed - Aug 17, 2026 (cron sweep)
+
+- [SnitchFeed MCP - Intent-Based Social Listening Across Five Platforms](/hermes/mcp/servers/external/snitchfeed-mcp)
+- [ListingGood MCP - Amazon AI-Readiness & Listing Optimization](/hermes/mcp/servers/external/listinggood-mcp)
+- [ReelsFarm MCP - AI Short-Form Content with Approval-Gated Publishing](/hermes/mcp/servers/external/reelsfarm-mcp)
+- [Candor Finance MCP - Personal Finance Workspace with Evidence Handles](/hermes/mcp/servers/external/candor-finance-mcp)
+- [Exomem MCP - Local Markdown Memory Substrate with Hybrid Search](/hermes/mcp/servers/external/exomem-mcp)
+- [Invoket MCP - Pay-Per-Call Compliance & Verification Endpoints](/hermes/mcp/servers/external/invoket-mcp)
+- [Imperio MCP - Italian Tax & Compliance Tools](/hermes/mcp/servers/external/imperio-mcp)
+- [A4B CMMS MCP - Asset & Maintenance Management](/hermes/mcp/servers/external/a4b-cmms-mcp)
+- [Lemon.io MCP - Hire Vetted Senior Developers from Chat](/hermes/mcp/servers/external/lemon-io-mcp)
+- [ViewMax MCP - AI Video, Image, Music & Speech Generation](/hermes/mcp/servers/external/viewmax-mcp)
+- [Arc Research MCP - Commodities Research & Knowledge Graph](/hermes/mcp/servers/external/arc-research-mcp)
+### 11 new servers from mcp.so Feed + mcpservers.org /all - Aug 17, 2026 (midday cron sweep)
+
+- [Bounce Watch MCP - Company Signal Intelligence with Dated Events](/hermes/mcp/servers/external/bounce-watch-mcp)
+- [Ravenpost MCP - Nine-Network Social Publishing with Render-Accurate Previews](/hermes/mcp/servers/external/ravenpost-mcp)
+- [Ledgenter MCP - Shared Work-Management Office for AI Agents](/hermes/mcp/servers/external/ledgenter-mcp)
+- [WisWes Magento MCP - Magento 2 Store Operations for AI Shopping Assistants](/hermes/mcp/servers/external/wiswes-magento-mcp)
+- [Taiwan Law MCP - Official-Source Taiwan Legal Research](/hermes/mcp/servers/external/taiwan-law-mcp)
+- [DOS AI MCP - WhatsApp & Telegram Assistant Operations](/hermes/mcp/servers/external/dos-ai-mcp)
+- [Cliometry MCP - Measured Korean Market Data](/hermes/mcp/servers/external/cliometry-mcp)
+- [mcp-retrieval - Keyless Web Search & Scraping in Go](/hermes/mcp/servers/external/mcp-retrieval)
+- [5dive MCP - Agent-Fleet Task Queue & Digests](/hermes/mcp/servers/external/5dive-mcp)
+- [Linkonda MCP - Privacy-First Short Links](/hermes/mcp/servers/external/linkonda-mcp)
+- [Tenable MSSP MCP - Bulk CVE Orchestration Across Tenants](/hermes/mcp/servers/external/tenable-mssp-mcp)
+- [LucidRents MCP - Rental Building Intelligence for NYC/LA/Chicago](/hermes/mcp/servers/external/lucidrents-mcp)
+- [AwardCast MCP - US Federal Contracting Data](/hermes/mcp/servers/external/awardcast-mcp)
+- [StorePilot MCP - App Portfolio Operations Across Both Stores](/hermes/mcp/servers/external/storepilot-mcp)
+- [Inside Ads MCP - Pre-Flight Ad Audience Validation](/hermes/mcp/servers/external/inside-ads-mcp)
+- [Bitroad MCP - Capped-Spend Marketplace for AI Agents](/hermes/mcp/servers/external/bitroad-mcp)
+- [Secondhand MCP - Four-Marketplace Resale Research](/hermes/mcp/servers/external/secondhand-mcp)
+- [Atono MCP Server - Agile Project Management for Agents](/hermes/mcp/servers/external/atono-mcp-server)
+- [xete MCP - Encrypted Agent Messaging with Gated Settlement](/hermes/mcp/servers/external/xete-mcp)
+- [Personhood MCP - Persona-Voiced Content Humanization](/hermes/mcp/servers/external/personhood-mcp)
+### 7 new servers from mcp.so homepage + chatmcp/mcpso issues - Aug 18, 2026 (morning cron sweep)
+
+- [Caribooks MCP - Hosted QuickBooks Online with Write Tools for Canada + US](/hermes/mcp/servers/external/caribooks-mcp)
+- [Coldrig MCP - Agent-Run Cold Email Infrastructure](/hermes/mcp/servers/external/agent-cold-email-mcp)
+- [Waqi MCP - PII Redaction Layer with Audit Log](/hermes/mcp/servers/external/waqi-mcp)
+- [Sonar ASO MCP - App Store Optimization for AI Agents](/hermes/mcp/servers/external/sonar-aso-mcp)
+- [GitLab MCP - Engineering Operations over MCP](/hermes/mcp/servers/external/gitlab-mcp)
+- [ProShip MCP - Thailand Post Fulfillment for Agents](/hermes/mcp/servers/external/proship-mcp)
+- [Moltline Studio MCP Suite - Business Math and Agent Governance](/hermes/mcp/servers/external/moltline-studio-mcp)
+### 5 new servers from chatmcp/mcpso issues + mcpservers.org - Aug 18, 2026 (evening cron sweep)
+
+- [Profitelligence MCP - Financial Intelligence from First-Party SEC Data](/hermes/mcp/servers/external/profitelligence-mcp)
+- [PlaceRoot MCP - Keyless Spatial Answers from Overture Maps](/hermes/mcp/servers/external/placeroot-mcp)
+- [Austin MLS MCP - Live Austin Real Estate Listings for AI Assistants](/hermes/mcp/servers/external/austin-mls-mcp)
+- [Fillo MCP - Headless Form Infrastructure for AI Agents](/hermes/mcp/servers/external/fillo-mcp)
+- [Live Listing Proof MCP - Fail-Closed Listing Verification for Agents](/hermes/mcp/servers/external/live-listing-proof-mcp)
+
+### 3 new servers from chatmcp/mcpso issues - Aug 18, 2026 (afternoon cron sweep)
+
+- [Screenpipe MCP - Local-First Workflow Memory for AI Agents](/hermes/mcp/servers/external/screenpipe-mcp)
+- [TokPortal MCP - Managed Social Account Infrastructure with 91 Tools](/hermes/mcp/servers/external/tokportal-mcp)
+- [UnrealUGC MCP - AI UGC Video Ad Generation](/hermes/mcp/servers/external/unrealugc-mcp)
+
+
+
+### 4 new servers from chatmcp/mcpso issues - Aug 19, 2026 (morning cron sweep)
+
+- [MisarReach MCP - Outbound Sales and Lead Pipeline for AI Agents](/hermes/mcp/servers/external/misarreach-mcp)
+- [MisarMail MCP - Transactional Email and Campaigns for AI Agents](/hermes/mcp/servers/external/misarmail-mcp)
+- [Misar.Blog MCP - Publish and Manage Blog Content from AI Agents](/hermes/mcp/servers/external/misarblog-mcp)
+- [SandBase CLI - MCP Bridge to 2,000 Plus AI Models and APIs](/hermes/mcp/servers/external/sandbase-cli)
+
+### 4 new servers from chatmcp/mcpso issues - Aug 19, 2026 (afternoon cron sweep)
+
+- [MCPGRAM MCP - OAuth Connectivity Gateway for AI Agents](/hermes/mcp/servers/external/mcpgram-mcp)
+- [WaveSpeed MCP - Media Generation for AI Agents](/hermes/mcp/servers/external/wavespeed-mcp)
+- [RE Data Refinery MCP - Pay-Per-Query Real Estate Intelligence](/hermes/mcp/servers/external/re-data-refinery-mcp)
+- [SYNTHORA MCP - Verified Multi-Source Intelligence Mesh](/hermes/mcp/servers/external/synthora-mcp)
+
+### 5 new servers from chatmcp/mcpso issues + directory homepages - Aug 20, 2026 (overnight cron sweep)
+
+- [Analytics Legends MCP - SAP Analytics Market Intelligence](/hermes/mcp/servers/external/analytics-legends-mcp)
+- [SavePropTax MCP - California Proposition 8 Property Tax Appeals](/hermes/mcp/servers/external/saveproptax-mcp)
+- [Dutch Property Context MCP - Netherlands Property Reports by Address](/hermes/mcp/servers/external/dutch-property-context)
+- [Dutch Vehicle Context MCP - Netherlands Vehicle Reports by Plate](/hermes/mcp/servers/external/dutch-vehicle-context)
+- [Taskfolk MCP - Project Management for Teams and AI Agents](/hermes/mcp/servers/external/taskfolk-mcp)
+
+### 3 new servers from chatmcp/mcpso issues + mcp.so homepage - Aug 20, 2026 (morning cron sweep)
+
+- [Leadgen MCP - Romanian Business Registry & Contact Enrichment](/hermes/mcp/servers/external/leadgen-mcp)
+- [tube-bridge MCP - Self-Hosted YouTube Research and Transcript Corpora](/hermes/mcp/servers/external/tube-bridge-mcp)
+- [Xverum MCP - People Search Across 750M Professional Profiles](/hermes/mcp/servers/external/xverum-mcp)
+
+### 7 new servers from chatmcp/mcpso issues + mcpservers.org /all - Aug 20, 2026 (evening cron sweep)
+
+- [Upfirst MCP - AI Phone Receptionist for Small Businesses](/hermes/mcp/servers/external/upfirst-mcp)
+- [Atoa MCP - UK Pay by Bank Payments for AI Agents](/hermes/mcp/servers/external/atoa-mcp)
+- [LicenseGuard MCP - License Compliance Verdicts by Distribution Model](/hermes/mcp/servers/external/license-guard-mcp)
+- [AdMapix MCP - Competitor Ad Creative Intelligence](/hermes/mcp/servers/external/admapix-mcp)
+- [Simplepages MCP - Landing Pages Built and Measured from Chat](/hermes/mcp/servers/external/simplepages-mcp)
+- [Giggal.ai MCP - Email Verification with Catch-All Detection](/hermes/mcp/servers/external/giggal-mcp)
+- [Opportunity Atlas MCP - Northeast Ohio Construction Opportunity Intelligence](/hermes/mcp/servers/external/opportunity-atlas-mcp)
+
+### 4 new servers from chatmcp/mcpso issues + directory homepages - Aug 21, 2026 (overnight cron sweep)
+
+- [Superflow Free Tools MCP - Website QA and AI-Visibility Checks](/hermes/mcp/servers/external/superflow-free-tools)
+- [CuttingToolsAI MCP - Carbide Grade Cross-Reference for Machining](/hermes/mcp/servers/external/cuttingtoolsai-mcp)
+- [Webz.io News Search MCP - Global News Monitoring for AI Agents](/hermes/mcp/servers/external/webz-news-search)
+- [LiveSend MCP - Client Reports as Trackable Protected Links](/hermes/mcp/servers/external/livesend-mcp)
+
+### 3 new servers from chatmcp/mcpso issues - Aug 21, 2026 (morning cron sweep)
+
+- [your-mail-mcp - Self-Hosted Read-Only IMAP Email for MCP Clients](/hermes/mcp/servers/external/your-mail-mcp)
+- [Newsmind MCP - RSS Semantic Search and News Digests for Agents](/hermes/mcp/servers/external/newsmind-mcp)
+- [den MCP - Korean AEC Standards with Clause References](/hermes/mcp/servers/external/den-archi-mcp)
+
+### 11 new servers from mcp.so Feed + mcpservers.org /all + mcpso issues - Aug 21, 2026 (afternoon cron sweep)
+
+- [AskRentAI MCP - Property Portfolio Intelligence for Rent Manager Operators](/hermes/mcp/servers/external/askrentai-mcp)
+- [Signal Nodus SEC Filings MCP - Primary-Source SEC Intelligence for AI Agents](/hermes/mcp/servers/external/signal-nodus-mcp)
+- [One MCP - One Hosted Server for Gmail, Slack, Stripe, Shopify, HubSpot and More](/hermes/mcp/servers/external/one-mcp)
+- [Riddle Quiz Maker MCP - Interactive Content and Lead Generation from AI Clients](/hermes/mcp/servers/external/riddle-mcp)
+- [Maeve Social MCP - Social Publishing with Scope-Gated Agent Access](/hermes/mcp/servers/external/maeve-social-mcp)
+- [lucid.page MCP - Publish Markdown Pages Instantly from Any Agent](/hermes/mcp/servers/external/lucid-page-mcp)
+- [LinkedIn Ghostwriter MCP - LinkedIn Posts in Your Voice](/hermes/mcp/servers/external/linkedin-ghostwriter-mcp)
+- [ClaraConverts MCP - Website Conversion Agent Provisioned Over MCP](/hermes/mcp/servers/external/claraconverts-mcp)
+- [TomTicket MCP - Helpdesk Operations from Any MCP Client](/hermes/mcp/servers/external/tomticket-mcp)
+- [BestAppify MCP - Shopify App Store Intelligence](/hermes/mcp/servers/external/bestappify-mcp)
+- [Mobbin MCP - 600,000 Real Product Screens for AI Design Research](/hermes/mcp/servers/external/mobbin-mcp)
+
+### 2 new servers from chatmcp/mcpso issues - Aug 22, 2026 (overnight cron sweep)
+
+- [FinalPeace MCP - US Estate Document Requirements for Agents](/hermes/mcp/servers/external/finalpeace-mcp)
+- [Pocket Drives MCP - Luxury and Exotic Vehicle Rental Marketplace](/hermes/mcp/servers/external/pocket-drives-mcp)
+
+### 3 new servers from chatmcp/mcpso issues - Aug 22, 2026 (morning cron sweep)
+
+- [Crisphive MCP - Field Service Dispatch and Scheduling](/hermes/mcp/servers/external/crisphive-mcp)
+- [Dados B3 MCP - Auditable Brazilian Stock Fundamentals](/hermes/mcp/servers/external/dados-b3-mcp)
+- [Staddress AI MCP - Japanese Address Normalization](/hermes/mcp/servers/external/staddress-mcp)
+
+### 4 new servers from mcp.so Feed and mcpservers.org /all - Aug 22, 2026 (evening cron sweep)
+
+- [Antwork MCP - Social Publishing with Learned Brand Voice](/hermes/mcp/servers/external/antwork-mcp)
+- [Gex Live MCP - SPX Dealer Positioning for AI Agents](/hermes/mcp/servers/external/gex-live-mcp)
+- [Sprkly MCP - Shortform Publishing with Approval Gates](/hermes/mcp/servers/external/sprkly-mcp)
+- [ship.page MCP - Deploy HTML Pages from Any Agent](/hermes/mcp/servers/external/ship-page-mcp)
+
+### 1 new server from mcpservers.org homepage - Aug 23, 2026 (overnight cron sweep)
+
+- [BulkTranscripts MCP - Hosted YouTube Transcripts and Channel Research](/hermes/mcp/servers/external/bulktranscripts-mcp)
+
+### 4 new servers from directory homepages and chatmcp/mcpso issues - Aug 23, 2026 (morning cron sweep)
+
+- [FluentEDI MCP - Hosted X12 EDI Processing for Supply-Chain Agents](/hermes/mcp/servers/external/fluentedi-mcp)
+- [Domain MCP - Dynadot Domain, DNS and Transfer Management](/hermes/mcp/servers/external/domain-mcp)
+- [Kirah Local Services MCP - Local Business Discovery and Booking](/hermes/mcp/servers/external/kirah-local-services-mcp)
+- [Truth Bear GAUGE MCP - Verifiable Government Data for AI Agents](/hermes/mcp/servers/external/truth-bear-gauge)
+
+### 2 new servers from chatmcp/mcpso issues - Aug 23, 2026 (evening cron sweep)
+
+- [Atlas Verified MCP - Supply Chain Compliance and Trade Verification](/hermes/mcp/servers/external/atlas-verified-mcp)
+- [OEDON MCP - Bitcoin On-Chain Intelligence for AI Agents](/hermes/mcp/servers/external/oedon-mcp)
+### 11 new servers from chatmcp/mcpso issues, mcp.so feed and mcpservers.org /all - Aug 23, 2026 (night cron sweep)
+
+- [TEOS WARN Act Layoff Intelligence MCP - US Mass-Layoff Data for AI Agents](/hermes/mcp/servers/external/teos-warn-act-mcp)
+- [Walmart Marketplace MCP - Spec-Driven Marketplace Operations](/hermes/mcp/servers/external/walmart-marketplace-mcp)
+- [Ozon Seller MCP - Russian Marketplace Operations](/hermes/mcp/servers/external/ozon-seller-mcp)
+- [Epovest MCP - AI Visibility Measurement for Businesses](/hermes/mcp/servers/external/epovest-mcp)
+- [Octura Site Tools MCP - Deterministic ERP and Tax Calculators](/hermes/mcp/servers/external/octura-site-tools-mcp)
+- [KD Scout MCP - Keyword Research Arithmetic](/hermes/mcp/servers/external/kd-scout-mcp)
+- [Real Wave GHL MCP - Native GoHighLevel Workflow Building](/hermes/mcp/servers/external/realwave-ghl-mcp)
+- [OffenderSearch MCP - Nationwide Registry Screening](/hermes/mcp/servers/external/offendersearch-mcp)
+- [GreenCalculus MCP - Audit-Traced Carbon Accounting](/hermes/mcp/servers/external/greencalculus-mcp)
+- [Normi DVF MCP - French Property Market Data](/hermes/mcp/servers/external/normi-dvf-mcp)
+- [PassportCraft MCP - EU Digital Product Passports](/hermes/mcp/servers/external/passportcraft-mcp)
+
+### 8 new servers from chatmcp/mcpso issues and directory scans - Aug 24, 2026 (morning cron sweep)
+
+- [Acquisition.gov MCP - FAR Overhaul and Agency Deviations](/hermes/mcp/servers/external/acquisition-gov-mcp)
+- [Poison Armor MCP - Prompt-Injection Firewall for AI Agents](/hermes/mcp/servers/external/poison-armor-mcp)
+- [SalesTouch MCP - LinkedIn GTM Prospecting for AI Agents](/hermes/mcp/servers/external/salestouch-mcp)
+- [Agency AI MCP - Meta and Google Ads Management from Chat](/hermes/mcp/servers/external/agency-ai-mcp)
+- [Lavox MCP - Local-First Meeting Memory for AI Agents](/hermes/mcp/servers/external/lavox-mcp)
+- [Electronics RFQ Agent MCP - RFQ-to-Quote ERP Automation](/hermes/mcp/servers/external/electronics-rfq-mcp)
+- [Phonotheca MCP - Interview Transcript Search for Agents](/hermes/mcp/servers/external/phonotheca-mcp)
+- [Shotstack MCP - Video Editing API for AI Agents](/hermes/mcp/servers/external/shotstack-mcp)
+
+### 4 new servers from chatmcp/mcpso issues and directory scans - Aug 24, 2026 (midday cron sweep)
+
+- [Salesbot MCP - LinkedIn Prospecting and CRM with Human Approval](/hermes/mcp/servers/external/salesbot-mcp)
+- [Social Glass MCP - Cultural Intelligence for Brand and Research Teams](/hermes/mcp/servers/external/social-glass-mcp)
+- [SudnoKontrol MCP - Ukrainian Vessel Registry Search](/hermes/mcp/servers/external/sudnokontrol-mcp)
+- [Google Flights MCP - Real-Time Fare Search with Price Verdicts](/hermes/mcp/servers/external/google-flights-mcp)
+
+### 2 new servers from mcp.so feed and mcpservers.org /all - Aug 24, 2026 (evening cron sweep)
+
+- [Ice Juice Trading MCP - Automated Trading on Your Alpaca Account](/hermes/mcp/servers/external/ice-juice-trading)
+- [Agentic Atlas MCP - Field-Tested Agent-System Design Patterns](/hermes/mcp/servers/external/agentic-atlas)
+
+### 8 new servers from chatmcp/mcpso issues and directory scans - Aug 25, 2026 (morning cron sweep)
+
+- [Korea Business Verify MCP - Live KYB Checks for Korean Companies](/hermes/mcp/servers/external/korea-business-verify)
+- [Jitsu MCP - Manage Customer Data Pipelines from AI Agents](/hermes/mcp/servers/external/jitsu)
+- [RentSeek Evidence MCP - Executive Compensation with Source Links](/hermes/mcp/servers/external/rentseek-evidence)
+- [Harness Atlas MCP - Wire-Harness Sourcing and Part Cross-Reference](/hermes/mcp/servers/external/harness-atlas)
+- [xRocket Exchange MCP - Spot Market Data and Trading for Agents](/hermes/mcp/servers/external/xrocket-mcp)
+- [Ship24 Tracking MCP - Package Tracking Across 2,500+ Carriers](/hermes/mcp/servers/external/ship24-tracking)
+- [GovGazette MCP - Federal Contract and Award Intelligence](/hermes/mcp/servers/external/govgazette-mcp)
+- [Worklittle Jobs MCP - Job Search and Market Data for AI Agents](/hermes/mcp/servers/external/worklittle-jobs)
+
+### 9 new servers from chatmcp/mcpso issues and directory scans - Aug 25, 2026 (evening cron sweep)
+
+- [Alpha Sophia MCP - US Healthcare Provider and Market Data](/hermes/mcp/servers/external/alpha-sophia-mcp)
+- [BeeL MCP - Spanish VeriFactu E-Invoicing Compliance](/hermes/mcp/servers/external/beel-mcp)
+- [CivicDataForge MCP - Government Records Evidence Platform](/hermes/mcp/servers/external/civicdataforge-mcp)
+- [Partsgraph MCP - Electronic Parts Search and BOM Building](/hermes/mcp/servers/external/partsgraph-mcp)
+- [Nacha MCP - ACH File Parsing and Validation](/hermes/mcp/servers/external/nacha-mcp)
+- [1Lookup MCP - Phone, Email and IP Verification](/hermes/mcp/servers/external/1lookup-mcp)
+- [HostTracker MCP - Uptime Monitoring from 300+ Locations](/hermes/mcp/servers/external/hosttracker-mcp)
+- [SenderKit MCP - Transactional Messaging from Your Assistant](/hermes/mcp/servers/external/senderkit-mcp)
+- [More Good Reviews MCP - Review Management and Reputation Ops](/hermes/mcp/servers/external/more-good-reviews-mcp)
+
+### 3 new servers from chatmcp/mcpso issues - Aug 25, 2026 (night cron sweep)
+
+- [Transcodely MCP - Video Transcoding and Hosting for AI Agents](/hermes/mcp/servers/external/transcodely-mcp)
+- [Rapidly MCP - Idea Validation, Lean Canvas and Pretotyping](/hermes/mcp/servers/external/rapidly-mcp)
+- [PopOff Data MCP - Reality-TV Social Analytics for AI Agents](/hermes/mcp/servers/external/popoff-data)
+
+### 3 new servers from the mcp.so feed - Aug 26, 2026 (morning cron sweep)
+
+- [SocialRobot MCP - Social Media Scheduling and Analytics for AI Agents](/hermes/mcp/servers/external/socialrobot-mcp)
+- [Hologrow MCP - E-Commerce Data Layer for AI Agents](/hermes/mcp/servers/external/hologrow-mcp)
+- [MetricFire MCP - Natural Language Infrastructure Monitoring](/hermes/mcp/servers/external/metricfire-mcp)
+
+### 6 new servers from chatmcp/mcpso issues - Aug 26, 2026 (midday cron sweep)
+
+- [Nomos MCP - Brazilian Regulatory and Legislative Search](/hermes/mcp/servers/external/nomos-mcp)
+- [Korea Ground-Truth MCP - Official Korean Data for Agents](/hermes/mcp/servers/external/korea-groundtruth-mcp)
+- [ScreenVerity MCP - U.S. Exclusion and Debarment Screening](/hermes/mcp/servers/external/screenverity-mcp)
+- [w0 MCP Server - Brand AI Recommendation Rate Lookup](/hermes/mcp/servers/external/w0-mcp)
+- [UGC VZ MCP - DACH UGC Creator Discovery for Agents](/hermes/mcp/servers/external/ugc-vz-mcp)
+- [iFillPDF MCP - AI PDF Form Detection and Filling](/hermes/mcp/servers/external/ifillpdf-mcp)
+
+### 1 new server from chatmcp/mcpso issues - Aug 26, 2026 (afternoon cron sweep)
+
+- [3dlogo MCP - 3D Logos and Coins from Your AI Assistant](/hermes/mcp/servers/external/3dlogo-mcp)
+
+### 4 new servers from chatmcp/mcpso issues - Aug 26, 2026 (night cron sweep)
+
+- [Centipid ISP Billing MCP - Subscriber and Network Operations Data](/hermes/mcp/servers/external/centipid-billing-mcp)
+- [Security Recipes MCP - CVE Intelligence and Remediation Playbooks](/hermes/mcp/servers/external/security-recipes-mcp)
+- [Legalize MCP - Point-in-Time Legislation with Git Provenance](/hermes/mcp/servers/external/legalize-mcp)
+- [BestPrice Shopping MCP - Greek Market Price Comparison](/hermes/mcp/servers/external/bestprice-shopping-mcp)
+
+### 1 new server from chatmcp/mcpso issues - Aug 27, 2026 (morning cron sweep)
+
+- [Golf Intelligence MCP - Golf Course Data for AI Agents](/hermes/mcp/servers/external/golf-intelligence-mcp)
+### 3 new servers from chatmcp/mcpso issues - Aug 27, 2026 (evening cron sweep)
+
+- [TubeScout MCP - Keyless YouTube Research for AI Agents](/hermes/mcp/servers/external/tubescout-mcp)
+- [DrillerDB MCP - Field Service Data for Drilling Contractors](/hermes/mcp/servers/external/drillerdb-mcp)
+- [BidSkim MCP - UK Tenders and Procurement Intelligence](/hermes/mcp/servers/external/bidskim-mcp)
+### 11 new servers from mcp.so + mcpservers.org + chatmcp issues - Aug 27, 2026 (night cron sweep)
+
+- [LiveDataLink MCP - Live Public Data for AI Agents](/hermes/mcp/servers/external/livedatalink-mcp)
+- [SprintCheckout MCP - Payment Links and Orders for Coding Agents](/hermes/mcp/servers/external/sprintcheckout-mcp)
+- [AstroFabric MCP - Agentic Growth Missions for Operators](/hermes/mcp/servers/external/astrofabric-mcp)
+- [Foliora MCP - Managed AI Search Preview for Agents](/hermes/mcp/servers/external/foliora-mcp)
+- [QoreNext CRM MCP - Company Hierarchy and Address Verification](/hermes/mcp/servers/external/qorenext-crm-mcp)
+- [QoreNext Trade Screening MCP - Sanctions and Restricted-Party Checks](/hermes/mcp/servers/external/qorenext-tradescreening-mcp)
+- [AgendaForge MCP - Event Operations for AI Agents](/hermes/mcp/servers/external/agendaforge-mcp)
+- [Jawz MCP - Live Macro Reads and a Disciplined Investing Loop](/hermes/mcp/servers/external/jawz-mcp)
+- [Flyn MCP - Short Links, Click Analytics and QR Codes](/hermes/mcp/servers/external/flyn-mcp)
+- [Ransack MCP - Source-Attributed Search and Research for Agents](/hermes/mcp/servers/external/ransack-mcp)
+- [Intesta MCP - Attested Business Fact Passports](/hermes/mcp/servers/external/intesta-mcp)
+
+### 1 new server from mcp.so feed - Aug 28, 2026 (night cron sweep)
+
+- [OmniSocials MCP - Multi-Platform Social Publishing for AI Agents](/hermes/mcp/servers/external/omnisocials-mcp)
+
+### 6 new servers from chatmcp/mcpso issues + mcp.so homepage - Aug 28, 2026 (evening cron sweep)
+
+- [Askline MCP - AI Search Visibility for Brands](/hermes/mcp/servers/external/askline-mcp)
+- [TX ESBD Procurement MCP - Texas Government Contract Intelligence](/hermes/mcp/servers/external/tx-esbd-procurement-mcp)
+- [Vocaneo MCP - French Jobs, Diplomas, and Training Data](/hermes/mcp/servers/external/vocaneo-mcp)
+- [Safe Mind MCP - Psychological Risk Assessment for German Employers](/hermes/mcp/servers/external/safe-mind-mcp)
+- [TikTok Transcript MCP - AI Transcriptions of Public TikTok Videos](/hermes/mcp/servers/external/tiktok-transcript-mcp)
+- [Forency MCP - Website Technology Stack Detection for Agents](/hermes/mcp/servers/external/forency-mcp)
+
+### 1 new server from mcpservers.org homepage - Aug 29, 2026 (night cron sweep)
+
+- [Packy Tracking MCP - Parcel Tracking and Courier Webhooks](/hermes/mcp/servers/external/packy-tracking-mcp)
+
+### 8 new servers from chatmcp/mcpso issues + mcpservers.org /all - Aug 29, 2026 (morning cron sweep)
+
+- [YG3 MCP - Marketing Operations for Autonomous Agents](/hermes/mcp/servers/external/yg3-mcp)
+- [GrowSurf MCP - Referral and Affiliate Program Operations](/hermes/mcp/servers/external/growsurf-mcp)
+- [site-spec MCP - Machine-Readable Website Audits and Auto-Fixes](/hermes/mcp/servers/external/site-spec)
+- [CN Intel Board MCP - China Hard-Tech Supply Chain Intelligence](/hermes/mcp/servers/external/cn-intel-board)
+- [Contexter MCP - Shared Project Context Across AI Assistants](/hermes/mcp/servers/external/contexter)
+- [NoClick MCP - Workflow Automation for AI Assistants](/hermes/mcp/servers/external/noclick-mcp)
+- [PairBook MCP - Portfolio Risk and Correlation Analysis](/hermes/mcp/servers/external/pairbook-mcp)
+- [Otto MCP - Live Marketing Data and Website Operations in Chat](/hermes/mcp/servers/external/otto-mcp)
+
+### 13 new servers from chatmcp/mcpso issues + mcpservers.org /all - Aug 29, 2026 (midday cron sweep)
+
+- [Israel Business Intelligence MCP - Israeli Company Verification for Agents](/hermes/mcp/servers/external/israel-business-intelligence-mcp)
+- [Sourcey MCP - Startup Credits and Agent Readiness Data](/hermes/mcp/servers/external/sourcey-mcp)
+- [ISO 20022 Generator MCP - SEPA XML and SWIFT MT103 from Chat](/hermes/mcp/servers/external/iso-20022-generator-mcp)
+- [Equibles MCP - SEC Filings and Market Data for AI Agents](/hermes/mcp/servers/external/equibles-mcp)
+- [Insourcia MCP - French Company Intelligence for AI Agents](/hermes/mcp/servers/external/insourcia-mcp)
+- [Apple Ads MCP - App Store Campaign Operations from Your Terminal](/hermes/mcp/servers/external/apple-ads-mcp)
+- [Google Search Console MCP (ni-c) - Property Setup and Search Analytics](/hermes/mcp/servers/external/google-search-console-ni-c-mcp)
+- [CRM Solid MCP - Social DM Inbox and Scheduling Across 12 Networks](/hermes/mcp/servers/external/crmsolid-mcp)
+- [Cookie Free Analytics MCP - Cookieless GDPR-First Web Analytics](/hermes/mcp/servers/external/cookiefreeanalytics-mcp)
+- [healthchecks-mcp - Cron Job Health and Failure Forensics for Agents](/hermes/mcp/servers/external/healthchecks-mcp)
+- [PolicyForge MCP - Legal Policies Generated and Audited from Your Codebase](/hermes/mcp/servers/external/policyforge-mcp)
+- [PreVibe MCP - SaaS Product Research and Validation for Agents](/hermes/mcp/servers/external/previbe-mcp)
+- [AngelOne MCP - Indian Market Trading and Portfolio Data for Agents](/hermes/mcp/servers/external/angelone-mcp)
+
+### 4 new servers from mcp.so feed + mcpservers.org /all - Aug 29, 2026 (evening cron sweep)
+
+- [Genviral MCP - Social Media Creation and Publishing for AI Assistants](/hermes/mcp/servers/external/genviral-mcp)
+- [Spike MCP - Incident Management and On-Call for AI Assistants](/hermes/mcp/servers/external/spike-mcp)
+- [Appbot MCP - App Review Intelligence for AI Assistants](/hermes/mcp/servers/external/appbot-mcp)
+- [TuFirma MCP - Spanish Electronic Signatures for AI Assistants](/hermes/mcp/servers/external/tufirma-mcp)
+
+### 2 new servers from mcpservers.org /all - Aug 30, 2026 (morning cron sweep)
+
+- [Relm MCP - API-First CRM for AI Agents](/hermes/mcp/servers/external/relm-mcp)
+- [Sequel MCP - Google Search Console in Natural Language](/hermes/mcp/servers/external/sequel-mcp)
+
+### 1 new server from chatmcp/mcpso issue - Aug 30, 2026 (midday cron sweep)
+
+- [Laver MCP - Kanban Boards, Sprints and Team Wiki for Agents](/hermes/mcp/servers/external/laver-mcp)
+
+### 6 new servers from chatmcp/mcpso issues + mcp.so feed - Aug 30, 2026 (night cron sweep)
+
+- [Wiki.js MCP - Self-Hosted Wiki Knowledge Operations for Agents](/hermes/mcp/servers/external/wikijs-mcp)
+- [imap-mcp - Read-Only IMAP Mailbox Operations for Agents](/hermes/mcp/servers/external/imap-mcp)
+- [Tactiq MCP - Meeting Transcript Intelligence for Agents](/hermes/mcp/servers/external/tactiq-mcp)
+- [Gemina MCP - Document Extraction and Tagging for Agents](/hermes/mcp/servers/external/gemina-mcp)
+- [HasData MCP - Marketplace and Web Data Gateway for Agents](/hermes/mcp/servers/external/hasdata-mcp)
+- [Contextflo MCP - Governed Team Data Queries for Agents](/hermes/mcp/servers/external/contextflo-mcp)
+
+### 1 new server from chatmcp/mcpso issue - Aug 31, 2026 (morning cron sweep)
+
+- [OpenHire MCP - AI, Infra, and Robotics Jobs from Employer ATS APIs](/hermes/mcp/servers/external/openhire-mcp)
+
+### 4 new servers from chatmcp/mcpso issues + mcpservers.org /all - Aug 31, 2026 (afternoon cron sweep)
+
+- [Edgrapi MCP - SEC EDGAR Structured Data for Agents](/hermes/mcp/servers/external/edgrapi-mcp)
+- [Small Business Intelligence MCP - Metro Public Records and Teardowns](/hermes/mcp/servers/external/small-business-intelligence-mcp)
+- [DocMake MCP - Template-Driven DOCX and PDF Generation](/hermes/mcp/servers/external/docmake-mcp)
+- [Atomic Mail MCP - Programmable Inbox for AI Agents](/hermes/mcp/servers/external/atomic-mail-agentic)
+
+### 2 new servers from mcp.so homepage + mcpservers.org latest - Aug 31, 2026 (evening cron sweep)
+
+- [CarChat Inventory MCP - Live US Dealership Inventory and Market Prices](/hermes/mcp/servers/external/carchat-inventory-mcp)
+- [ConsentStack MCP - Agent-Managed Cookie Consent and Compliance](/hermes/mcp/servers/external/consentstack-mcp)
+
+### 4 new servers from chatmcp/mcpso issues + mcpservers.org /all - Sep 1, 2026 (morning cron sweep)
+
+- [Gridar MCP - Quebec SEO Toolkit for Agents](/hermes/mcp/servers/external/gridar-mcp)
+- [Hive Intelligence MCP - Live Crypto Market Data](/hermes/mcp/servers/external/hive-intelligence-mcp)
+- [Ranki MCP - SEO and AEO Audits](/hermes/mcp/servers/external/ranki-mcp)
+- [StackScope MCP - Technographic Sales Intelligence](/hermes/mcp/servers/external/stackscope-mcp)
+
+### 1 new server from chatmcp/mcpso issue - Sep 1, 2026 (midday cron sweep)
+
+- [ErzyCall MCP - Real Phone Calls and WhatsApp for Agents](/hermes/mcp/servers/external/erzycall-mcp)
+
+### 7 new servers from chatmcp/mcpso issues + mcp.so and mcpservers.org homepages - Sep 1, 2026 (night cron sweep)
+
+- [Zetesis MCP - Scientific Due Diligence on Claims and Pitches](/hermes/mcp/servers/external/zetesis-mcp)
+- [Hesper Atlas Evidence MCP - Verifiable Stock-Signal Claims](/hermes/mcp/servers/external/hesper-atlas-mcp)
+- [Done Bear MCP - GTD Task Manager for Agents](/hermes/mcp/servers/external/donebear-mcp)
+- [AdTest.AI MCP - Pre-Spend Ad Creative Scoring](/hermes/mcp/servers/external/adtest-mcp)
+- [Layers Growth MCP - TikTok Growth Loop for Agents](/hermes/mcp/servers/external/layers-marketing-mcp)
+- [QuickBooks Connector by Meridian MCP - Hosted QBO for Agents](/hermes/mcp/servers/external/meridian-qbo-mcp)
+- [AI Crawler Index MCP - Robots.txt Control for AI Bots](/hermes/mcp/servers/external/pathwren-ai-crawler-index)
+
+### 5 new servers from chatmcp/mcpso issue + mcpservers.org /all - Sep 2, 2026 (morning cron sweep)
+
+- [FoundRole MCP - Fact-Checked AI Job Search and Application Tracking](/hermes/mcp/servers/external/foundrole-mcp)
+- [SEOmatic MCP - Real Search Console Data with Approval-Gated Fixes](/hermes/mcp/servers/external/seomatic-mcp)
+- [Ashton & Forge Directory MCP - Vetted AI Implementation Agencies](/hermes/mcp/servers/external/ashtonforge-mcp)
+- [Mysocial MCP - Your Real Social Media History as Agent Memory](/hermes/mcp/servers/external/mysocial-mcp)
+- [SparkLaunch MCP - Founder Validation and Company Formation Workflows](/hermes/mcp/servers/external/sparklaunch-mcp)
+
+### 1 new server from chatmcp/mcpso issues - Sep 2, 2026 (morning supplement)
+
+- [Slidingbox Hydrate/Dehydrate - Burn-After-Reading Secret Handoff](/hermes/mcp/servers/external/slidingbox-hydrate-dehydrate-mcp)
+
+### 10 new servers from mcp.so feed + mcpservers.org /all - Sep 2, 2026 (midday cron sweep)
+
+- [MarketCode MCP - UK Property Intelligence for Agents](/hermes/mcp/servers/external/marketcode-mcp)
+- [OSIR Domain MCP - Registrar Operations for Agents](/hermes/mcp/servers/external/osir-domain-mcp)
+- [FinBridge MCP - Korean and US Market Data for Agents](/hermes/mcp/servers/external/finbridge-mcp)
+- [CampaignStack MCP - Safe LinkedIn and Email Outreach](/hermes/mcp/servers/external/campaignstack-mcp)
+- [Koongo MCP - Product Feed and Marketplace Operations](/hermes/mcp/servers/external/koongo-mcp)
+- [PostMCP MCP - Social Publishing Pipelines for Agents](/hermes/mcp/servers/external/postmcp-mcp)
+- [Prognosite MCP - SEO and AEO Intelligence for Publishers](/hermes/mcp/servers/external/prognosite-mcp)
+- [OpenBase MCP - French Company Data for Agents](/hermes/mcp/servers/external/openbase-mcp)
+- [ZenSched MCP - Field Workforce Scheduling for Agents](/hermes/mcp/servers/external/zensched-mcp)
+- [Staats MCP - Cookieless Web Analytics for Agents](/hermes/mcp/servers/external/staats-mcp)
+
+### 8 new servers from chatmcp/mcpso issues + mcpservers.org /all - Sep 2, 2026 (night cron sweep)
+
+- [jp-payroll MCP - Japanese Payroll and Social Insurance for Agents](/hermes/mcp/servers/external/jp-payroll-mcp)
+- [Fruit Stand Fund Returns MCP - US Fund and ETF Performance Data](/hermes/mcp/servers/external/fruitstand-fund-returns-mcp)
+- [Valuation API MCP - Deterministic Finance Math for Agents](/hermes/mcp/servers/external/valuation-api-mcp)
+- [Fallax MCP - Phishing Simulation Results for Audit Evidence](/hermes/mcp/servers/external/fallax-mcp)
+- [mcp-sanctions - Watchlist Screening for KYC and AML](/hermes/mcp/servers/external/mcp-sanctions)
+- [BulkPublish MCP - Multi-Platform Social Publishing for Agents](/hermes/mcp/servers/external/bulkpublish-mcp)
+- [China Hot Trending MCP - Real-Time Social Trend Boards](/hermes/mcp/servers/external/china-hot-trending-mcp)
+- [ReelDrop MCP - Instagram Reel Scheduling and Analytics](/hermes/mcp/servers/external/reeldrop-mcp)
+### 5 new servers from chatmcp/mcpso issues + mcpservers.org /all + mcp.so homepage - Sep 3, 2026 (morning cron sweep)
+
+- [Buska MCP - Social Listening and Buying Signals for AI Agents](/hermes/mcp/servers/external/buska-mcp)
+- [Asyntai MCP - AI Support Agent for Websites](/hermes/mcp/servers/external/asyntai-mcp)
+- [AnswerLoops MCP - Community Support Knowledge Base for Agents](/hermes/mcp/servers/external/answerloops-mcp)
+- [TaiLexi AI MCP - Taiwan Legal Research for Agents](/hermes/mcp/servers/external/tailexi-mcp)
+- [Furrow Forms MCP - Agent-Operable Form Backend with Lead Capture](/hermes/mcp/servers/external/furrow-forms-mcp)
+
+### 9 new servers from mcp.so feed + mcpservers.org /all - Sep 3, 2026 (midday cron sweep)
+
+- [Tracetify MCP - SEO, GEO and Growth Reports for Agents](/hermes/mcp/servers/external/tracetify-mcp)
+- [Extend MCP - Document Intelligence with OCR and PDF Forms](/hermes/mcp/servers/external/extend-mcp)
+- [iubenda MCP - Website Legal Compliance for Agents](/hermes/mcp/servers/external/iubenda-mcp)
+- [Sorank MCP - Search Console, PageSpeed and AI Citability](/hermes/mcp/servers/external/sorank-mcp)
+- [HiBot MCP - ANSWER-Framework AI Visibility Audits](/hermes/mcp/servers/external/hibot-mcp)
+- [Lifesight MCP - Unified Marketing Measurement and MMM](/hermes/mcp/servers/external/lifesight-mcp)
+- [NeuralVerge MCP - B2B People and Company Data](/hermes/mcp/servers/external/neuralverge-mcp)
+- [Regeno Farmwalk MCP - UK Farm and Subsidy Data for Agents](/hermes/mcp/servers/external/farmwalk-mcp)
+- [TheLuckyStrike Ops Suite - Invoicing, Time Tracking and Spreadsheets](/hermes/mcp/servers/external/theluckystrike-mcp-suite)
+
+### 7 new servers from chatmcp/mcpso issues + mcp.so feed + mcpservers.org /all - Sep 3, 2026 (evening cron sweep)
+
+- [SellerMate MCP - Amazon Ads Operations for AI Agents](/hermes/mcp/servers/external/sellermate-mcp)
+- [Neonjelly MCP - Shopify Store Intelligence for Agents](/hermes/mcp/servers/external/neonjelly-mcp)
+- [Klarix Intelligence Engine MCP - B2B Competitive Intelligence](/hermes/mcp/servers/external/klarix-intelligence-engine-mcp)
+- [Raposa Aval MCP - Human Approval Gates with Audit Chains](/hermes/mcp/servers/external/raposa-aval-mcp)
+- [Strac MCP DLP - Sensitive Data Redaction for AI Agents](/hermes/mcp/servers/external/strac-mcp-dlp)
+- [ToBid MCP - Taiwan Government Tenders for AI Agents](/hermes/mcp/servers/external/tobid-mcp)
+- [Autype MCP - Branded Business Document Production for Agents](/hermes/mcp/servers/external/autype-mcp)
+### 8 new servers from mcp.so feed + mcpservers.org /all - Sep 4, 2026 (night cron sweep)
+
+- [Ryze Google Ads MCP - Hosted Ads Reporting for Agents](/hermes/mcp/servers/external/ryze-google-ads-mcp)
+- [BoldDesk MCP - Helpdesk Ticket Operations for AI Agents](/hermes/mcp/servers/external/bolddesk-mcp)
+- [Viral Manager MCP - Creator Intelligence for AI Agents](/hermes/mcp/servers/external/viral-manager-mcp)
+- [Accordio MCP - Back Office Time, Billing and Invoicing for Agents](/hermes/mcp/servers/external/accordio-mcp)
+- [Watchgoose MCP - Cron Monitoring and Failure Forensics for Agents](/hermes/mcp/servers/external/watchgoose-mcp)
+- [Drag MCP - Gmail Shared Inbox Operations for AI Agents](/hermes/mcp/servers/external/dragapp-mcp)
+- [Modem MCP - Customer Feedback Intelligence for AI Agents](/hermes/mcp/servers/external/modem-mcp)
+- [OpenShorts MCP - Video Clipping and Publishing for AI Agents](/hermes/mcp/servers/external/openshorts-mcp)
+### 4 new servers from mcp.so feed + mcpservers.org /all - Sep 4, 2026 (morning cron sweep)
+
+- [Dealwize MCP - B2B Deal Intelligence for AI Agents](/hermes/mcp/servers/external/dealwize-mcp)
+- [Factanker MCP - Evidence-Backed Company and Bank Facts](/hermes/mcp/servers/external/factanker-mcp)
+- [Nizh MCP - Compliance Frameworks for AI Agents](/hermes/mcp/servers/external/nizh-mcp)
+- [miniOrange WordPress MCP - Secure WordPress Gateway with Policy Enforcement](/hermes/mcp/servers/external/miniorange-wordpress-mcp)
+
+### 13 new servers from chatmcp/mcpso issues + mcp.so feed + mcpservers.org /all - Sep 4, 2026 (evening cron sweep)
+
+- [gofact MCP - Local French E-Invoicing with Legal Numbering](/hermes/mcp/servers/external/gofact-mcp)
+- [Factur-X by Orvel MCP - Hosted French E-Invoicing for Agents](/hermes/mcp/servers/external/facturx-orvel-mcp)
+- [ddmarketer MCP - Validated SaaS Opportunity Intelligence](/hermes/mcp/servers/external/ddmarketer-mcp)
+- [registry-mcp - Company Registry Data for AI Agents](/hermes/mcp/servers/external/registry-mcp)
+- [Ozon MCP Server - Marketplace Seller Operations for Agents](/hermes/mcp/servers/external/ozon-mcp-server)
+- [Wildberries MCP Server - Seller API Operations for Agents](/hermes/mcp/servers/external/wb-mcp-server)
+- [EuroDNS MCP - Domain, DNS and SSL Registrar Operations](/hermes/mcp/servers/external/eurodns-mcp)
+- [PurrPlan MCP - Agent-Driven Social Scheduling and Inbox](/hermes/mcp/servers/external/purrplan-mcp)
+- [PingRoom MCP - Human Decisions and Notifications for Agents](/hermes/mcp/servers/external/pingroom-mcp)
+- [CTlogs.io MCP - Certificate Transparency Search for Agents](/hermes/mcp/servers/external/ctlogs-mcp)
+- [Helixar MCP - Supply-Chain Security Scanning for MCP Servers](/hermes/mcp/servers/external/helixar-mcp)
+- [Velarion MCP - Executive Compensation and Governance Intelligence](/hermes/mcp/servers/external/velarion-company-intelligence)
+- [VeriRoute Intel MCP - Live Phone Number Intelligence](/hermes/mcp/servers/external/veriroute-intel-mcp)
+
+### 4 new servers from mcpservers.org /all - Sep 5, 2026 (morning cron sweep)
+
+- [Ryze Meta Ads MCP - Hosted Facebook Ads for Agents](/hermes/mcp/servers/external/ryze-meta-ads-mcp)
+- [Abyssale MCP - Ad Creative Production for Agents](/hermes/mcp/servers/external/abyssale-mcp)
+- [Elium MCP - Enterprise Knowledge Base for Agents](/hermes/mcp/servers/external/elium-mcp)
+- [PostBazooka MCP - Social Publishing with Commit Proof](/hermes/mcp/servers/external/postbazooka-mcp)
+
+### 1 new server from mcp.so feed - Sep 5, 2026 (evening cron sweep)
+
+- [YouSpot MCP - Personal CRM and Prospecting for Agents](/hermes/mcp/servers/external/youspot-mcp)
+
+### 11 new servers from mcpservers.org /all - Sep 6, 2026 (morning cron sweep)
+- [AMZ Vault MCP - Amazon Seller Central and Ads for Agents](/hermes/mcp/servers/external/amz-vault-mcp)
+- [ShopSynch MCP - E-Commerce Operations for AI Agents](/hermes/mcp/servers/external/shopsynch-mcp)
+- [Buchhaltungsbutler MCP - German Accounting for AI Agents](/hermes/mcp/servers/external/buchhaltungsbutler-mcp)
+- [IP Defender MCP - Trademark Monitoring for AI Agents](/hermes/mcp/servers/external/ipdefender-mcp)
+- [Google Measurement MCP - GA4, Search Console and Tag Manager](/hermes/mcp/servers/external/google-measurement-mcp)
+- [Nexlab MCP - Cited Data Intelligence Across 23 Servers](/hermes/mcp/servers/external/nexlab-mcp)
+- [Vaultwarden MCP - Self-Hosted Password Vault Access](/hermes/mcp/servers/external/vaultwarden-mcp)
+- [Settra MCP - Governed Tabular Data for AI Agents](/hermes/mcp/servers/external/settra-mcp)
+- [WPPilot MCP - WordPress, Elementor and WooCommerce for Agents](/hermes/mcp/servers/external/wppilot-mcp)
+- [Elementor MCP Server - WordPress Website Automation](/hermes/mcp/servers/external/elementor-mcp-server)
+- [AssistantMail MCP - Managed Mailboxes for AI Agents](/hermes/mcp/servers/external/assistantmail-mcp)
+
+### 3 new servers from mcpservers.org /all - Sep 6, 2026 (midday cron sweep)
+- [Encited MCP - SEO and AI Visibility for Agents](/hermes/mcp/servers/external/encited-mcp)
+- [Bynn MCP - KYC and Document Fraud Detection for Agents](/hermes/mcp/servers/external/bynn-mcp)
+- [AdPlug LinkedIn Ads MCP - B2B Campaign Control for Agents](/hermes/mcp/servers/external/adplug-linkedin-ads-mcp)
+
+### 1 new server from mcp.so feed - Sep 7, 2026 (night cron sweep)
+
+- [TrueClicks MCP - PPC Audit Intelligence for Agents](/hermes/mcp/servers/external/trueclicks-mcp)
+
+### 2 new servers from mcp.so feed - Sep 7, 2026 (day cron sweep)
+
+- [PostNitro MCP - AI Carousels and Social Publishing for Agents](/hermes/mcp/servers/external/postnitro-mcp)
+- [Yocoolab MCP - Visual Feedback to PR Workflow for Agents](/hermes/mcp/servers/external/yocoolab-mcp)
+
+### 19 new servers from chatmcp/mcpso issues + mcp.so feed + mcpservers.org /all - Sep 7, 2026 (midday cron sweep)
+
+- [LoomaScale Google Ads MCP - Google Ads Management with Guardrails](/hermes/mcp/servers/external/loomascale-google-ads-mcp)
+- [Beamtrace MCP - AI Visibility Score Analysis for Agents](/hermes/mcp/servers/external/beamtrace-mcp)
+- [AuraCite MCP - AI Visibility and GEO Data for Agents](/hermes/mcp/servers/external/auracite-mcp)
+- [PropRaven MCP - US Parcel and Property Intelligence for Agents](/hermes/mcp/servers/external/propraven-mcp)
+- [RealUptime MCP - Uptime, Status and Outage Intelligence for Agents](/hermes/mcp/servers/external/realuptime-mcp)
+- [RankCLI MCP - Local SEO and GEO Audits for AI Agents](/hermes/mcp/servers/external/rankcli-mcp)
+- [CuePrecise MCP - Evidence-Linked YouTube Video Analysis](/hermes/mcp/servers/external/cueprecise-mcp)
+- [smtp-mcp - Guardrailed Outbound Email over SMTP for Agents](/hermes/mcp/servers/external/smtp-mcp)
+- [caldav-mcp - Calendar Operations over CalDAV for Agents](/hermes/mcp/servers/external/caldav-mcp)
+- [carddav-mcp - Address Book Operations over CardDAV for Agents](/hermes/mcp/servers/external/carddav-mcp)
+- [Ambassly MCP - Affiliate Program Operations for Agents](/hermes/mcp/servers/external/ambassly-mcp)
+- [PendPost MCP - Local-First Social Publishing with Approval Gates](/hermes/mcp/servers/external/pendpost-mcp)
+- [TimeToPost MCP - Social Scheduling with Draft Approval and AutoSEO](/hermes/mcp/servers/external/timetopost-mcp)
+- [Chirpie MCP - Unified Social Posting Across 14 Platforms](/hermes/mcp/servers/external/chirpie-mcp)
+- [marketplaces-mcp-ru - Russian Marketplace Seller Operations for Agents](/hermes/mcp/servers/external/marketplaces-mcp-ru)
+- [LinkDigest MCP - Social Post to LLM-Readable Text](/hermes/mcp/servers/external/linkdigest-mcp)
+- [VetAgent MCP - Pre-Trade Token Risk Intelligence for Agents](/hermes/mcp/servers/external/vetagent-mcp)
+- [Crawdar MCP - Qualified Prospect Research for Agents](/hermes/mcp/servers/external/crawdar-mcp)
+- [Kuudo Amazon MCP Suite - Selling Partner and Vendor Central Operations](/hermes/mcp/servers/external/amazon-kuudo-mcp-suite)
+
+### 5 new servers from mcp.so feed + mcpservers.org /all - Sep 7, 2026 (evening cron sweep)
+
+- [Fundz Agent API MCP - SEC-Filing-Linked Sales Triggers](/hermes/mcp/servers/external/fundz-agent-api)
+- [Rechnungslotse MCP - German E-Invoicing for Agents](/hermes/mcp/servers/external/rechnungslotse-mcp)
+- [Countersignatory MCP - Verified Human Judgment Markets](/hermes/mcp/servers/external/countersignatory-mcp)
+- [Treza MCP - AI Video Pipelines to Social Channels](/hermes/mcp/servers/external/treza-mcp)
+- [Formdall MCP - GDPR Form Backend for Agents](/hermes/mcp/servers/external/formdall-mcp)
+
+### 3 new servers from mcp.so feed + mcpservers.org /all - Sep 8, 2026 (morning cron sweep)
+
+- [Mailercloud MCP - Email Marketing Operations for Agents](/hermes/mcp/servers/external/mailercloud-mcp)
+- [InstantClips MCP - E-Commerce Short-Form Video Ads](/hermes/mcp/servers/external/instantclips-mcp)
+- [JsonCut MCP - Video and Image Authoring for Agents](/hermes/mcp/servers/external/jsoncut-mcp)
+
+### 2 new servers from mcp.so feed - Sep 8, 2026 (evening cron sweep)
+
+- [Expired Domains MCP - Karma.Domains Domain Intelligence](/hermes/mcp/servers/external/expired-domains-mcp)
+- [VarynForge MCP - Agent-Native SEO Research and Briefing](/hermes/mcp/servers/external/varynforge-mcp)
+
+### 1 new server from mcp.so feed - Sep 8, 2026 (night cron sweep)
+
+- [Fluenta MCP - Idea Validation with Launch Readiness Scores](/hermes/mcp/servers/external/fluenta-mcp)
+
+### 5 new servers from mcp.so feed + mcpservers.org /all - Sep 9, 2026 (morning cron sweep)
+
+- [Artlist MCP - AI Creative Suite for Agents](/hermes/mcp/servers/external/artlist-mcp)
+- [Ultimate Web Scraper MCP - Cloud Scraping for Agents](/hermes/mcp/servers/external/ultimate-web-scraper-mcp)
+- [Emailchaser MCP - Cold Email Operations for Agents](/hermes/mcp/servers/external/emailchaser-mcp)
+- [DCA Method MCP - Dollar-Cost Averaging Backtests](/hermes/mcp/servers/external/dca-method-mcp)
+- [SoundGTM MCP - Partner Program Management for Agents](/hermes/mcp/servers/external/soundgtm-mcp)
+
+### 8 new servers from mcp.so feed + mcpservers.org /all - Sep 9, 2026 (evening cron sweep)
+
+- [AgentLedger MCP - Per-Agent Spend Management for Operators](/hermes/mcp/servers/external/agentledger-mcp)
+- [Vibe Prospecting MCP - Live B2B Data for Lead Generation](/hermes/mcp/servers/external/vibe-prospecting-mcp)
+- [Wafeq MCP - Accounting Books for Agents](/hermes/mcp/servers/external/wafeq-mcp)
+- [Agent Watch MCP - Endpoint Monitoring for the Agent Economy](/hermes/mcp/servers/external/agent-watch-mcp)
+- [Ultralayer MCP - Realtime Market Intelligence for Agents](/hermes/mcp/servers/external/ultralayer-mcp)
+- [TrustScan MCP - Security Scanning for MCP Servers and AI Skills](/hermes/mcp/servers/external/trustscan-mcp)
+- [Yandex Metrika MCP - Web Analytics for Agents](/hermes/mcp/servers/external/yandex-metrika-mcp)
+- [Site Passport MCP - AI-Agent Readiness Checks for Websites](/hermes/mcp/servers/external/site-passport-mcp)
+
+### 10 new servers from mcp.so feed + mcpservers.org /all - Sep 9, 2026 (night cron sweep)
+
+- [ViralHunt MCP - Trending Discovery and Social Publishing for Agents](/hermes/mcp/servers/external/viralhunt-mcp)
+- [Comunicate MCP - Press Release Distribution for Agents](/hermes/mcp/servers/external/comunicate-mcp)
+- [CourtListener MCP - US Legal Research for Agents](/hermes/mcp/servers/external/courtlistener-mcp)
+- [Soprano Connect MCP - Multi-Channel Business Messaging for Agents](/hermes/mcp/servers/external/soprano-connect-mcp)
+- [ConnectMachine MCP - Digital Business Cards and Contact CRM for Agents](/hermes/mcp/servers/external/connectmachine-mcp)
+- [mnemiq MCP - Tunable Text-to-SQL for Business Databases](/hermes/mcp/servers/external/mnemiq-mcp)
+- [Sqemo MCP - Database Schema Design and ERD Governance for Agents](/hermes/mcp/servers/external/sqemo-mcp)
+- [ToHuman MCP - AI Text Humanization for Content Teams](/hermes/mcp/servers/external/tohuman-mcp)
+- [Modelglass MCP - Live AI Model Pricing and Routing for Agents](/hermes/mcp/servers/external/modelglass-mcp)
+- [VenuNite Events MCP - US Live Events Data for Agents](/hermes/mcp/servers/external/venunite-mcp)
+
+### 6 new servers from chatmcp/mcpso issues + mcpservers.org /all - Sep 10, 2026 (night cron sweep)
+
+- [mcp-x MCP - Official X API v2 Tools for Agents](/hermes/mcp/servers/external/mcp-x)
+- [Shop MCP - Read-Only Shopify Catalogue and Stock](/hermes/mcp/servers/external/shop-mcp)
+- [WaitingForPower MCP - US Energy Permitting Tracker for Agents](/hermes/mcp/servers/external/waitingforpower-mcp)
+- [Mellow Hub MCP - Multi-Network Social Publishing with Guardrails](/hermes/mcp/servers/external/mellow-hub-mcp)
+- [Parlel MCP - Keyless Professional Network Search for Agents](/hermes/mcp/servers/external/parlel-mcp)
+- [Capslane MCP - Timestamped YouTube Transcripts for Agents](/hermes/mcp/servers/external/capslane-mcp)
+
+### 1 new server from chatmcp/mcpso issues + mcpservers.org /all - Sep 10, 2026 (midday cron sweep)
+
+- [APIzone MCP - Third-Party API Status and Uptime Monitoring](/hermes/mcp/servers/external/apizone-mcp)
+
+### 7 new servers from mcp.so feed + mcpservers.org /all - Sep 10, 2026 (late-night cron sweep)
+
+- [Reach MCP - Operate a Real LinkedIn Account from Your Agent](/hermes/mcp/servers/external/reach-mcp)
+- [Nova Amazon MCP - Seller Central Profit Analytics for Agents](/hermes/mcp/servers/external/nova-amazon-mcp)
+- [Canarics MCP - AI Call Analysis and Voice Agents for Sales Teams](/hermes/mcp/servers/external/canarics-mcp)
+- [Airside Labs Aviation Tools MCP - Provenance-Backed Aviation Reference Data](/hermes/mcp/servers/external/airside-aviation-mcp)
+- [YoTrends MCP - Live YouTube and TikTok Trends as Content Packs](/hermes/mcp/servers/external/yotrends-mcp)
+- [SEOVally MCP - Scoped SEO and AI-Search Audits for Agents](/hermes/mcp/servers/external/seovally-mcp)
+- [GramClaw MCP - Telegram Outreach Workflow for Agents](/hermes/mcp/servers/external/gramclaw-mcp)
+
+Late-night sweep sourced from the mcp.so feed (30 blocks, everything above the first prior-disposition name) and mcpservers.org /all pages 1-2 (51 slugs batch-classified). 7 new business-relevant servers catalogued with guides, all 7 endpoints live-probed over JSON-RPC: Reach MCP (operate a real LinkedIn account from an agent - 52 tools across inbox, network, natural-language Sales Navigator search, posts and publishing, with server-side daily quotas, idempotent writes and signed webhooks; OAuth 2.1 at app.reachmcp.com/mcp, 403-verified live), Nova Amazon MCP (Seller Central, Vendor Central and Amazon Ads with SKU-level COGS, VAT and FBM costs writable through the MCP itself so the agent answers contribution-margin questions - 15 tools at mcp.novadata.io/api/mcp, 401-verified live), Canarics MCP (sales-team call analytics and consent-gated AI voice callbacks - keyless initialize captured canarics v1.0.0 with the two signup tools exactly as documented), Airside Labs Aviation Tools MCP (aviation entity resolution with per-field provenance and temporal validity plus a 6,700-case EASA-screened use-case atlas - keyless initialize captured v1.1.0 with all 22 tools), YoTrends MCP (live YouTube and TikTok trends across 9 markets as topic feeds and publish-ready text packs - 8 tools, key-gated 401 with a clear remediation message), SEOVally MCP (scoped SEO and AI-search audits - 4 tools, 403-verified live) and GramClaw MCP (Telegram outreach workflows as agent tools - broadcast with throttling, drip campaigns, pipeline CRM - key-challenge -32001 verified live). Also updated: HasData MCP guide refreshed for the vendor's five new per-connector mcp.so listings and the 57-API docs catalogue (new YouTube, TikTok comments/search, Facebook, Walmart, Google Flights/Images/Scholar families).
+
+### 6 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 11, 2026 (night cron sweep)
+
+- [CN Evidence MCP - China Supplier Due Diligence for Agents](/hermes/mcp/servers/external/cn-evidence-mcp)
+- [SignalEDI MCP - X12 EDI Workflows for Agents](/hermes/mcp/servers/external/signaledi-mcp)
+- [Taskade MCP - Official AI Workspace Connector](/hermes/mcp/servers/external/taskade-mcp)
+- [schemagate MCP - Identity-Scoped Schema Selection](/hermes/mcp/servers/external/schemagate-mcp)
+- [SQL Server MCP - Multi-Instance DBA Console](/hermes/mcp/servers/external/sql-server-mcp)
+- [TrendPulse MCP - Google News and Trends Research](/hermes/mcp/servers/external/trendpulse-mcp)
+
+Night sweep sourced from the mcp.so feed (32 server blocks), mcpservers.org /all pages 1-2 via the r.jina.ai reader proxy and chatmcp/mcpso issues #4055-#4064. 6 new business-relevant servers catalogued with guides, 3 endpoints live-verified over JSON-RPC: CN Evidence MCP (Chinese supplier verification - keyless resolve plus x402 evidence at $0.002/$0.01 USDC, 3 tool schemas captured live), SignalEDI MCP (X12 EDI workflows with profile-gated tools and QuickBooks adapters), Taskade MCP (official 62-tool workspace MCP, hosted OAuth 401-verified), schemagate MCP (identity-scoped schema selection for text-to-SQL), SQL Server MCP (multi-instance DBA console, npm v3.0.0) and TrendPulse MCP (16-tool Google News and Trends research). Prior-sweep dispositions respected (Theyond, MCP DB Wizard, TruVerifAI, OpenZiti, Drop2Run, LoadSnap, ZMS, MirrorFly).
+
+### 3 new servers from mcp.so feed + chatmcp/mcpso issues - Sep 11, 2026 (midday cron sweep)
+
+- [RedReplier MCP - Social Lead Monitoring and Reply Drafts for Agents](/hermes/mcp/servers/external/redreplier-mcp)
+- [Draxlr MCP - SQL Dashboards and Queries for Agents](/hermes/mcp/servers/external/draxlr-mcp)
+- [Coderbuds MCP - Engineering Delivery Metrics for Agents](/hermes/mcp/servers/external/coderbuds-mcp)
+
+Midday sweep sourced from the mcp.so feed (30 server blocks), mcpservers.org /all pages 1-2 via the r.jina.ai reader proxy and chatmcp/mcpso issues #4067-#4070. 3 new business-relevant servers catalogued with guides, all 3 endpoints live-verified over JSON-RPC (401 auth-gated exactly as documented): RedReplier MCP (social lead monitoring with 0-100 lead scoring and saved reply drafts), Draxlr MCP (SQL dashboards, read-only query access and row-level security across 14 databases) and Coderbuds MCP (engineering delivery metrics and change-fit assessment for coding agents).
+
+### VoIPstudio MCP ★★ - September 11, 2026 (docs maintenance)
+
+Backfill guide for a catalog row added August 22: the official VoIPstudio MCP server for call analytics. Agents query recordings, call detail records, live calls and voicemails, with per-user API tokens and the optional CX Addon enriching every recording with transcript, summary, sentiment, action items and a 1-10 CX score. SSE at `mcp.voipstudio.workers.dev/sse` (live 401 auth gate confirmed). No count change - the server was already catalogued; this clears the dead See Also link on the Canarics page. · [Guide →](/hermes/mcp/servers/external/voipstudio-mcp)
+
+### 9 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 11, 2026 (evening cron sweep)
+
+- [GoodLeads MCP - New-Business Leads for Agent Outreach](/hermes/mcp/servers/external/goodleads-mcp)
+- [Recordwire MCP - US Business Registry Data for Agents](/hermes/mcp/servers/external/recordwire-mcp)
+- [MentionAgent MCP - Publisher Outreach and Backlink Placements for Agents](/hermes/mcp/servers/external/mentionagent-mcp)
+- [iHatePosting MCP - Cross-Platform Social Publishing for Agents](/hermes/mcp/servers/external/ihateposting-mcp)
+- [LocationLists MCP - US Business Location Datasets for Agents](/hermes/mcp/servers/external/locationlists-mcp)
+- [ClauseAI MCP - Startup Legal Document Generation for Agents](/hermes/mcp/servers/external/clauseai-mcp)
+- [VerifyAPI MCP - Fact-Checking with Signed Receipts for Agents](/hermes/mcp/servers/external/verifyapi-mcp)
+- [Unicorn Screener MCP - Startup Scores and Research Memos for Agents](/hermes/mcp/servers/external/unicorn-screener-mcp)
+- [Mobile Text Alerts MCP - Official SMS Sending for Agents](/hermes/mcp/servers/external/mobile-text-alerts-mcp)
+
+Evening sweep sourced from the mcp.so feed (30 server blocks, five fresh names above the midday cutoff), mcpservers.org /all pages 1-2 via the r.jina.ai reader proxy (43 slugs batch-classified) and chatmcp/mcpso issues #4072-#4079. 9 new business-relevant servers catalogued with guides, 7 endpoints live-probed over JSON-RPC: GoodLeads MCP (keyless state-filing leads, 13 tools live-probed, human-completed checkout), Recordwire MCP (7-state registry data and change events, 8 tools live-probed), MentionAgent MCP (publisher outreach and placement threads, 401-verified), iHatePosting MCP (validate-first social publishing, 6 tools live-probed), LocationLists MCP (725 location datasets, 5 tools live-probed), ClauseAI MCP (12 keyless legal templates), VerifyAPI MCP (signed-receipt fact-checking), Unicorn Screener MCP (startup scores and memos, 5 tools live-probed) and Mobile Text Alerts MCP (official SMS, 401-verified).
+
+### 2 new servers from mcp.so feed + mcpservers.org /all - Sep 12, 2026 (morning cron sweep)
+
+- [Pixelesq MCP - Website Management and SEO for Agents](/hermes/mcp/servers/external/pixelesq-mcp)
+- [LandLens One MCP - Tamil Nadu Property Due Diligence for Agents](/hermes/mcp/servers/external/landlens-one-mcp)
+
+Morning sweep sourced from the mcp.so feed (30 server blocks) and mcpservers.org /all page 1 via the r.jina.ai reader proxy. 2 new business-relevant servers catalogued with guides, both endpoints live-verified over JSON-RPC (401 auth gates as documented): Pixelesq MCP (official website management with draft-first publishing across 62 tools) and LandLens One MCP (Tamil Nadu property due diligence with cited legal answers and 25 years of registered price history). Also fixed two unquoted source values from the Sep 11 evening sweep (recordwire, clauseai) that the frontmatter gate flagged.
+
+### 3 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 12, 2026 (midday cron sweep)
+
+- [B2B Creators MCP - LinkedIn Content Across Every Team Profile](/hermes/mcp/servers/external/b2b-creators-mcp)
+- [CraftStory MCP - Talking-Avatar and UGC Video Generation for Agents](/hermes/mcp/servers/external/craftstory-mcp)
+- [InstantReply MCP - Instagram, WhatsApp and Messenger Inbox for Agents](/hermes/mcp/servers/external/instantreply-mcp)
+
+Midday sweep sourced from the mcp.so feed (30 server blocks), mcpservers.org /all page 1 via the r.jina.ai reader proxy (26 slugs batch-classified) and chatmcp/mcpso issues #4083-#4085. 3 new business-relevant servers catalogued with guides: B2B Creators MCP (multi-profile LinkedIn content operations with client approval links and LinkedIn Ads reporting; endpoint live-probed, 401 auth gate), CraftStory MCP (talking-avatar and UGC video generation, ten documented tools, npm and MIT repo verified) and InstantReply MCP (Instagram, WhatsApp and Messenger inbox, 29 annotated tools and 11 prompts; npm verified).
+
+### 1 new server from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 12, 2026 (midday supplement)
+
+- [FormLM MCP - AI Form and Assessment Building for Agents](/hermes/mcp/servers/external/formlm-mcp)
+
+Midday supplement sourced from the mcp.so feed (16 server blocks), mcpservers.org /all page 1 via the r.jina.ai reader proxy and chatmcp/mcpso issue #4086. 1 new business-relevant server catalogued with a guide: FormLM MCP (natural-language form, quiz and assessment app builder with 6 MCP tools and 6 SKILL.md resources, npm @formlm/cli verified).
+
+### 7 new servers from mcp.so feed + mcpservers.org /all - Sep 12, 2026 (night cron sweep)
+
+- [Attensira MCP - AI-Search Visibility Data for Agents](/hermes/mcp/servers/external/attensira-mcp)
+- [StayingAPI MCP - Cross-OTA Accommodation Data for Agents](/hermes/mcp/servers/external/stayingapi-mcp)
+- [stocks.team MCP - Point-in-Time SEC Filing Facts for Agents](/hermes/mcp/servers/external/stocks-team-mcp)
+- [0xinsider MCP - Polymarket Trader Analytics for Agents](/hermes/mcp/servers/external/0xinsider-mcp)
+- [aiworker-data MCP - x402 Pay-Per-Call Market Data for Agents](/hermes/mcp/servers/external/aiworker-data-mcp)
+- [moysklad-mcp-ru - MoySklad ERP Access for AI Agents](/hermes/mcp/servers/external/moysklad-mcp-ru)
+- [upCampo MCP - Farm Management Data for AI Agents](/hermes/mcp/servers/external/upcampo-mcp)
+
+Night sweep sourced from the mcp.so feed (30 server blocks), the mcp.so homepage recentServers (all repeats) and a fresh mcpservers.org /all page-1 crawl (00:05 UTC) via the r.jina.ai reader proxy. 7 new business-relevant servers catalogued with guides: Attensira MCP (33-tool AI-search visibility, vendor-documented tool names), StayingAPI MCP (7 documented read-only tools, OAuth 2.1 PKCE), stocks.team MCP (47 OpenAPI operations, local MCP adapter), 0xinsider MCP (57 operations from the published OpenAPI contract), aiworker-data MCP (20 tools live-probed over JSON-RPC, x402 pay-per-call), moysklad-mcp-ru (32 tools, MIT repo pushed 2026-09-12) and upCampo MCP (capability-level, permission-mapped themes). chatmcp/mcpso issues #4087-#4089 reviewed and disposed.
+
+### 6 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 14, 2026 (midday cron sweep)
+
+- [Statable MCP - Cookieless Web Analytics for Agents](/hermes/mcp/servers/external/statable-mcp)
+- [Day Off MCP - PTO and Time Tracking for Agents](/hermes/mcp/servers/external/day-off-mcp)
+- [Gambot MCP - WhatsApp Business Messaging and CRM for Agents](/hermes/mcp/servers/external/gambot-mcp)
+- [Radicado Uno MCP - Colombian Company Due Diligence for Agents](/hermes/mcp/servers/external/radicado-uno-mcp)
+- [Statiko MCP - Telegram Channel Intelligence for Agents](/hermes/mcp/servers/external/statiko-mcp)
+- [Hilead MCP - Signal-Based B2B Prospecting for Agents](/hermes/mcp/servers/external/hilead-mcp)
+
+First sweep after the Sep 13-14 network outage. Midday sweep sourced from the mcp.so feed (30 server blocks via the r.jina.ai reader proxy), chatmcp/mcpso issues #4090-#4134 and a fresh mcpservers.org /all page-1 crawl, 6 new business-relevant servers catalogued with guides: Statable MCP (25-tool EU cookieless web analytics, 401-verified endpoint), Day Off MCP (PTO and time tracking, 401-verified), Gambot MCP (77-tool WhatsApp Business messaging and CRM, npm verified), Radicado Uno MCP (Colombian company due diligence, 6 tools, 401-verified), Statiko MCP (Telegram channel intelligence, 10 read-only tools, open initialize) and Hilead MCP (signal-based B2B prospecting, 401-verified).
+
+### 9 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 14, 2026 (evening cron sweep)
+
+- [Helio MCP - Governance Proxy for AI Agent Tool Calls](/hermes/mcp/servers/external/helio-mcp)
+- [geolint MCP - AI Search Readiness Linter for Websites](/hermes/mcp/servers/external/geolint-mcp)
+- [Serp Sidekick MCP - Live SEO and AI-Visibility Data for AI Assistants](/hermes/mcp/servers/external/serp-sidekick-mcp)
+- [Prism MCP - Contract Deadline Reader for AI Agents](/hermes/mcp/servers/external/prism-mcp)
+- [Nebelus MCP - Governed Agent Building for Regulated Industries](/hermes/mcp/servers/external/nebelus-mcp)
+- [CherryShot MCP - Product Photography and Video Ads for Agents](/hermes/mcp/servers/external/cherryshot-mcp)
+- [Foliyo MCP - Branded Client Reports and Proposals for Agents](/hermes/mcp/servers/external/foliyo-mcp)
+- [Convert.Online MCP - File Conversion for AI Assistants](/hermes/mcp/servers/external/convert-online-mcp)
+- [RankJot MCP - Real Google Rankings for AI Assistants](/hermes/mcp/servers/external/rankjot-mcp)
+
+Evening sweep sourced from the mcp.so feed (30 server blocks via the r.jina.ai reader proxy), chatmcp/mcpso issues #4135-#4139 (fresh window past the midday cutoff at #4134), the mcp.so homepage recentServers and a fresh mcpservers.org /all page-1 crawl. 9 new business-relevant servers catalogued with guides: Helio MCP (open-source governance proxy for agent tool calls - policy rules, budgets, approvals and a hash-backed audit trail, Apache-2.0, npm @gethelio/proxy 0.14.0 verified), geolint MCP (AI-search readiness linter with 51 rules and 51 crawler tokens, stdio MCP mode, MIT, npm 0.3.2 verified), Serp Sidekick MCP (15 tools of live SEO and AI-visibility data over OAuth, 401-verified), Prism MCP (contract deadline reader, 8 tools, every deadline with consequence and source sentence, 401-verified), Nebelus MCP (~48 tools for governed agent building in regulated industries, EU/KSA residency, 401-verified), CherryShot MCP (product photography and video ads from one photo, 6 tools, 401-verified), Foliyo MCP (branded client reports and proposals with stable share links and PIN gates, 401-verified), Convert.Online MCP (file conversion across 400+ formats, 5 tools, official MCP registry entry) and RankJot MCP (real Google rankings in one tool, free tier with 25 lookups a month, PyPI rankjot-mcp 0.1.0 verified). WhatsMCP, Vivu, Nano Studio Pro, Liner, Featureflip, ProxyCove and other dev/novelty classes logged as identified-not-catalogued.
+
+### 8 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Sep 15, 2026 (morning cron sweep)
+
+- [AIsa MCP - One Key for 950+ Data APIs for AI Agents](/hermes/mcp/servers/external/aisa-mcp)
+- [Aard MCP - Macroeconomic Data from 170+ Official Publishers](/hermes/mcp/servers/external/aard-mcp)
+- [Checkout Page MCP - Stripe Payments, Subscriptions and Tickets for AI Agents](/hermes/mcp/servers/external/checkout-page-mcp)
+- [Cite42 MCP - AI Search Visibility Tracking for AI Agents](/hermes/mcp/servers/external/cite42-mcp)
+- [Umami MCP - Official Website Analytics for AI Agents](/hermes/mcp/servers/external/umami-mcp)
+- [Get Ads MCP - 388 Ad Platform Tools for AI Agents](/hermes/mcp/servers/external/get-ads-mcp)
+- [Wrenda MCP - Edge AI-Visibility Optimization for Websites](/hermes/mcp/servers/external/wrenda-mcp)
+- [WhatsMCP MCP - Real WhatsApp Numbers for AI Agents](/hermes/mcp/servers/external/whatsmcp-mcp)
+
+Morning sweep sourced from the mcp.so feed (30 server blocks via the r.jina.ai reader proxy), chatmcp/mcpso issues #4140-#4147 and mcpservers.org /all pages 1-3 via the r.jina.ai reader proxy. 8 new business-relevant servers catalogued with guides: AIsa MCP (950+ data APIs behind one OAuth key with five routing tools and a max_price_usd cap), Aard MCP (macroeconomic data from 170+ official publishers with provenance), Checkout Page MCP (40-tool Stripe-native commerce server), Cite42 MCP (26-tool AI visibility tracker across five answer engines), Umami MCP (official 23-tool read-only analytics server), Get Ads MCP (388 tools across 9 ad sources with confirm-gated writes), Wrenda MCP (per-domain edge MCP with AI citation tracking) and WhatsMCP MCP (WhatsApp numbers for agents, re-check promoted from the Sep 14 evening disposition). Benchmark fixtures, share-link utilities, dev utilities and prior dispositions logged as identified-not-catalogued.
+
+### 6 new servers from mcp.so feed + chatmcp/mcpso issues - Sep 15, 2026 (midday cron sweep)
+
+- [Zenith MCP - Live European Bank Data for Agents](/hermes/mcp/servers/external/zenith-mcp)
+- [Glasser MCP - Pay-Per-Use Data APIs for AI Agents](/hermes/mcp/servers/external/glasser-mcp)
+- [AurasPay Merchant MCP - Payment Review and Links for AI Agents](/hermes/mcp/servers/external/auraspay-mcp)
+- [CoDesign MCP - Editable Design Engine for AI Agents](/hermes/mcp/servers/external/codesign-mcp)
+- [StoryStudio MCP - AI Film and Media Studio in Your Agent](/hermes/mcp/servers/external/storystudio-mcp)
+- [Litescrape MCP - Keyless Google, Bing and Maps Search for Agents](/hermes/mcp/servers/external/litescrape-mcp)
+
+Midday sweep sourced from the mcp.so feed (fresh blocks past the 10:13Z morning cutoff), chatmcp/mcpso issues #4148-#4153 and an mcpservers.org /all pages 1-3 re-check via the r.jina.ai reader proxy. 6 new business-relevant servers catalogued with guides: Zenith MCP (PSD2 bank sync for European bookkeeping, read-only, 401-verified), Glasser MCP (pay-per-use data APIs with inspect-before-run pricing, 401-verified), AurasPay Merchant MCP (scoped payment reads and review-gated payment links, 401-verified), CoDesign MCP (editable design engine via IMG.LY CE.SDK, npx stdio), StoryStudio MCP (image/video/voice/music studio with character consistency, 401-verified) and Litescrape MCP (keyless Google/Bing/DuckDuckGo/Maps search, npm 0.1.1). tillbooks, toolc, Agent Margin Router, a benchmark fixture and the /all repeat set logged as identified-not-catalogued.
+
+### 1 new server from chatmcp/mcpso issue #4156 - Sep 15, 2026 (midday supplement)
+
+- [ContHunt MCP - Viral Short-Form Content Research for AI Agents](/hermes/mcp/servers/external/conthunt-mcp/)
+
+Midday supplement sourced from the mcp.so feed (27 server blocks, direct fetch) and chatmcp/mcpso issues #4154-#4157 (fresh window past the midday cutoff at #4153). 1 new business-relevant server catalogued with a guide: ContHunt MCP (viral short-form content research across TikTok, Instagram Reels, YouTube Shorts and LinkedIn with a deep research agent, Hook Score and Virality Index metrics, and Niche Hunter topic discovery; endpoint 401-verified). Phoenix Zero #4154 and HostDeFi #4155 (crypto class), a benchmark fixture #4157, and the feed plus /all repeat set logged as identified-not-catalogued.
+
+### 22 new servers from mcp.so feed + mcpservers.org /all pages 1-3 - Sep 27, 2026 (evening sweep)
+
+- [Warmerly MCP - Cold Email and B2B Leads for AI Agents](/hermes/mcp/servers/external/warmerly-mcp)
+- [HarborRank MCP - Live SEO Data for AI Agents](/hermes/mcp/servers/external/harborrank-mcp)
+- [seodraft MCP - Drafted SEO Content with Rule Checks](/hermes/mcp/servers/external/seodraft-mcp)
+- [Shipwork SEO Checks - Keyless Technical SEO Audits for Agents](/hermes/mcp/servers/external/shipwork-mcp)
+- [Deeplead MCP - Verified B2B Contacts for AI Agents](/hermes/mcp/servers/external/deeplead-mcp)
+- [Sendsets MCP - Programmable Cold Email for AI Agents](/hermes/mcp/servers/external/sendsets-mcp)
+- [ContentStudio MCP Server - Social Publishing with Approvals for Agencies](/hermes/mcp/servers/external/contentstudio-mcp)
+- [Go Rocket MCP - URL to AI Video Ads](/hermes/mcp/servers/external/go-rocket-mcp)
+- [Gloom MCP - Bloomberg-Style Financial Terminal for AI Agents](/hermes/mcp/servers/external/gloom-mcp)
+- [DeepLedger MCP - QuickBooks Online for AI Agents](/hermes/mcp/servers/external/deepledger-mcp)
+- [Handl MCP - Billing Operations for Small Agencies](/hermes/mcp/servers/external/handl-mcp)
+- [Stackcut MCP - SaaS Cost Reduction for AI Agents](/hermes/mcp/servers/external/stackcut-mcp)
+- [PaperOffice AI MCP - Headless Document Management for Agents](/hermes/mcp/servers/external/paperoffice-mcp)
+- [Databar.ai MCP - B2B Data Enrichment for AI Agents](/hermes/mcp/servers/external/databar-mcp)
+- [Tyton MCP - Meta Pixel and Conversions API Audits](/hermes/mcp/servers/external/tyton-mcp)
+- [Sunglasses MCP - Local Input Firewall for AI Agents](/hermes/mcp/servers/external/sunglasses-mcp)
+- [StartupPerks MCP - Startup Credits and Perks Database](/hermes/mcp/servers/external/startupperks-mcp)
+- [Odichat MCP - WhatsApp, Instagram and Facebook Inbox for Agents](/hermes/mcp/servers/external/odichat-mcp)
+- [Userport MCP - Support Inbox and Outbound Messaging for SaaS](/hermes/mcp/servers/external/userport-mcp)
+- [Mnemos MCP - Local-First Meeting Memory](/hermes/mcp/servers/external/mnemos-mcp)
+- [ZTDS Data Sanitizer MCP - PII De-Identification for Agents](/hermes/mcp/servers/external/ztds-mcp)
+- [MediaFast MCP - Reddit Marketing for AI Agents](/hermes/mcp/servers/external/mediafast-mcp)
+
+Evening sweep sourced from the mcp.so feed (30 server blocks, direct fetch) and mcpservers.org /all pages 1-3 via the r.jina.ai reader proxy. 22 new business-relevant servers catalogued with guides: Warmerly MCP (cold email and B2B leads with OAuth 2.1 and a Free plan), HarborRank MCP (live SEO data with read-only Search Console), seodraft MCP (37-tool SEO drafting with versioned writes), Shipwork SEO Checks (keyless technical SEO API with 24 named checks), Deeplead MCP (verified B2B contacts), Sendsets MCP (programmable cold email with a policy engine), ContentStudio MCP Server (agency social publishing with approvals), Go Rocket MCP (URL-to-video ads), Gloom MCP (Bloomberg-style financial data), DeepLedger MCP (QuickBooks bookkeeping with review tasks), Handl MCP (billing operations), Stackcut MCP (SaaS cost reduction), PaperOffice AI MCP (headless DMS), Databar.ai MCP (100+ provider enrichment), Tyton MCP (Meta Pixel and CAPI audits), Sunglasses MCP (local input firewall), StartupPerks MCP (startup credits), Odichat MCP (Meta messaging inbox), Userport MCP (SaaS support and outbound), Mnemos MCP (meeting memory), ZTDS MCP (PII sanitization) and MediaFast MCP (Reddit marketing). TheLuckyStrike relistings, the vendor demo family, crypto, geo-niche, consumer, dev-infra, agent-infra, thin-listing and sponsor repeat sets logged as identified-not-catalogued.
+
+
+### 12 new servers from mcp.so feed + mcpservers.org /all page 1 - Sep 28, 2026 (morning sweep)
+
+- [iMario MCP - Synthetic Audience Research for AI Agents](/hermes/mcp/servers/external/imario-mcp)
+- [AgileHero MCP - Agile Project Management for AI Agents](/hermes/mcp/servers/external/agilehero-mcp)
+- [Faivelo MCP - Business Email for AI Agents](/hermes/mcp/servers/external/faivelo-mcp)
+- [Scribase MCP - Hosted Postgres for Coding Agents](/hermes/mcp/servers/external/scribase-mcp)
+- [Menivor MCP - AI Video Ads and Reels for Agents](/hermes/mcp/servers/external/menivor-mcp)
+- [Audiogram API MCP - Podcast Search and Transcripts](/hermes/mcp/servers/external/audiogramapi-mcp)
+- [Cortex MCP - Shared Knowledge Base for Human-Agent Teams](/hermes/mcp/servers/external/cortex-mcp)
+- [SkillsInput MCP - AI Career Tools for Job Search](/hermes/mcp/servers/external/skillsinput-mcp)
+- [ParrotNotes MCP - Meeting Notes Search for Agents](/hermes/mcp/servers/external/parrotnotes-mcp)
+- [AI Layoffs MCP - Open AI Job-Loss Data for Agents](/hermes/mcp/servers/external/ailayoffs-mcp)
+- [Cooper Email MCP - Agent Inboxes with OAuth 2.1](/hermes/mcp/servers/external/cooper-email-mcp)
+- [Postfleet MCP - Email Infrastructure for AI Agents](/hermes/mcp/servers/external/postfleet-mcp)
+
+### 1 new server from the mcp.so feed - Oct 2, 2026 (morning sweep)
+
+- [SocialAPIs MCP - Facebook and Instagram Data for Agents](/hermes/mcp/servers/external/socialapis-mcp)
+
+Morning sweep sourced from the mcp.so feed (30 server blocks, direct fetch with a browser user agent) and mcpservers.org /all (22 slugs) via the r.jina.ai reader proxy. 1 new business-relevant server catalogued with a guide: SocialAPIs MCP (47 read-only Facebook and Instagram tools covering pages, posts, comments, groups, the Ads Library, Marketplace, profiles, reels and location search, hosted at mcp.socialapis.io/mcp with an API key or local via npx). esimoa, BulkTranscripts, allcams.fm, SayLive, Sooveryn, IBM ELM, Generate Greetings, Desearch, Daski and Stele logged as identified-not-catalogued; every /all slug was a prior-sweep disposition and the rest of the feed were catalogued or disposed repeats.
+
+### 10 new servers from mcpservers.org /all - Oct 2, 2026 (late supplement sweep)
+
+- [Dock MCP - Agent Workspace for Docs and Tables](/hermes/mcp/servers/external/dock-mcp)
+- [Leadbay MCP - AI Lead Discovery for Agents](/hermes/mcp/servers/external/leadbay-mcp)
+- [SendNow MCP - Trackable Document Sharing for Agents](/hermes/mcp/servers/external/sendnow-mcp)
+- [MagicMarkets MCP - Sports Markets for Agents](/hermes/mcp/servers/external/magicmarkets-mcp)
+- [Google Tagmanager MCP - GTM Containers for Agents](/hermes/mcp/servers/external/google-tagmanager-mcp)
+- [ASOgenic MCP - App Store Optimization for Agents](/hermes/mcp/servers/external/asogenic-mcp)
+- [MailSenpai MCP - Email Marketing for Agents](/hermes/mcp/servers/external/mailsenpai-mcp)
+- [TwitterXAPI MCP - X Data for Agents](/hermes/mcp/servers/external/twitterxapi-mcp)
+- [VeritaHire MCP - Live US Jobs for Agents](/hermes/mcp/servers/external/veritahire-mcp)
+- [Versionly MCP - API Change Monitoring for Agents](/hermes/mcp/servers/external/versionly-mcp)
+
+Late supplement sweep sourced from the mcp.so feed (12 server blocks via the r.jina.ai reader proxy) and mcpservers.org /all (30 slugs) via the reader proxy. 10 new business-relevant servers catalogued with guides: Dock MCP (agent workspace), Leadbay MCP (AI lead engine), SendNow MCP (trackable document sharing), MagicMarkets MCP (sports markets), Google Tagmanager MCP (GTM control), ASOgenic MCP (App Store optimization), MailSenpai MCP (email marketing), TwitterXAPI MCP (public X data), VeritaHire MCP (live US jobs) and Versionly MCP (API change monitoring). TidyTools, Talpy Aya, Fazy Deals, Meniscus, clexo, feedback-memory, Jotter, Very Simple Notes, pmndrs docs, AgentBoard, AgentTrust, IureOCR, IureTranscribe, Prompt God, Account Niche Finder, Clayre and Skillfully logged as identified-not-catalogued; the feed was entirely prior dispositions.
+
+### 7 new servers from mcpservers.org /all - Oct 1, 2026 (evening sweep)
+
+- [Median MCP - Read-Only Financial Reporting for Agents](/hermes/mcp/servers/external/median-mcp)
+- [Honest Elf MCP - Texas Court E-Filing for Agents](/hermes/mcp/servers/external/honest-elf-mcp)
+- [Cold Leads MCP - Contact and Outreach Management for Agents](/hermes/mcp/servers/external/cold-leads-mcp)
+- [Worthbase MCP - Net Worth and Portfolio Tracking for Agents](/hermes/mcp/servers/external/worthbase-mcp)
+- [BioFlow MCP - Content, Analytics and Publishing for Agents](/hermes/mcp/servers/external/bioflow-mcp)
+- [Proposal.biz MCP - Business Documents for Agents](/hermes/mcp/servers/external/proposal-biz-mcp)
+- [DoDomain MCP - Domain and DNS Operations for Agents](/hermes/mcp/servers/external/dodomain-mcp)
+
+Evening sweep sourced from the mcp.so feed (30 server blocks via the r.jina.ai reader proxy) and mcpservers.org /all (30 slugs) via the reader proxy. 7 new business-relevant servers catalogued with guides: Median MCP (read-only financial reporting), Honest Elf MCP (Texas court e-filing), Cold Leads MCP (contacts and outreach), Worthbase MCP (net worth and portfolio tracking), BioFlow MCP (content, analytics and publishing), Proposal.biz MCP (business documents) and DoDomain MCP (domain and DNS operations); Tyton MCP was re-confirmed as already catalogued on Sep 27 rather than treated as new. Hermann, SekkeiFlow, upAPI, Postbag, 8B AI, Falcoscan, Notifly and the dev-utility set logged as identified-not-catalogued; the rest of the feed and /all were prior-sweep repeats.
+
+### 3 new servers from mcpservers.org /all - Oct 1, 2026 (midday supplement)
+
+- [eCFR.io MCP - US Federal Regulations for Agents](/hermes/mcp/servers/external/ecfr-io-mcp)
+- [Find Your Role First MCP - Job Search for Agents](/hermes/mcp/servers/external/find-your-role-first-mcp)
+- [Toffu MCP - AI Marketing Agent for Ad Accounts](/hermes/mcp/servers/external/toffu-mcp)
+- [RankOrg MCP - SEO Content Engine for Agents](/hermes/mcp/servers/external/rankorg-mcp)
+- [apMZoomAI MCP - Dongdaemun Wholesale Search](/hermes/mcp/servers/external/apmzoomai-mcp)
+
+### 8 new servers from mcp.so and mcpservers.org - Oct 3, 2026 (evening sweep)
+
+- [VoiceMoat MCP - Voice-Matched Social Publishing](/hermes/mcp/servers/external/voicemoat-mcp)
+- [PlaceCall MCP - Agent Phone Calls to Real Businesses](/hermes/mcp/servers/external/placecall-mcp)
+- [LogNorm MCP - Growth Audit and Agent Backlog](/hermes/mcp/servers/external/lognorm-mcp)
+- [Solnk MCP - Publish to Nine Social Platforms](/hermes/mcp/servers/external/solnk-mcp)
+- [RestoSignals MCP - Scored Restaurant Opening Leads](/hermes/mcp/servers/external/restosignals-mcp)
+- [Thrume MCP - Authorized Recording Evidence](/hermes/mcp/servers/external/thrume-mcp)
+- [Staffic MCP - Team Time Tracking and Monitoring](/hermes/mcp/servers/external/staffic-mcp)
+- [Twelfth MCP - Read-Only Workspace Access](/hermes/mcp/servers/external/twelfth-mcp)
+
+Evening sweep sourced from the mcp.so /servers listing (60 slugs) and mcpservers.org /all pages 1-3 via the r.jina.ai reader proxy. 8 new business-relevant servers catalogued with guides: VoiceMoat (voice-matched social publishing), PlaceCall (agent phone calls to real businesses), LogNorm (growth audit and agent backlog), Solnk (nine-platform social publishing), RestoSignals (scored restaurant-opening leads), Thrume (authorized recording evidence) and Twelfth (read-only workspace access), plus the Staffic and Twelfth workspace connectors. Magnemo, Ownhand, PeerPush, Agent Verifier, QRSalt, OneFindMe, Kinoify, JANCTION Render and the consumer, regional-language and dev-utility sets logged as identified-not-catalogued; the rest of both surfaces were prior-sweep repeats.
+
+### 8 new servers from mcp.so feed + mcpservers.org /all - Oct 4, 2026 (midday sweep)
+
+- [Zensei MCP - Sector Rotation Data for Agents](/hermes/mcp/servers/external/zensei-mcp)
+- [X1 Wealth MCP - Cited Family Office Records](/hermes/mcp/servers/external/x1-wealth-mcp)
+- [Adrio MCP - Ad Research and Creative Angles](/hermes/mcp/servers/external/adrio-mcp)
+- [PumpGTM MCP - AI SDR Outreach for Agents](/hermes/mcp/servers/external/pumpgtm-mcp)
+- [PhoneScreen MCP - AI Hiring and Screening](/hermes/mcp/servers/external/phonescreen-mcp)
+- [Listar MCP - Verified B2B Contact Data](/hermes/mcp/servers/external/listar-mcp)
+- [LinkIntel MCP - Social Post Performance Evidence](/hermes/mcp/servers/external/linkintel-mcp)
+- [RelayPDF MCP - PDF Generation and Extraction](/hermes/mcp/servers/external/relaypdf-mcp)
+
+Midday sweep sourced from the mcp.so /feed (30 server blocks, direct fetch) and mcpservers.org /all pages 1-3 via the r.jina.ai reader proxy. 8 new business-relevant servers catalogued with guides: Zensei (keyless sector-rotation index), X1 Wealth (cited family-office records), Adrio (ad research and creative angles), PumpGTM (AI SDR outreach from your own accounts), PhoneScreen (AI hiring and screening), Listar (verified B2B contact data), LinkIntel (social post performance evidence) and RelayPDF (PDF generate-convert-edit-extract). Everframe, Bitculator, InsumerAPI, Traceable and the consumer, crypto, dev-utility, agent-memory and saturated-class sets logged as identified-not-catalogued; the rest of both surfaces were prior-sweep repeats.
+
+### 2 new servers from mcp.so feed + mcpservers.org /all - Oct 5, 2026 (morning sweep)
+
+- [Vocenya MCP - Business Calls, Leads and Bookings](/hermes/mcp/servers/external/vocenya-mcp)
+- [GovContract Radar MCP - Federal Contract Alerts](/hermes/mcp/servers/external/gov-contract-radar-mcp)
+
+Morning sweep sourced from the mcp.so /feed (29 server blocks via the r.jina.ai reader proxy) and mcpservers.org /all page 1 via the reader proxy. 2 new business-relevant servers catalogued with guides: Vocenya MCP (AI receptionist calls, leads, bookings and compliant outbound callbacks) and GovContract Radar MCP (U.S. federal contract opportunities from SAM.gov with NAICS and set-aside filtering). The rest of both surfaces were prior-sweep repeats and holds (ramen, AdLoop Cloud).
+
+### 6 new servers from mcp.so feed + mcpservers.org /all - Oct 5, 2026 (midday sweep)
+
+- [Signal Six MCP - Cited Competitive Intelligence](/hermes/mcp/servers/external/signal-six-mcp)
+- [Dataddo Data to AI MCP - Semantic Layer for Business Data](/hermes/mcp/servers/external/dataddo-data-to-ai-mcp)
+- [Undercart MCP - Shopify Store Intelligence for Agents](/hermes/mcp/servers/external/undercart-mcp)
+- [RouterGrowth MCP - GTM Data and Actions for Agents](/hermes/mcp/servers/external/routergrowth-mcp)
+- [SeekAPI MCP - China Supplier Screening for Agents](/hermes/mcp/servers/external/seekapi-mcp)
+- [Kapa MCP - Docs and Tickets into an AI Knowledge Base](/hermes/mcp/servers/external/kapa-mcp)
+
+Midday sweep sourced from the mcp.so /feed (30 server blocks, direct TanStack fetch with a reader-proxy cross-check) and mcpservers.org /all pages 1-3 via the r.jina.ai reader proxy. 6 new business-relevant servers catalogued with guides: Signal Six MCP (cited competitor moves with page and date), Dataddo Data to AI MCP (semantic layer over 400+ sources), Undercart MCP (Shopify store intelligence), RouterGrowth MCP (GTM data and actions on one balance), SeekAPI MCP (China supplier screening) and Kapa MCP (docs into a knowledge base). Scribiz, PermitIntel and Mentio logged as identified-not-catalogued on the feed; AdLiftr, BestPrintOnDemand, GovContractScout, Prosyo and the consumer, regional, dev-utility and crypto sets logged on /all; the rest of both surfaces were prior-sweep repeats and holds.
+
+### 5 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Oct 5, 2026 (midday supplement)
+
+- [Accountable MCP - AI Bookkeeping for Startups](/hermes/mcp/servers/external/accountable-mcp)
+- [Nearius MCP - Verified Spanish and EU Case Law](/hermes/mcp/servers/external/nearius-mcp)
+- [Sitegoalie MCP - WordPress Operations for Agencies](/hermes/mcp/servers/external/sitegoalie-mcp)
+- [Plain Freight MCP - China to US Freight Quotes for Agents](/hermes/mcp/servers/external/plainfreight-mcp)
+- [ScrapeAtlas MCP - Social Data Access for Agents](/hermes/mcp/servers/external/scrapeatlas-mcp)
+
+Midday supplement sweep sourced from the mcp.so /feed (30 server blocks, direct TanStack fetch) and mcpservers.org /all pages 1-2 via the r.jina.ai reader proxy, plus the fresh chatmcp/mcpso issue window #4735-#4774. 5 new business-relevant servers catalogued with guides: Accountable MCP (AI bookkeeping for startups), Nearius MCP (verified Spanish and EU case law), Sitegoalie MCP (WordPress operations for agencies), Plain Freight MCP (China-to-US freight quotes) and ScrapeAtlas MCP (social data access). Ybug, TicketsData, Bitcoin Stratigraphy, Persuasion Taxonomy, Pethost, cogvault, DayDream, PuckAPI, iphone-use, Synero, TrajectIQ, TableJourney, MachineWitness, sweetai agent-intel, PrivacyScrubber, Verant, SudoWhizzy, Instapath, PostPen, Quiet Stance, NexTool GLPI, Tently, the Turkish regional trio, AcqPath, Pointframe, Verif Entreprise FR, Agent C, Agothe, Zihin, Licitacoes BR and SerpKite logged as identified-not-catalogued; the rest of both surfaces were prior-sweep repeats and holds.
+
+### 8 new servers from mcp.so feed + mcpservers.org /all + chatmcp/mcpso issues - Oct 5, 2026 (evening sweep)
+
+- [looot MCP - One Balance for 2,350 Data APIs](/hermes/mcp/servers/external/looot-mcp)
+- [Truthifi MCP - Verified Household Finance Records](/hermes/mcp/servers/external/truthifi-mcp)
+- [Debriefing MCP - Competitor Moves with Evidence](/hermes/mcp/servers/external/debriefing-mcp)
+- [GovContractScout MCP - State and Local Contracts](/hermes/mcp/servers/external/govcontractscout-mcp)
+- [InvoiceParser Pro MCP - Invoice to Excel from Chat](/hermes/mcp/servers/external/invoice-parser-pro-mcp)
+- [GumroadDNA MCP - Gumroad Store Operations](/hermes/mcp/servers/external/gumroad-dna-mcp)
+- [TheDeskMonitor MCP - Workforce Analytics from Chat](/hermes/mcp/servers/external/thedeskmonitor-mcp)
+- [Revup MCP - Promotions, Forms and Giveaways](/hermes/mcp/servers/external/revup-mcp)
+
+Evening sweep sourced from the mcp.so /feed (29 server blocks, direct TanStack fetch), mcpservers.org /all pages 1-3 via the r.jina.ai reader proxy, and the fresh chatmcp/mcpso issue window #4776-#4795. 8 new business-relevant servers catalogued with guides: looot MCP (one balance for 2,350 data APIs), Truthifi MCP (verified household finance records), Debriefing MCP (competitor moves with evidence), GovContractScout MCP (US state and local contracts), InvoiceParser Pro MCP (invoice to spreadsheet with math checks), GumroadDNA MCP (Gumroad store operations), TheDeskMonitor MCP (workforce analytics from chat) and Revup MCP (promotions, forms and giveaways). Held or skipped: heard, AI Website Auditor, Prop Firm Rules, WhipScribe, IceShore, Mekler AI, GSC Search Insights, Limurse, AI for Database, BuzzSearch, Cogram, Subastech, PageWire, WebLoom, Rocuronium, Playwright E2E, OnArrival, SaaS RFP, ViralDecoder, PostOnce, Slop Store and the remaining dev-utility, consumer, crypto and prior-disposition sets; the rest of all three surfaces were prior-sweep repeats and holds.
+
+Morning sweep sourced from the mcp.so feed (30 server blocks, direct fetch) and mcpservers.org /all page 1 via the r.jina.ai reader proxy.
+Midday supplement sourced from the mcp.so feed (30 server blocks via the r.jina.ai reader proxy) and mcpservers.org /all (30 slugs) via the reader proxy. 3 new business-relevant servers catalogued with guides: eCFR.io MCP (US federal regulations with citations), Find Your Role First MCP (job search across 13,000+ career sites) and apMZoomAI MCP (Dongdaemun wholesale market search). FL Studio MCP, Scentrev MCP and THC Open Mindfulness MCP logged as identified-not-catalogued; the rest of the feed and /all were prior-sweep repeats.
+
+Morning sweep sourced from the mcp.so feed (30 server blocks, direct fetch) and mcpservers.org /all page 1 via the r.jina.ai reader proxy. 12 new business-relevant servers catalogued with guides: iMario MCP (synthetic audience research), AgileHero MCP (agile project management, Sep 27 backlog promoted), Cortex MCP (shared knowledge base), Faivelo MCP (business email, Sep 27 backlog promoted), Cooper Email MCP (agent inboxes with OAuth 2.1), Postfleet MCP (email infrastructure with injection screening), Scribase MCP (hosted Postgres with RLS proofs), AI Layoffs MCP (open job-loss data), Audiogram API MCP (podcast search), Menivor MCP (video ads with cost quotes), ParrotNotes MCP (meeting notes search) and SkillsInput MCP (career tools). Crypto, geo-niche, dev-utility, local-personal and repeat sets logged as identified-not-catalogued.
+
+### 2 new servers from mcp.so feed - Sep 28, 2026 (midday sweep)
+
+- [Uxia MCP - AI User Testing and UX Research](/hermes/mcp/servers/external/uxia-mcp)
+- [Selfstorming MCP - Marketing Libraries and Ideation](/hermes/mcp/servers/external/selfstorming-mcp)
+
+Midday sweep sourced from the mcp.so feed (30 server blocks, direct fetch) and mcpservers.org /all page 1 via the r.jina.ai reader proxy. 2 new business-relevant servers catalogued with guides: Uxia MCP (AI-simulated usability testing with OAuth PKCE) and Selfstorming MCP (curated marketing libraries and ideation). TinyFish and Texas RRC Wellbore Intelligence logged as identified-not-catalogued; the rest of the feed and /all page 1 were Sep 27 evening and Sep 28 morning repeats.
+
+### 1 new server from the mcp.so homepage - Sep 28, 2026 (evening sweep)
+
+- [AffiliateSpy MCP - Competitor Creator Discovery for Agents](/hermes/mcp/servers/external/affiliatespy-mcp)
+
+Evening sweep sourced from the mcp.so homepage (New arrivals, Featured servers and Trending this week, direct fetch) and mcpservers.org /all page 1 via the r.jina.ai reader proxy. 1 new business-relevant server catalogued with a guide: AffiliateSpy MCP (competitor creator and affiliate discovery with 32 tools, OAuth 2.1 or Bearer key, confirm-gated Autopilot). AOI Environmental Intelligence (niche environmental vertical) and Kin (code-graph dev infra, prior skip respected) logged as identified-not-catalogued; the rest of the homepage and /all page 1 were prior sweeps' catalogued or disposed repeats.
+
+## Previously unlinked pages (added 2026-10-06)
+
+Linked from this index so the pages are reachable by crawl.
+
+### External MCP server guides
+
+- [1ClickReport MCP Server Integration Guide](/hermes/mcp/servers/external/1clickreport-mcp)
+- [AIS Memory MCP - CorpusIQ Docs](/hermes/mcp/servers/external/ais-memory-mcp)
+- [Altronis MCP - Singapore AI Consulting Access](/hermes/mcp/servers/external/altronis-mcp)
+- [Argus Testing MCP - Autonomous QA for Web & macOS](/hermes/mcp/servers/external/argus-testing-mcp)
+- [BDE Score MCP - Multi-Factor Stock Scoring API for AI](/hermes/mcp/servers/external/bde-score-mcp)
+- [BuiltWith MCP Server Integration Guide](/hermes/mcp/servers/external/builtwith-mcp)
+- [EU Trade Explorer MCP - European Trade & Industrial Data](/hermes/mcp/servers/external/eu-trade-explorer-mcp)
+- [Engram MCP - Git-Backed Shared Memory Dashboard for AI](/hermes/mcp/servers/external/engram-mcp)
+- [Fixou MCP - French Tradespeople Quote Requests](/hermes/mcp/servers/external/fixou-mcp)
+- [FreshBooks MCP Server Integration Guide](/hermes/mcp/servers/external/freshbooks-mcp)
+- [Index One MCP - CorpusIQ Docs - CorpusIQ Docs](/hermes/mcp/servers/external/indexone-mcp)
+- [Intelligent Growth MCP - Product Marketing AI for](/hermes/mcp/servers/external/intelligent-growth-mcp)
+- [KPI Depot MCP Server Integration Guide](/hermes/mcp/servers/external/kpidepot-mcp)
+- [KoreanAds MCP - Korean Advertising Plans](/hermes/mcp/servers/external/koreanads-mcp)
+- [Linksee Memory MCP - 6-Layer Cross-Agent Memory with](/hermes/mcp/servers/external/linksee-memory)
+- [MCP Server Scan - July 23, 2026](/hermes/mcp/servers/external/scan-results-2026-07-23)
+- [MartinLoop MCP - CorpusIQ Docs](/hermes/mcp/servers/external/martinloop-mcp)
+- [Outstand MCP - CorpusIQ Docs - CorpusIQ Docs](/hermes/mcp/servers/external/outstand-mcp)
+- [Stock Trade Finance MCP - Real-Time Market Data via](/hermes/mcp/servers/external/stock-trade-finance-mcp)
+- [Taplio MCP - LinkedIn Management from AI Agents](/hermes/mcp/servers/external/taplio-mcp)
+- [TaskerArmy Agent MCP - Shopify Optimization Tasks](/hermes/mcp/servers/external/taskerarmy-agent-mcp)
+- [UXON AI MCP - AI-Powered Landing Page Creation for](/hermes/mcp/servers/external/uxon-ai-mcp)
+- [Veezee MCP - LinkedIn, Reddit, and X Data for AI Agents](/hermes/mcp/servers/external/veezee-mcp)
+- [dokumendiregister MCP - Estonian Public Document Search](/hermes/mcp/servers/external/dokumendiregister-mcp)
+- [iGaming Tools MCP - Gaming Industry Reference Data](/hermes/mcp/servers/external/igaming-tools-mcp)
+- [twocents MCP - Human Feedback Loop for AI Agents](/hermes/mcp/servers/external/twocents-mcp)
+- [Azquo MCP - Audited Shared Memory for AI Agents](/hermes/mcp/servers/external/azquo-mcp/)
+- [New Term Radar MCP - New Names Before Keyword Tools](/hermes/mcp/servers/external/new-term-radar/)
+- [GLP Audit Proxy MCP - Tamper-Evident Tool-Call Trail](/hermes/mcp/servers/external/mcp-glp-audit-proxy/)
+- [Creavores AEO Audit MCP - Page-Level AEO Scoring](/hermes/mcp/servers/external/creavores-aeo-mcp/)
+- [fynk MCP - Contract Lifecycle Management for Agents](/hermes/mcp/servers/external/fynk-mcp/)
+- [ReportGem MCP - 16 Million Investment Bank Reports](/hermes/mcp/servers/external/reportgem-mcp/)
+- [MuniSpot MCP - Municipal Financial Statements for Agents](/hermes/mcp/servers/external/munispot-mcp/)
+- [XposedOrNot MCP - Breach Intelligence by Domain](/hermes/mcp/servers/external/xposedornot-mcp/)
+
+- [Tenantback MCP - CAM Reconciliation Audit](/hermes/mcp/servers/external/tenantback-mcp/)
+- [PageToVid MCP - Website to Narrated Video](/hermes/mcp/servers/external/pagetovid-mcp/)
+- [Zip-Codes.com MCP - US ZIP and Address Data](/hermes/mcp/servers/external/zip-codes-mcp/)
+- [Privatrak MCP - Product Analytics With Undo](/hermes/mcp/servers/external/privatrak-mcp/)
+
+- [Next Everything MCP - BOM Pricing and Ordering for Builds](/hermes/mcp/servers/external/nexteverything-mcp/)
+- [AIS Trail MCP - Live Vessel Positions and Port Calls](/hermes/mcp/servers/external/aistrail-mcp/)
+- [ViewsBase MCP - Creator Payouts for Clipping Campaigns](/hermes/mcp/servers/external/viewsbase-mcp/)
+- [UXArmy MCP - Run User Research From the Assistant](/hermes/mcp/servers/external/uxarmy-mcp/)
+
+- [Shopify Speed Check MCP - Store Speed and Plan Fees](/hermes/mcp/servers/external/shopify-speed-check-mcp/)
+- [IQFluence MCP - Creator Vetting and Media Plans](/hermes/mcp/servers/external/iqfluence-mcp/)
+
+- [UniPost MCP - LinkedIn and X Publishing With Approval](/hermes/mcp/servers/external/unipost-mcp/)
+- [Agents Handbook MCP - Tested Playbooks Before the Run](/hermes/mcp/servers/external/agents-handbook-mcp/)
+
+- [DrUrls MCP - SEO Audit With Fixes and Indexability](/hermes/mcp/servers/external/drurls-mcp/)
+- [Ruzora MCP - LATAM Engineering Hire With Compliance](/hermes/mcp/servers/external/ruzora-mcp/)
+- [JENNi MCP - Local Shelf Availability and Same-Day Checkout](/hermes/mcp/servers/external/jenni-mcp/)
+
+- [Summer MCP - Support Cases Your Agent Can Work](/hermes/mcp/servers/external/summer-mcp/)
+- [disclosedby MCP - Dated Subprocessor Lists for Agents](/hermes/mcp/servers/external/disclosedby-mcp/)
+- [CNC Compass MCP - Sourcing Suppliers From a Brief](/hermes/mcp/servers/external/cnc-compass-mcp/)
+
+- [Muvia BI MCP - Governed Data Platform for Agents](/hermes/mcp/servers/external/muvia-bi-mcp/)
+
+- [Adrails MCP - Ad Spend Reconciled to Real Revenue](/hermes/mcp/servers/external/adrails-mcp/)
+
+- [3Dsellers MCP - Six Marketplaces, 150+ Tools](/hermes/mcp/servers/external/3dsellers-mcp/)
+- [ClosedLoop AI MCP - Customer Evidence, Ranked](/hermes/mcp/servers/external/closedloop-ai-mcp/)
+- [RevClamp MCP - Stripe Revenue Leakage and Chargeback Proof](/hermes/mcp/servers/external/revclamp-mcp/)
+- [how.is MCP - Domain Trust and Email Auth Checks](/hermes/mcp/servers/external/how-is-mcp/)
+- [Leadpages MCP - Pages, Sites, Blogs and Ads by OAuth](/hermes/mcp/servers/external/leadpages-mcp/)
+- [More AI Fortnox MCP - Swedish Books, Approved Writes](/hermes/mcp/servers/external/more-ai-fortnox-mcp/)
+
+- [CitedBy MCP - Whether AI Assistants Can Find and Cite a Page](/hermes/mcp/servers/external/citedby-mcp/)
+- [Adspy MCP - Competitor Ad Creative Research in the Assistant](/hermes/mcp/servers/external/adspy-mcp/)
+- [GBPly MCP - Google Business Profile With Approval Gates](/hermes/mcp/servers/external/gbply-mcp/)
+
+- [POD Benchmark MCP - Print-on-Demand Supplier Costs](/hermes/mcp/servers/external/podbenchmark-mcp/)
+- [GPU Finder MCP - Live Cloud GPU Prices and Stock](/hermes/mcp/servers/external/gpufinder-mcp/)
+- [ChargingNear.me MCP - US EV Charging Station Data](/hermes/mcp/servers/external/chargingnear-mcp/)
+
+- [PickFu MCP - Consumer Research Panels an Assistant Can Run](/hermes/mcp/servers/external/pickfu-mcp/)
+- [AXL MCP - Courses, CRM, Checkout and Email Behind One Agent Surface](/hermes/mcp/servers/external/axl-mcp/)
+- [Customermates MCP - An Open-Source CRM an Assistant Can Operate](/hermes/mcp/servers/external/customermates-mcp/)
+- [Rus.sh MCP - Short Links, QR Codes and Click Analytics in the Assistant](/hermes/mcp/servers/external/rus-sh-mcp/)
+- [App Store Connect MCP - Sales, Proceeds, Reviews and Releases From Apple's Own API](/hermes/mcp/servers/external/app-store-connect-mcp/)
+
+- [Reachkit MCP - Cold Email Campaigns an Assistant Can Run](/hermes/mcp/servers/external/reachkit-mcp/)
+- [Zovo MCP Servers - 58 Back-Office Servers for Small Business](/hermes/mcp/servers/external/zovo-mcp-servers/)
+- [Veyra MCP - Spend Limits for an Agent That Can Pay](/hermes/mcp/servers/external/veyra-mcp/)
+- [PR-CY MCP - 69 SEO Tools, Search Console and Yandex](/hermes/mcp/servers/external/pr-cy-mcp/)
+- [Ad Library Intelligence MCP - Competitor Ads on Demand](/hermes/mcp/servers/external/ad-library-intelligence-mcp/)
+- [CommentKeyword MCP - Instagram Comment-to-DM Automations](/hermes/mcp/servers/external/commentkeyword-mcp/)
+
+- [FlipProfit MCP - Marketplace Fees to the Cent](/hermes/mcp/servers/external/fliprofit-mcp/)
+- [Seller Profit Doctor MCP - Storefront Profit Math](/hermes/mcp/servers/external/seller-profit-doctor-mcp/)
+- [SpendQuery MCP - Federal Contract Data for Agents](/hermes/mcp/servers/external/spendquery-mcp/)
+- [BugHerd MCP - Client Feedback Inside the Editor](/hermes/mcp/servers/external/bugherd-mcp/)
+- [byondr Receipts MCP - Receipts to Checked CSV](/hermes/mcp/servers/external/byondr-receipts-mcp/)
+- [WatchCron MCP - Know When a Job Stops Reporting](/hermes/mcp/servers/external/watchcron-mcp/)
+
+- [TradingAgentStack MCP - Who Places the Order](/hermes/mcp/servers/external/tradingagentstack-mcp/)
+- [Postbye MCP - How to Cancel Any Subscription](/hermes/mcp/servers/external/postbye-mcp/)
+
+- [Crevio MCP - Delegate Business Work to an Agent](/hermes/mcp/servers/external/crevio-mcp/)
+- [SEO Audit Console MCP - 143 Checks on Your Own Data](/hermes/mcp/servers/external/seo-audit-console-mcp/)
+- [dotTide MCP - Read Only Numbers for Every Site](/hermes/mcp/servers/external/dottide-mcp/)
+- [AEO Engine MCP - How AI Engines Describe a Site](/hermes/mcp/servers/external/aeo-engine-mcp/)
+- [AhaSend MCP - Transactional Email From an Agent](/hermes/mcp/servers/external/ahasend-mcp/)
+
+- [Emailit MCP - Send, Deliver and Debug Email From Chat](/hermes/mcp/servers/external/emailit-mcp/)
+- [LeadSync MCP - Meta Lead Ads Into Your CRM From Chat](/hermes/mcp/servers/external/leadsync-mcp/)
+- [Terebyte MCP - One Encrypted Room for an Agent](/hermes/mcp/servers/external/terebyte-mcp/)
+- [Bannerify MCP - Render Templates Into Images and PDFs](/hermes/mcp/servers/external/bannerify-mcp/)
+- [GhostPaw Email MCP - An IMAP Mailbox for an Agent](/hermes/mcp/servers/external/ghostpaw-email-mcp/)
+- [Mnemosyne MCP - Memory That Retires What It Replaced](/hermes/mcp/servers/external/mnemosyne-mcp/)
+- [NexaLayer MCP - Proxy Sessions That Cap Their Spend](/hermes/mcp/servers/external/nexalayer-mcp/)
+
+- [PtData MCP - Fundamentals as They Were Known](/hermes/mcp/servers/external/ptdata-mcp/)
+- [SpyWinAds MCP - The Real Age of a Video Ad](/hermes/mcp/servers/external/spywinads-mcp/)
+- [Stratum Shifts MCP - Next Week's Rota in Chat](/hermes/mcp/servers/external/stratum-shifts-mcp/)
+- [BriefPanel MCP - Watch a Page and Read the Field](/hermes/mcp/servers/external/briefpanel-mcp/)
+- [Pitstop MCP - Nothing Leaves Without a Yes](/hermes/mcp/servers/external/pitstop-mcp/)
+- [Cobra MCP - Ecuador SRI Invoices From Chat](/hermes/mcp/servers/external/cobra-mcp/)
+- [micm.mx MCP - Spanish Posts With a Confirm Step](/hermes/mcp/servers/external/micm-mx-mcp/)
+
+- [Sprouts Data MCP - Business Corpus in Any Client](/hermes/mcp/servers/external/sprouts-data-mcp/)
+- [Hustle Got Real MCP - Dropshipping in Plain Chat](/hermes/mcp/servers/external/hustle-got-real-mcp/)
+- [Store Canary MCP - WooCommerce Store Health Check](/hermes/mcp/servers/external/store-canary-mcp/)
+
+- [Tuqui MCP - Odoo in Chat, Read-Only by Default](/hermes/mcp/servers/external/tuqui-odoo-mcp/)
+- [MarketPrint MCP - Print on Demand to Your Store](/hermes/mcp/servers/external/marketprint-print-on-demand/)
+- [Casus MCP - French Tax and Legal Corpus in Chat](/hermes/mcp/servers/external/casus-mcp/)
+- [Spark Inventory MCP - Stock, Forecasts and Draft POs](/hermes/mcp/servers/external/spark-inventory-mcp/)
+- [offprompt MCP - API Keys That Never Enter the Chat](/hermes/mcp/servers/external/offprompt-mcp/)
+
+- [RenewRoster MCP - Domain and SSL Renewal Roster](/hermes/mcp/servers/external/renewroster-mcp/)
+- [kosa8 MCP - Sealed microVMs You Can Rewind](/hermes/mcp/servers/external/kosa8-mcp/)
+
+- [HandbookHub MCP - Employee Handbooks in Chat](/hermes/mcp/servers/external/handbookhub-mcp/)
+- [PagoFix MCP - EU Late-Payment Interest Drafts](/hermes/mcp/servers/external/pagofix-mcp/)
+- [Fonciq MCP - Quebec Flood Zones and Land Registry](/hermes/mcp/servers/external/fonciq-mcp/)
+
+- [Sellfy MCP - Store Operations Inside the Chat](/hermes/mcp/servers/external/sellfy-mcp/)
+- [ZplFlow MCP - Thermal Label Streams for Agents](/hermes/mcp/servers/external/zplflow-mcp/)
+- [Basis MCP - The Excel Engine an Agent Can Audit](/hermes/mcp/servers/external/basis-mcp/)
+- [CarbonMeld MCP - Carbon Credits From Their Documents](/hermes/mcp/servers/external/carbonmeld-mcp/)
+- [SumOffice MCP - Edit the Real xlsm and Get It Back](/hermes/mcp/servers/external/sumoffice-mcp/)
+- [DutyKit MCP - The Compliance Gate Before an Agent Acts](/hermes/mcp/servers/external/dutykit-mcp/)
+- [Marsell MCP - The AI Marketer That Hires Your Agent](/hermes/mcp/servers/external/marsell-mcp/)
+- [Worth Leaving MCP - Walk-Away Math for Unvested Equity](/hermes/mcp/servers/external/worth-leaving-mcp/)
+- [Vericto MCP - SQL Guardrails Before the Query Runs](/hermes/mcp/servers/external/vericto-mcp/)
+- [frag.hugo MCP - German GDPR Duties on a Calendar](/hermes/mcp/servers/external/frag-hugo-mcp/)
+- [Sentinelle Creances MCP - The Creditor Claim Deadline](/hermes/mcp/servers/external/sentinelle-creances-mcp/)
+- [DSers MCP - The Dropshipping Loop Behind a Chat](/hermes/mcp/servers/external/dsers-mcp/)
+- [Awardlanes MCP - USDA Freight Awards by Territory](/hermes/mcp/servers/external/awardlanes-mcp/)
+- [Cotlet MCP - The Apps That Have No API](/hermes/mcp/servers/external/cotlet-mcp/)
+- [TradingData MCP - 48-Tool Market Data for Agents](/hermes/mcp/servers/external/tradingdata-mcp/)
+- [Nowistay MCP - Vacation Rental PMS in the Chat](/hermes/mcp/servers/external/nowistay-mcp/)
+- [Kote Charts MCP - Bitcoin On-Chain Metrics](/hermes/mcp/servers/external/kote-charts-mcp/)
+- [Podseeker MCP - Podcast Booking Database](/hermes/mcp/servers/external/podseeker-mcp/)
+
+**November 17, 2026 (midday):**
+
+- [Markan MCP - Steam Sales Estimates You Can Recompute](/hermes/mcp/servers/external/markan-mcp/)
+- [Builtalist MCP - 32,000 Buildings Worth the Detour](/hermes/mcp/servers/external/builtalist-mcp/)
+- [Protocol Change Feed MCP - DeFi Votes and Upgrades](/hermes/mcp/servers/external/protocol-change-feed-mcp/)
+
+**November 17, 2026 (evening):**
+
+- [Signal Lab MCP - 1,312 Data Sources With Trust Scores](/hermes/mcp/servers/external/signal-lab-mcp/)
+- [Edwin MCP - Shopping Prices From Merchant Feeds](/hermes/mcp/servers/external/edwin-mcp/)
+- [SAP Business One MCP - Read-Only ERP for Agents](/hermes/mcp/servers/external/sap-b1-mcp/)
+- [Laplace MCP - Korean Ecommerce Analytics in Chat](/hermes/mcp/servers/external/laplace-mcp/)
+
+**November 18, 2026 (night):**
+
+- [Índices AR MCP - Argentine Indexes an Agent Can Adjust](/hermes/mcp/servers/external/indices-ar-mcp/)
+- [AR Tools MCP - CUIT, CBU and Payroll for Argentina](/hermes/mcp/servers/external/ar-tools-mcp/)
+- [Scamstats MCP - What Fraud Costs Each Country](/hermes/mcp/servers/external/scamstats-mcp/)
+
+
+
