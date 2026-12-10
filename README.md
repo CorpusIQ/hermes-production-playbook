@@ -323,7 +323,7 @@ MIT. Use it, fork it, disagree with it in an issue.
 
 <div align="center">
 
-**Maintained by [CorpusIQ](https://www.corpusiq.io/?utm_source=github&utm_medium=social&utm_campaign=hermes-playbook)**
+**Maintained by [CorpusIQ](https://corpusiq.io)**
 
 We run this playbook on our own fleet. It is the same work we do for companies deploying Hermes.
 
