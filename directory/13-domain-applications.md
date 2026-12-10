@@ -7,6 +7,7 @@ Part of the [Hermes production playbook](../README.md) directory. 35 entries.
 Domain-specific Hermes Agent applications and integrations.
 
 ### aievolutionpl/AGENT_CZESIEK
+`Python` · [github.com/aievolutionpl/AGENT_CZESIEK](https://github.com/aievolutionpl/AGENT_CZESIEK)
 
 Prywatny asystent AI z głosem, pamięcią i automatyzacją - powered by Hermes Agent.
 
@@ -17,6 +18,7 @@ Prywatny asystent AI z głosem, pamięcią i automatyzacją - powered by Hermes 
 ---
 
 ### goshkaaa/Personal-AI-assistant
+`Python` · [github.com/goshkaaa/Personal-AI-assistant](https://github.com/goshkaaa/Personal-AI-assistant)
 
 Personal AI assistant built on Hermes Agent with modular MCP integrations for Telegram, Gmail, Calendar, Home Assistant and Obsidian.
 
@@ -27,6 +29,7 @@ Personal AI assistant built on Hermes Agent with modular MCP integrations for Te
 ---
 
 ### jiawood2006/ai-project-advisor
+`Python` · [github.com/jiawood2006/ai-project-advisor](https://github.com/jiawood2006/ai-project-advisor)
 
 Hermes Agent 工程 AI 顾问（AI Project Advisor）--微信/企微对话式工程管理：记忆图谱、多群接入、规则+大模型混合引擎、风险雷达。Construction project AI advisor for Hermes Agent: memory graph, multi-group, rule+LLM hybrid, risk radar.
 
@@ -37,6 +40,7 @@ Hermes Agent 工程 AI 顾问（AI Project Advisor）--微信/企微对话式工
 ---
 
 ### trionnemesis/AIhouskeeperagent
+`Python` · [github.com/trionnemesis/AIhouskeeperagent](https://github.com/trionnemesis/AIhouskeeperagent)
 
 房仲第二大腦 - Hermes-Agent + mem0 + LINE 的房仲 AI 第二大腦；Spec-Driven (STDD×VDD) + 台灣 open data MCP + VM/GKE 部署
 
@@ -47,6 +51,7 @@ Hermes Agent 工程 AI 顾问（AI Project Advisor）--微信/企微对话式工
 ---
 
 ### SparshK312/sparsh-hermes-agent
+`Python` · [github.com/SparshK312/sparsh-hermes-agent](https://github.com/SparshK312/sparsh-hermes-agent)
 
 Personal assistant on Telegram: logs health data to an Obsidian vault, tracks open loops and follows up
 
@@ -56,12 +61,14 @@ Personal assistant on Telegram: logs health data to an Obsidian vault, tracks op
 ---
 
 ### Lethe044/hermes-incident-commander
+`Python` · [github.com/Lethe044/hermes-incident-commander](https://github.com/Lethe044/hermes-incident-commander)
 
 Autonomous SRE agent built on Hermes - detects, heals, and learns from production incidents. Self-improving incident response.
 
 ---
 
 ### Zhonghao1995/agentic-swmm-workflow
+`Python` · [github.com/Zhonghao1995/agentic-swmm-workflow](https://github.com/Zhonghao1995/agentic-swmm-workflow)
 
 Agentic SWMM: an automated, auditable, memory-informed framework for reproducible stormwater modelling, connecting QGIS and EPA SWMM through the aiswmm runtime.
 
@@ -72,6 +79,7 @@ Agentic SWMM: an automated, auditable, memory-informed framework for reproducibl
 ---
 
 ### magnusfroste/flowwink
+`TypeScript` · [github.com/magnusfroste/flowwink](https://github.com/magnusfroste/flowwink)
 
 Open-source business operating system with 500+ skills where Hermes is the agent layer.
 
@@ -82,48 +90,56 @@ Open-source business operating system with 500+ skills where Hermes is the agent
 ---
 
 ### mrbooboo1987-creator/hermes-grok-trading-system
+`Python` · [github.com/mrbooboo1987-creator/hermes-grok-trading-system](https://github.com/mrbooboo1987-creator/hermes-grok-trading-system)
 
 Autonomous 24/7 AI trading agent powered by Grok 4.20. Hermes-based trading system.
 
 ---
 
 ### SergeySolovyev/sergei-brand-agent
+`Python` · [github.com/SergeySolovyev/sergei-brand-agent](https://github.com/SergeySolovyev/sergei-brand-agent)
 
 Autonomous AI agent (Hermes + Triad) promoting commercial brand - content creation, social media, engagement.
 
 ---
 
 ### Boatsure/PaperDigest
+[github.com/Boatsure/PaperDigest](https://github.com/Boatsure/PaperDigest)
 
 Hermes Agent Skill for ML researchers - personalized paper reading and digest generation.
 
 ---
 
 ### colbymchenry/codegraph
+`TypeScript` · [github.com/colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
 
 Pre-indexed code knowledge graph, auto-syncs on code changes. Works with Claude Code, Codex, Gemini, and Hermes Agent.
 
 ---
 
 ### adrienbrault/ollama-nous-hermes2pro
+[github.com/adrienbrault/ollama-nous-hermes2pro](https://github.com/adrienbrault/ollama-nous-hermes2pro)
 
 Ollama models of NousResearch/Hermes-2-Pro-Mistral-7B-GGUF. Run Hermes models locally.
 
 ---
 
 ### dodo-reach/hermes-link-curator
+`Python` · [github.com/dodo-reach/hermes-link-curator](https://github.com/dodo-reach/hermes-link-curator)
 
 Hermes profile pack for archiving and browsing curated links + web dashboard. Personal knowledge management.
 
 ---
 
 ### zszszszsz/.config
+`Lua` · [github.com/zszszszsz/.config](https://github.com/zszszszsz/.config)
 
 Hermes agent configuration reference - OpenWrt + Hermes integration patterns.
 
 ---
 
 ### bryercowan/hermes-embodied
+`Python` · [github.com/bryercowan/hermes-embodied](https://github.com/bryercowan/hermes-embodied)
 
 Self-improving robotics via VLA (Vision-Language-Action). Hermes controlling physical robots.
 
@@ -133,6 +149,7 @@ Self-improving robotics via VLA (Vision-Language-Action). Hermes controlling phy
 ---
 
 ### bigph00t/hermescraft
+`Python` · [github.com/bigph00t/hermescraft](https://github.com/bigph00t/hermescraft)
 
 Minecraft AI companion with persistent memory. Hermes as a Minecraft agent with long-term memory.
 
@@ -142,6 +159,7 @@ Minecraft AI companion with persistent memory. Hermes as a Minecraft agent with 
 ---
 
 ### Snehal707/Hermes-mars-rover
+`Python` · [github.com/Snehal707/Hermes-mars-rover](https://github.com/Snehal707/Hermes-mars-rover)
 
 Mars rover simulator with ROS2 and Gazebo. Autonomous rover control via Hermes.
 
@@ -151,6 +169,7 @@ Mars rover simulator with ROS2 and Gazebo. Autonomous rover control via Hermes.
 ---
 
 ### rodmarkun/anihermes
+`Python` · [github.com/rodmarkun/anihermes](https://github.com/rodmarkun/anihermes)
 
 Local anime server and tracker. Self-hosted anime management with Hermes integration.
 
@@ -160,6 +179,7 @@ Local anime server and tracker. Self-hosted anime management with Hermes integra
 ---
 
 ### Christabel337/job-scout-agent
+`Python` · [github.com/Christabel337/job-scout-agent](https://github.com/Christabel337/job-scout-agent)
 
 Autonomous job hunting agent. Automated job search, application tracking, and interview prep.
 
@@ -169,6 +189,7 @@ Autonomous job hunting agent. Automated job search, application tracking, and in
 ---
 
 ### JackTheGit/hermes-ai-infrastructure-monitoring-toolkit
+`Python` · github.com/JackTheGit/hermes-ai-infrastructure-monitoring-toolkit
 
 Infrastructure monitoring with Telegram alerts. Proactive infrastructure health monitoring via Hermes.
 
@@ -178,6 +199,7 @@ Infrastructure monitoring with Telegram alerts. Proactive infrastructure health 
 ---
 
 ### Ridwannurudeen/hermes-genesis
+`Python` · [github.com/Ridwannurudeen/hermes-genesis](https://github.com/Ridwannurudeen/hermes-genesis)
 
 Autonomous living world engine. Self-evolving simulated worlds powered by Hermes agents.
 
@@ -187,6 +209,7 @@ Autonomous living world engine. Self-evolving simulated worlds powered by Hermes
 ---
 
 ### Lethe044/hermes-legal
+`Python` · [github.com/Lethe044/hermes-legal](https://github.com/Lethe044/hermes-legal)
 
 Contract risk analysis in English and Turkish. Legal document review and risk assessment.
 
@@ -196,6 +219,7 @@ Contract risk analysis in English and Turkish. Legal document review and risk as
 ---
 
 ### dlkakbs/hermes-startup-architect
+`Python` · [github.com/dlkakbs/hermes-startup-architect](https://github.com/dlkakbs/hermes-startup-architect)
 
 Investor-ready startup kits. Business plan generation, financial modeling, pitch deck creation.
 
@@ -205,6 +229,7 @@ Investor-ready startup kits. Business plan generation, financial modeling, pitch
 ---
 
 ### hxsteric/mercury
+`Python` · [github.com/hxsteric/mercury](https://github.com/hxsteric/mercury)
 
 Multi-chain blockchain cash flow analyzer. Cross-chain financial analysis and tracking.
 
@@ -214,6 +239,7 @@ Multi-chain blockchain cash flow analyzer. Cross-chain financial analysis and tr
 ---
 
 ### Aum08Desai/hermes-research-agent
+`Python` · github.com/Aum08Desai/hermes-research-agent
 
 Autonomous LLM research agent. Self-directed research with literature review and synthesis.
 
@@ -223,6 +249,7 @@ Autonomous LLM research agent. Self-directed research with literature review and
 ---
 
 ### Bo1202/Aivy-OS
+`Python` · [github.com/Bo1202/Aivy-OS](https://github.com/Bo1202/Aivy-OS)
 
 Your own digital life form - local AI companion with persistent memory, IDE workspace, MCP support, and 30+ tools. Companion-first alternative to Hermes Agent, OpenClaw, and Claude Code with desktop/browser automation and local LLM support.
 
@@ -233,6 +260,7 @@ Your own digital life form - local AI companion with persistent memory, IDE work
 ---
 
 ### santifer/career-ops
+[github.com/santifer/career-ops](https://github.com/santifer/career-ops)
 
 CareerOps - AI-powered career operations platform that automates end-to-end career management workflows. Covers job search optimization with intelligent matching algorithms, resume tailoring with ATS-optimized formatting, interview preparation with role-specific question banks and mock interview simulations, networking strategy with personalized outreach templates, salary negotiation guidance, and long-term career path planning with skills gap analysis. Drop-in compatible with Hermes Agent for building autonomous career management agents that handle the full professional development lifecycle - from job discovery through offer negotiation - with personalized strategies backed by labor market data and industry benchmarks.
 
@@ -242,6 +270,7 @@ CareerOps - AI-powered career operations platform that automates end-to-end care
 ---
 
 ### feder-cr/Jobs_Applier_AI_Agent_AIHawk
+[github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk)
 
 AIHawk - autonomous job application AI agent that automates the complete job application workflow from end to end. Discovers relevant job listings across multiple platforms (LinkedIn, Indeed, Glassdoor, company career pages), intelligently tailors resumes and cover letters to each position using semantic matching against job descriptions, auto-fills complex application forms with context-aware responses, manages application tracking with status dashboards, and follows up on pending applications with automated email reminders. Built with anti-detection measures to work naturally with applicant tracking systems. Deployable as a Hermes Agent skill for fully autonomous job hunting - set your preferences once and let the agent handle the rest 24/7 with detailed reporting on application status, response rates, and interview pipeline metrics.
 
@@ -251,6 +280,7 @@ AIHawk - autonomous job application AI agent that automates the complete job app
 ---
 
 ### google-research/timesfm
+`Python` · [github.com/google-research/timesfm](https://github.com/google-research/timesfm)
 
 TimesFM (Time Series Foundation Model) - pretrained decoder-only foundation model for zero-shot time series forecasting. Feed it any univariate time series (sales, sensor readings, stock prices, energy demand, weather) and get point forecasts with calibrated quantile prediction intervals - no training required. Supports up to 16K context points, covariate forecasting (XReg) with exogenous variables, and fine-tuning via HuggingFace Transformers + PEFT (LoRA). Includes a first-party Agent Skills standard SKILL.md for drop-in integration with Hermes Agent, Claude Code, Cursor, and Codex CLI. Runs inside BigQuery (SQL), Google Sheets (spreadsheet formulas), and Vertex AI (API endpoints).
 
@@ -264,6 +294,7 @@ TimesFM (Time Series Foundation Model) - pretrained decoder-only foundation mode
 ---
 
 ### jeecgboot/JeecgBoot
+`Java` · [github.com/jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot)
 
 JeecgBoot - enterprise-grade low-code development platform for rapidly building business applications, CRMs, ERPs, and management systems. Combines a visual low-code designer with code generation, workflow engines, form builders, and reporting tools - capable of reducing application development time by 80%+. Provides Hermes Agent with a powerful application development backend for autonomously constructing business software, generating database schemas, creating REST APIs, and deploying full-stack applications with minimal human intervention.
 
@@ -273,24 +304,28 @@ JeecgBoot - enterprise-grade low-code development platform for rapidly building 
 ---
 
 ### yang1989haoa-gif/synapse-studio
+`TypeScript` · [https://github.com/yang1989haoa-gif/synapse-studio](https://github.com/yang1989haoa-gif/synapse-studio)
 
 a local-first visual orchestration workspace for AI agents, enabling users to design, connect, test, and observe multi-agent workflows with Hermes and OpenClaw integrations, execution traces, and secure per-agent configuration.
 
 ---
 
 ### kaankacar/stellar-agent-kit
+`TypeScript` · [https://github.com/kaankacar/stellar-agent-kit](https://github.com/kaankacar/stellar-agent-kit)
 
 Connect any AI agent to Stellar / Soroban - TypeScript SDK with plugin architecture for LangChain, Vercel AI SDK, OpenAI, and Anthropic tool-calling. Includes autonomous-agent runner, Telegram bot template, and Hermes Agent integration.
 
 ---
 
 ### muyezhu/YanCotta-enterprise_challenge_sprint_1_hermes_reply-20251003220334
+`Unknown` · [https://github.com/muyezhu/YanCotta-enterprise_challenge_sprint_1_hermes_reply-20251003220334](https://github.com/muyezhu/YanCotta-enterprise_challenge_sprint_1_hermes_reply-20251003220334)
 
 A production-grade, open-source SaaS platform for predictive maintenance. This project is built on a resilient and scalable stack including FastAPI, PostgreSQL/TimescaleDB , and Redis, all with Docker and with full cloud deployment. It implements a sophisticated Multi-Agent AI system and a MLOps lifecycle with MLflow to manage 17 distinct models
 
 **Topics:** `jules-annotation-20251001`
 
 ### davidmosiah/delx-wellness-hermes
+`TypeScript` · [github.com/davidmosiah/delx-wellness-hermes](https://github.com/davidmosiah/delx-wellness-hermes)
 
 Turn Hermes into a local-first wellness agent with guided setup, onboarding, wellness skills and MCP connector presets.
 

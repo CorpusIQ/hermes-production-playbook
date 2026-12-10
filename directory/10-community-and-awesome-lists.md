@@ -7,42 +7,49 @@ Part of the [Hermes production playbook](../README.md) directory. 35 entries.
 Curated resource collections maintained by the Hermes community.
 
 ### 0xNyk/awesome-hermes-agent
+[github.com/0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent)
 
 Curated list of awesome skills, tools, integrations, and resources for Hermes Agent. The most comprehensive community-maintained awesome list. Active updates.
 
 ---
 
 ### SamurAIGPT/awesome-hermes-agent
+[github.com/SamurAIGPT/awesome-hermes-agent](https://github.com/SamurAIGPT/awesome-hermes-agent)
 
 Curated collection of skills, plugins, tools, integrations, and resources. Includes ecosystem snapshot reviews and maturity labels (production/beta/experimental).
 
 ---
 
 ### aliaihub/awesome-hermes-usecases
+[github.com/aliaihub/awesome-hermes-usecases](https://github.com/aliaihub/awesome-hermes-usecases)
 
 Curated real-world use cases for Hermes Agent - the self-improving AI agent from Nous Research. Production deployment stories and patterns.
 
 ---
 
 ### ChuckSRQ/awesome-hermes-skills
+[github.com/ChuckSRQ/awesome-hermes-skills](https://github.com/ChuckSRQ/awesome-hermes-skills)
 
 Curated collection of production-ready Hermes Agent skills - brainstorming, PR reviews, code generation, content creation.
 
 ---
 
 ### ZeroPointRepo/awesome-hermes-skills
+[github.com/ZeroPointRepo/awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills)
 
 85 built-in + 78 community skills, install-ready for Hermes Agent. Well-organized skill catalog with installation instructions.
 
 ---
 
 ### jefferyjob/awesome-hermes-agent-zh
+[github.com/jefferyjob/awesome-hermes-agent-zh](https://github.com/jefferyjob/awesome-hermes-agent-zh)
 
 Chinese-language curated list of skills, tools, integrations for Hermes Agent. (Hermes Agent 实用技能、工具、集成和资源列表)
 
 ---
 
 ### kawsarlog/awesome-hermes-agent
+[github.com/kawsarlog/awesome-hermes-agent](https://github.com/kawsarlog/awesome-hermes-agent)
 
 Beginner-friendly awesome list and guides for Hermes Agent by Nous Research. Install, skills, memory, MCP, cron, workflows, security, and curated ecosystem links. Independent community guide, not official.
 
@@ -51,6 +58,7 @@ Beginner-friendly awesome list and guides for Hermes Agent by Nous Research. Ins
 ---
 
 ### daodao97/Awesome-AI-Agent-Skills
+github.com/daodao97/Awesome-AI-Agent-Skills (repo no longer public)
 
 Curated awesome list of AI agent skills across platforms - a comprehensive collection of agent skills, plugins, and extensions compatible with Hermes Agent, Claude Code, Cursor, and other AI coding platforms. Community-driven resource for discovering and sharing agent capabilities.
 
@@ -60,24 +68,28 @@ Curated awesome list of AI agent skills across platforms - a comprehensive colle
 ---
 
 ### Anil-matcha/awesome-hermes-agent
+[github.com/Anil-matcha/awesome-hermes-agent](https://github.com/Anil-matcha/awesome-hermes-agent)
 
 Curated list of skills, plugins, tools, integrations, and resources for Hermes Agent by Nous Research. Community-driven resource collection with active curation.
 
 ---
 
 ### 0xarkstar/awesome-hermes-agent
+[github.com/0xarkstar/awesome-hermes-agent](https://github.com/0xarkstar/awesome-hermes-agent)
 
 Curated list of awesome resources for Hermes Agent by Nous Research.
 
 ---
 
 ### zcweah1981/awesome-hermes-agent-zh
+[github.com/zcweah1981/awesome-hermes-agent-zh](https://github.com/zcweah1981/awesome-hermes-agent-zh)
 
 Hermes Agent Chinese-language portal - entry path, deployment, OpenClaw migration, troubleshooting, downloadable solution packs.
 
 ---
 
 ### AlexAnys/awesome-openclaw-usecases-zh
+[github.com/AlexAnys/awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh)
 
 50+ OpenClaw use cases in Chinese - the definitive Chinese-language resource for real-world OpenClaw deployments. Covers automation, content creation, DevOps, AI assistant, and knowledge management scenarios with domestic adaptations of international cases. Essential reference for Chinese-speaking Hermes and OpenClaw users building production agent workflows.
 
@@ -86,6 +98,7 @@ Hermes Agent Chinese-language portal - entry path, deployment, OpenClaw migratio
 ---
 
 ### mergisi/awesome-openclaw-agents
+[github.com/mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents)
 
 162 OpenClaw agent templates - the largest curated collection of ready-to-deploy agent configurations for OpenClaw and Hermes. Covers automation, development, content creation, data analysis, customer support, and DevOps agent patterns with copy-paste deployment instructions. Each template includes configuration, dependencies, and usage examples. An essential launchpad for Hermes users migrating from OpenClaw or building new agent workflows.
 
@@ -94,6 +107,7 @@ Hermes Agent Chinese-language portal - entry path, deployment, OpenClaw migratio
 ---
 
 ### smaryl2634/phoenix
+`Python` · [github.com/smaryl2634/phoenix](https://github.com/smaryl2634/phoenix)
 
 Mount advanced routing, circuit breaker, and self-healing safety layers onto Hermes Agent using official hooks.
 
@@ -109,6 +123,7 @@ Curated resources for OpenClaw (Hermes predecessor) with native Hermes migration
 ---
 
 ### ksimback/hermes-ecosystem
+[github.com/ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem)
 
 Hermes Atlas - community map of every tool, skill, and integration for Hermes Agent. Discover the complete Hermes universe through an interactive, searchable directory that maps skills to use cases, tools to platforms, and integrations to workflows. The definitive community-maintained ecosystem navigator.
 
@@ -118,6 +133,7 @@ Hermes Atlas - community map of every tool, skill, and integration for Hermes Ag
 ---
 
 ### VoltAgent/awesome-agent-skills
+[github.com/VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
 
 1,000+ agent skills from official dev teams and community - the most comprehensive cross-platform agent skills directory. Curated collection of production-grade skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Hermes Agent, and other AI coding agents. Official team-verified skills alongside community contributions with quality ratings and compatibility matrices. Essential resource for discovering battle-tested skills that work across the agent ecosystem.
 
@@ -127,6 +143,7 @@ Hermes Atlas - community map of every tool, skill, and integration for Hermes Ag
 ---
 
 ### sickn33/antigravity-awesome-skills
+github.com/sickn33/antigravity-awesome-skills
 
 1,500+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, and Hermes Agent - the largest independently curated skill collection in the agent ecosystem. Massive library spanning development, content creation, automation, data analysis, and business operations. Regularly updated with new skills from the broader AI coding community. A go-to resource for Hermes users seeking proven, cross-compatible agent capabilities.
 
@@ -136,6 +153,7 @@ Hermes Atlas - community map of every tool, skill, and integration for Hermes Ag
 ---
 
 ### hesreallyhim/awesome-claude-code
+[github.com/hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
 
 Curated skills, hooks, slash-commands, agent orchestrators, and plugins for AI coding agents - the definitive resource for extending Claude Code and Hermes Agent with community-built extensions. Covers skill development patterns, hook systems, multi-agent orchestration, and IDE integration workflows. Essential reference for anyone building on Claude Code-compatible agent frameworks including Hermes Agent, with cross-compatible skill formats and shared ecosystem patterns.
 
@@ -145,6 +163,7 @@ Curated skills, hooks, slash-commands, agent orchestrators, and plugins for AI c
 ---
 
 ### anthropics/skills
+[github.com/anthropics/skills](https://github.com/anthropics/skills)
 
 Official Anthropic repository for Agent Skills - the canonical reference implementation for the agent skills protocol. Defines the standard skill format, conventions, and best practices that Hermes Agent skills follow. Essential starting point for anyone developing custom skills for Hermes or contributing to the broader agent skills ecosystem. The authoritative source for skill development patterns and protocol compliance.
 
@@ -154,6 +173,7 @@ Official Anthropic repository for Agent Skills - the canonical reference impleme
 ---
 
 ### ComposioHQ/awesome-claude-skills
+[github.com/ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
 
 Curated list of Claude Skills, resources, and tools for customizing AI workflows - one of the largest skill discovery resources in the agent ecosystem. Comprehensive directory covering development, automation, content creation, and business operations skills with Hermes Agent compatibility. Major skill discovery hub for Hermes users seeking battle-tested, community-vetted agent capabilities from the broader Claude and AI coding ecosystem.
 
@@ -163,6 +183,7 @@ Curated list of Claude Skills, resources, and tools for customizing AI workflows
 ---
 
 ### wshobson/agents
+[github.com/wshobson/agents](https://github.com/wshobson/agents)
 
 Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, GitHub Copilot, and Hermes Agent - the unified plugin discovery layer spanning every major AI coding harness. Browse, discover, and install plugins that work across your entire agent toolkit without framework lock-in. Essential resource for Hermes users building multi-harness workflows that span Claude Code, Codex, Cursor, and Copilot environments with seamless cross-platform plugin compatibility.
 
@@ -172,6 +193,7 @@ Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, Ope
 ---
 
 ### github/awesome-copilot
+[github.com/github/awesome-copilot](https://github.com/github/awesome-copilot)
 
 GitHub's official community-contributed instructions, agents, skills, and configurations for Copilot and compatible agent platforms - the authoritative Copilot extension ecosystem directly maintained by GitHub. Curated collection of Copilot-ready resources with documented Hermes Agent compatibility paths. Essential reference for organizations standardizing on GitHub's agent ecosystem while leveraging Hermes Agent for autonomous workflows beyond Copilot's built-in capabilities.
 
@@ -187,6 +209,7 @@ The most comprehensive Hermes production resource: 1,700+ pages, 1380+ repos ind
 ---
 
 ### davepoon/buildwithclaude
+[github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude)
 
 Curated hub for Claude Skills, Agents, Commands, Hooks, and Plugins. The definitive reference for discovering cross-compatible Hermes Agent skills and extensions - every Claude Code extension listed here has a direct migration path to Hermes skill format. Essential resource for expanding your agent's capabilities with community-validated, battle-tested extensions from the broader AI agent ecosystem.
 
@@ -196,6 +219,7 @@ Curated hub for Claude Skills, Agents, Commands, Hooks, and Plugins. The definit
 ---
 
 ### jeremylongshore/claude-code-plugins-plus-skills
+[github.com/jeremylongshore/claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills)
 
 Open-source marketplace with 425 plugins, 2,810 skills, and 200 agents - the largest unified repository of cross-compatible Hermes Agent extensions. Browse, discover, and install production-ready skills and plugins with verified Hermes compatibility. A one-stop marketplace for exponentially expanding your agent's toolbox with community-built capabilities spanning every domain.
 
@@ -205,6 +229,7 @@ Open-source marketplace with 425 plugins, 2,810 skills, and 200 agents - the lar
 ---
 
 ### anthropics/claude-code
+[github.com/anthropics/claude-code](https://github.com/anthropics/claude-code)
 
 Official Anthropic Claude Code repository. Agentic coding tool that lives in your terminal with full codebase understanding. Reference implementation for agent-based development workflows applicable to Hermes deployments.
 
@@ -215,6 +240,7 @@ Official Anthropic Claude Code repository. Agentic coding tool that lives in you
 ---
 
 ### shareAI-lab/learn-claude-code
+[github.com/shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
 
 Nano Claude Code-like agent harness built from scratch. Educational resource for understanding agent architecture patterns applicable to Hermes. Learn how agentic coding harnesses work by studying a minimal implementation.
 
@@ -224,6 +250,7 @@ Nano Claude Code-like agent harness built from scratch. Educational resource for
 ---
 
 ### anthropics/claude-plugins-official
+[github.com/anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
 
 Official Anthropic-managed directory of high-quality Claude Code plugins. Reference implementation for agent plugin architecture applicable to Hermes - demonstrates canonical plugin patterns, lifecycle management, and quality standards for agent extensions. The authoritative source for understanding how production-grade agent plugin systems are structured and governed.
 
@@ -234,6 +261,7 @@ Official Anthropic-managed directory of high-quality Claude Code plugins. Refere
 ---
 
 ### diet103/claude-code-infrastructure-showcase
+[github.com/diet103/claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase)
 
 Claude Code infrastructure examples with skill auto-activation, hooks, and agents. Practical architecture patterns for Hermes deployments - showcases real-world infrastructure configurations with automated skill loading, hook-based event systems, and multi-agent coordination setups that translate directly to Hermes production environments.
 
@@ -243,6 +271,7 @@ Claude Code infrastructure examples with skill auto-activation, hooks, and agent
 ---
 
 ### rohitg00/awesome-claude-code-toolkit
+[github.com/rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)
 
 Comprehensive Claude Code toolkit: 135 agents, 35 curated skills, 42 commands, 176+ plugins. Discovery resource for Hermes-compatible tools - the largest single-curator collection of cross-compatible agent extensions spanning every capability domain. An essential browsing destination for Hermes users seeking battle-tested tools, skills, and plugins from the broader agent ecosystem.
 
@@ -252,6 +281,7 @@ Comprehensive Claude Code toolkit: 135 agents, 35 curated skills, 42 commands, 1
 ---
 
 ### multica-ai/andrej-karpathy-skills
+[github.com/multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
 
 Andrej Karpathy AI skills collection - a comprehensive curated set of AI development skills, patterns, and methodologies from the legendary AI educator, researcher, and former Tesla Autopilot/OpenAI leader. Covers deep learning architecture design, neural network training methodology, practical AI engineering patterns, data curation strategies, and production ML deployment best practices refined through years of leading-edge AI research and education. Drop-in compatible with Hermes Agent for expert-level AI development capabilities backed by Karpathy's battle-tested approaches to building intelligent systems that work in the real world.
 
@@ -261,6 +291,7 @@ Andrej Karpathy AI skills collection - a comprehensive curated set of AI develop
 ---
 
 ### heilcheng/awesome-agent-skills
+[github.com/heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills)
 
 Awesome Agent Skills - a curated collection of agent skills and capabilities for AI coding agents across Claude Code, Cursor, Codex, Hermes Agent, and other platforms. Community-driven resource cataloging production-grade skills with compatibility ratings, installation guides, and real-world usage examples. An essential discovery hub for finding battle-tested agent skills that extend autonomous agent capabilities across development, operations, content creation, and domain-specific workflows.
 
@@ -270,6 +301,7 @@ Awesome Agent Skills - a curated collection of agent skills and capabilities for
 ---
 
 ### zhayujie/CowAgent
+`Python` · [github.com/zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)
 
 CowAgent - comprehensive AI agent framework for building autonomous task execution systems with multi-modal capabilities. Provides a structured approach to agent development with built-in memory management, tool integration, and multi-step reasoning pipelines. Production-ready framework for deploying autonomous agents that learn from interactions, manage complex task graphs, and coordinate across multiple knowledge domains - compatible with Hermes Agent for extended autonomous workflows.
 
@@ -277,6 +309,7 @@ CowAgent - comprehensive AI agent framework for building autonomous task executi
 **Related:** [Architecture →](https://www.corpusiq.io/docs/hermes/architecture) · [Orchestration →](#orchestration-multi-agent-swarms)
 
 ### frankxai/awesome-hermes-agent-skills
+`Python` · [github.com/frankxai/awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills)
 
 Web-first Hermes skills index and safety gate: find SKILL.md packs before installing them.
 
@@ -286,6 +319,7 @@ Web-first Hermes skills index and safety gate: find SKILL.md packs before instal
 
 ---
 ### jorinyang/awesome-skills
+`Python` · [github.com/jorinyang/awesome-skills](https://github.com/jorinyang/awesome-skills)
 
 Curated collection of Agent Skills - answer, feishu, zhike, travel, and methodology skills for Hermes Agent.
 

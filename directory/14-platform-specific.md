@@ -7,6 +7,7 @@ Part of the [Hermes production playbook](../README.md) directory. 34 entries.
 Chinese, Japanese, Korean, and other language-specific Hermes resources.
 
 ### sarthakguptadev/appubot
+[github.com/sarthakguptadev/appubot](https://github.com/sarthakguptadev/appubot)
 
 Free Grok Bot, OpenAI dots and Meta Muse alternative: AI bots that use the real apps on your own Mac, Windows or Linux PC and answer you on Telegram. Runs on Claude Code, Codex, Copilot, Cursor, Grok or OpenCode. Also an alternative to MausBot, OpenBot, OpenClaw, Hermes Agent, Manus and Claude Cowork.
 
@@ -15,6 +16,7 @@ Free Grok Bot, OpenAI dots and Meta Muse alternative: AI bots that use the real 
 ---
 
 ### chryzxc/herm
+`Swift` · [github.com/chryzxc/herm](https://github.com/chryzxc/herm)
 
 Native macOS companion for Hermes Agent: agent status in the notch, quick replies and voice, and a full workspace for chats, code review, bots and Kanban.
 
@@ -25,6 +27,7 @@ Native macOS companion for Hermes Agent: agent status in the notch, quick replie
 ---
 
 ### AZERDSQ131/Open-Hermes-Bot
+`TypeScript` · [github.com/AZERDSQ131/Open-Hermes-Bot](https://github.com/AZERDSQ131/Open-Hermes-Bot)
 
 Hermes Bot - a native Mac interface to the Hermes agents you already have.
 
@@ -35,6 +38,7 @@ Hermes Bot - a native Mac interface to the Hermes agents you already have.
 ---
 
 ### vburojevic/hermes
+`Swift` · [github.com/vburojevic/hermes](https://github.com/vburojevic/hermes)
 
 A native iPhone, iPad and Mac app for the Hermes Agent you run (beta). hermesapp.dev
 
@@ -45,6 +49,7 @@ A native iPhone, iPad and Mac app for the Hermes Agent you run (beta). hermesapp
 ---
 
 ### yantrikos/yantrik-os
+`Rust` · [github.com/yantrikos/yantrik-os](https://github.com/yantrikos/yantrik-os)
 
 AI-native Linux desktop where your AI agents (Claude Code, Hermes, OpenClaw, Pi) drive every app, remember with YantrikDB, and show proof of what they did. Boot the live ISO.
 
@@ -55,6 +60,7 @@ AI-native Linux desktop where your AI agents (Claude Code, Hermes, OpenClaw, Pi)
 ---
 
 ### PIR8-Software/hermes-android-emulator
+`Python` · [github.com/PIR8-Software/hermes-android-emulator](https://github.com/PIR8-Software/hermes-android-emulator)
 
 Control a headless Android emulator from Hermes Agent - install APKs, take screenshots, tap/swipe, live sidebar view
 
@@ -63,6 +69,7 @@ Control a headless Android emulator from Hermes Agent - install APKs, take scree
 ---
 
 ### TrebuchetDynamics/hermes-wing
+`Dart` · [github.com/TrebuchetDynamics/hermes-wing](https://github.com/TrebuchetDynamics/hermes-wing)
 
 A cross-platform mobile and desktop client for Hermes Agent.
 
@@ -71,6 +78,7 @@ A cross-platform mobile and desktop client for Hermes Agent.
 ---
 
 ### xdCloudy/Hermes-Local
+`TypeScript` · [github.com/xdCloudy/Hermes-Local](https://github.com/xdCloudy/Hermes-Local)
 
 Configurable Windows-native, loopback-only Hermes Agent workstation with CPU/CUDA llama.cpp and Hermes Launcher
 
@@ -81,6 +89,7 @@ Configurable Windows-native, loopback-only Hermes Agent workstation with CPU/CUD
 ---
 
 ### nuttaruj/hermes-homeassistant
+`Shell` · [github.com/nuttaruj/hermes-homeassistant](https://github.com/nuttaruj/hermes-homeassistant)
 
 Hermes Agent (NousResearch) + Web UI as a Home Assistant add-on. Pre-baked, in-place upstream updates, HA Ingress, setup terminal.
 
@@ -91,6 +100,7 @@ Hermes Agent (NousResearch) + Web UI as a Home Assistant add-on. Pre-baked, in-p
 ---
 
 ### Sunshine-SACA/cc-switch
+`Rust` · [github.com/Sunshine-SACA/cc-switch](https://github.com/Sunshine-SACA/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -99,6 +109,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### macblizzard/hermey
+`Swift` · [github.com/macblizzard/hermey](https://github.com/macblizzard/hermey)
 
 Native iOS and macOS client for your own Hermes agent - bot list, endless chats, group chats, approvals and voice, over your tailnet
 
@@ -109,6 +120,7 @@ Native iOS and macOS client for your own Hermes agent - bot list, endless chats,
 ---
 
 ### zimza1abim/hermes-next-android
+`Kotlin` · [github.com/zimza1abim/hermes-next-android](https://github.com/zimza1abim/hermes-next-android)
 
 Hermes Next: a native Android client for the Hermes Agent Webapp. Chats, bots, cron, skills and MCP without the web page, with instant background alerts.
 
@@ -119,6 +131,7 @@ Hermes Next: a native Android client for the Hermes Agent Webapp. Chats, bots, c
 ---
 
 ### thcuba/HAOS-hermes-agent
+`Python` · [github.com/thcuba/HAOS-hermes-agent](https://github.com/thcuba/HAOS-hermes-agent)
 
 Hermes Agent as Home Assistant OS Add-on - AI agent for HAOS
 
@@ -129,6 +142,7 @@ Hermes Agent as Home Assistant OS Add-on - AI agent for HAOS
 ---
 
 ### juev/hermes-macos
+`Swift` · [github.com/juev/hermes-macos](https://github.com/juev/hermes-macos)
 
 A native macOS client for the Hermes Agent dashboard: chats, search, attachments and hermes-push, over the tailnet
 
@@ -139,6 +153,7 @@ A native macOS client for the Hermes Agent dashboard: chats, search, attachments
 ---
 
 ### nonokomoto/hermes-voice-ios
+`Swift` · [github.com/nonokomoto/hermes-voice-ios](https://github.com/nonokomoto/hermes-voice-ios)
 
 SwiftUI voice app and Linux services for a self-hosted Hermes Agent: on-device speech in, Gemini TTS out, background runs with APNs, per-answer token and cost tracking.
 
@@ -175,6 +190,7 @@ SwiftUI voice app and Linux services for a self-hosted Hermes Agent: on-device s
 ---
 
 ### iranee/fnos-hermes-agent
+`JavaScript` · [github.com/iranee/fnos-hermes-agent](https://github.com/iranee/fnos-hermes-agent)
 
 Fnos 原生 Hermes Agent
 
@@ -183,6 +199,7 @@ Fnos 原生 Hermes Agent
 
 ---
 ### P013onEr/cc-switch
+`Rust` · [github.com/P013onEr/cc-switch](https://github.com/P013onEr/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -191,6 +208,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### yelinos/cc-switch
+`Rust` · [github.com/yelinos/cc-switch](https://github.com/yelinos/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -199,6 +217,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### bit-cook/cc-switch
+`Rust` · [github.com/bit-cook/cc-switch](https://github.com/bit-cook/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -207,6 +226,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### wheakerd/cc-switch
+`Rust` · [github.com/wheakerd/cc-switch](https://github.com/wheakerd/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -215,6 +235,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### MrDolphin/cc-switch
+`Rust` · [github.com/MrDolphin/cc-switch](https://github.com/MrDolphin/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -223,6 +244,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### xb18/cc-switch
+`Rust` · [github.com/xb18/cc-switch](https://github.com/xb18/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -231,6 +253,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### LoveDoLove-Forked-Projects/cc-switch
+`Rust` · [github.com/LoveDoLove-Forked-Projects/cc-switch](https://github.com/LoveDoLove-Forked-Projects/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -239,6 +262,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### jytx/cc-switch
+`Rust` · [github.com/jytx/cc-switch](https://github.com/jytx/cc-switch)
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
 
@@ -247,6 +271,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ---
 
 ### Strugglechen1337/Hermes-Bot
+`TypeScript` · [github.com/Strugglechen1337/Hermes-Bot](https://github.com/Strugglechen1337/Hermes-Bot)
 
 Hermes Bots - your Hermes Agent in your pocket. Private, mobile-first PWA for self-hosted Hermes Agents: live bot status, shared folder, live browser, Tailscale-first, iPhone ready.
 
@@ -255,6 +280,7 @@ Hermes Bots - your Hermes Agent in your pocket. Private, mobile-first PWA for se
 ---
 
 ### 422070876/hermes-agent-windows-patches
+[github.com/422070876/hermes-agent-windows-patches](https://github.com/422070876/hermes-agent-windows-patches)
 
 Windows compatibility patches for Hermes Agent - bash detection, file operations, fuzzy matching, browser tools, cost display, and INDEX.md fast path
 
@@ -263,6 +289,7 @@ Windows compatibility patches for Hermes Agent - bash detection, file operations
 ---
 
 ### NehoraiHadad/hermes-business
+`JavaScript` · [github.com/NehoraiHadad/hermes-business](https://github.com/NehoraiHadad/hermes-business)
 
 A friendly Windows desktop business assistant powered by a single Hermes Agent runtime
 
@@ -271,6 +298,7 @@ A friendly Windows desktop business assistant powered by a single Hermes Agent r
 ---
 
 ### cachacon-ai/hermes-agent-linux-pantheon
+`Python` · [github.com/cachacon-ai/hermes-agent-linux-pantheon](https://github.com/cachacon-ai/hermes-agent-linux-pantheon)
 
 Hermes Agent (Linux/Pantheon) - local fork tracking NousResearch/hermes-agent upstream
 
@@ -279,6 +307,7 @@ Hermes Agent (Linux/Pantheon) - local fork tracking NousResearch/hermes-agent up
 ---
 
 ### gittyforthehub/hermes-menubar
+`Swift` · [github.com/gittyforthehub/hermes-menubar](https://github.com/gittyforthehub/hermes-menubar)
 
 macOS menu-bar companion for Hermes Agent - sandal while working, checkmark when done, warning on approvals. Pure AppKit, zero deps.
 
@@ -287,6 +316,7 @@ macOS menu-bar companion for Hermes Agent - sandal while working, checkmark when
 ---
 
 ### ShengLong76/Dragon-AI-Agent
+`PowerShell` · [github.com/ShengLong76/Dragon-AI-Agent](https://github.com/ShengLong76/Dragon-AI-Agent)
 
 AirMaze Agent - one-package Windows template (embedded Hermes gateway + Bot Screen + Personal Assistant). Separate from NousResearch/hermes-agent.
 
@@ -295,6 +325,7 @@ AirMaze Agent - one-package Windows template (embedded Hermes gateway + Bot Scre
 ---
 
 ### lunitomx/agente-de-escalamiento
+`Python` · [github.com/lunitomx/agente-de-escalamiento](https://github.com/lunitomx/agente-de-escalamiento)
 
 Agente de Escalamiento - asistente de IA para escalar negocios. Instalable en Claude Code, Hermes Agent y Codex CLI. Inspirado en metodologías de escalamiento de negocios.
 
@@ -303,6 +334,7 @@ Agente de Escalamiento - asistente de IA para escalar negocios. Instalable en Cl
 ---
 
 ### Thanawat-ONZro/Awuuu
+`TypeScript` · [github.com/Thanawat-ONZro/Awuuu](https://github.com/Thanawat-ONZro/Awuuu)
 
 Awuuu 🐾 - Windows AI dog companion & dynamic island connected to local Hermes Agent & Claude Code
 

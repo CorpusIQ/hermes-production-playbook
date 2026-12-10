@@ -7,6 +7,7 @@ Part of the [Hermes production playbook](../README.md) directory. 41 entries.
 Security tools, governance frameworks, and safety systems.
 
 ### tech4242/aquaman
+`TypeScript` · [github.com/tech4242/aquaman](https://github.com/tech4242/aquaman)
 
 Credential broker for AI agents. API keys stay in the vault you already use (Keychain, 1Password, Bitwarden, HashiCorp Vault) and are injected when a command or request needs them. Works with Claude Code, Codex, OpenClaw, Hermes, Docker Sandboxes and NVIDIA OpenShell. No account, runs locally.
 
@@ -17,6 +18,7 @@ Credential broker for AI agents. API keys stay in the vault you already use (Key
 ---
 
 ### handnewb/hermes-cybersec-lab
+`Shell` · [github.com/handnewb/hermes-cybersec-lab](https://github.com/handnewb/hermes-cybersec-lab)
 
 🛡️ Turnkey cybersecurity lab for Hermes Agent - 152 tools, 247 skills, 23 frameworks (MITRE ATT&CK, MISP, CVSS, EPSS, OWASP AST10, NIST, ISO, Sigma, YARA)
 
@@ -25,6 +27,7 @@ Credential broker for AI agents. API keys stay in the vault you already use (Key
 ---
 
 ### aibuild-lab/skills-guard
+`Python` · [github.com/aibuild-lab/skills-guard](https://github.com/aibuild-lab/skills-guard)
 
 Threat scanner + trust matrix for AI skills. MIT. Port of NousResearch/hermes-agent skills_guard.py with attribution.
 
@@ -34,6 +37,7 @@ Threat scanner + trust matrix for AI skills. MIT. Port of NousResearch/hermes-ag
 ---
 
 ### butterclaw-tech/butterclaw
+`Python` · [github.com/butterclaw-tech/butterclaw](https://github.com/butterclaw-tech/butterclaw)
 
 Runtime security enforcement for autonomous AI agents.
 
@@ -44,6 +48,7 @@ Runtime security enforcement for autonomous AI agents.
 ---
 
 ### 686f6c61/Hermes-Research-PRISMA
+`Python` · [github.com/686f6c61/Hermes-Research-PRISMA](https://github.com/686f6c61/Hermes-Research-PRISMA)
 
 A reproducible Hermes Agent research runtime for systematic literature reviews, full-text evidence extraction, methodological routing, and auditable publication artifacts.
 
@@ -52,6 +57,7 @@ A reproducible Hermes Agent research runtime for systematic literature reviews, 
 ---
 
 ### red4711/dropvault
+`Python` · [github.com/red4711/dropvault](https://github.com/red4711/dropvault)
 
 Vaultwarden-backed secret source + dashboard drop-in for Hermes Agent - drop secrets in a browser, values never enter LLM context.
 
@@ -60,6 +66,7 @@ Vaultwarden-backed secret source + dashboard drop-in for Hermes Agent - drop sec
 ---
 
 ### quotumorg/rh-preflight
+`Python` · [github.com/quotumorg/rh-preflight](https://github.com/quotumorg/rh-preflight)
 
 Hermes Agent plugin and MCP server (rh-preflight-mcp on PyPI): asks HEY Research and eleven Robinhood Chain projects before an agent acts. A joint plugin by quotum and HEY Research.
 
@@ -70,6 +77,7 @@ Hermes Agent plugin and MCP server (rh-preflight-mcp on PyPI): asks HEY Research
 ---
 
 ### Elsfa7-110/Hermes-BugHunter
+`Python` · [github.com/Elsfa7-110/Hermes-BugHunter](https://github.com/Elsfa7-110/Hermes-BugHunter)
 
 skills for bug hunting and red-team work - 98 Agent Skills for bug bounty research, web application security testing, external attack-surface assessment, validation, and reporting, designed to be loaded by Hermes Agent
 
@@ -78,6 +86,7 @@ skills for bug hunting and red-team work - 98 Agent Skills for bug bounty resear
 ---
 
 ### IVRZ-da/agentiker-scout
+`Python` · [github.com/IVRZ-da/agentiker-scout](https://github.com/IVRZ-da/agentiker-scout)
 
 Unified analysis, bug-hunt & web-research plugin for Hermes Agent - 43 tools across code analysis, vulnerability scanning, and autonomous research
 
@@ -86,6 +95,7 @@ Unified analysis, bug-hunt & web-research plugin for Hermes Agent - 43 tools acr
 ---
 
 ### 503496348-ops/hermes-doctor
+`Python` · [github.com/503496348-ops/hermes-doctor](https://github.com/503496348-ops/hermes-doctor)
 
 Hermes Doctor (白龙马医生) - Hermes Agent 自诊断与安全自愈插件。体检、药方匹配、修复计划、病历沉淀、飞书消息路由。
 
@@ -96,6 +106,7 @@ Hermes Doctor (白龙马医生) - Hermes Agent 自诊断与安全自愈插件。
 ---
 
 ### tenuo-ai/hermes-tenuo
+`Python` · [github.com/tenuo-ai/hermes-tenuo](https://github.com/tenuo-ai/hermes-tenuo)
 
 Tenuo authorization plugin for Hermes Agent
 
@@ -104,6 +115,7 @@ Tenuo authorization plugin for Hermes Agent
 ---
 
 ### Gaijin-01/prompt-firewall
+`Python` · [github.com/Gaijin-01/prompt-firewall](https://github.com/Gaijin-01/prompt-firewall)
 
 Deterministic prompt-injection firewall plugin for Hermes Agent. Quarantines injection-shaped content in untrusted tool output and enforces at the action boundary via public Hermes plugin hooks.
 
@@ -112,6 +124,7 @@ Deterministic prompt-injection firewall plugin for Hermes Agent. Quarantines inj
 ---
 
 ### arotonal-ai/hermes-headroom-plugin
+`Python` · [github.com/arotonal-ai/hermes-headroom-plugin](https://github.com/arotonal-ai/hermes-headroom-plugin)
 
 Hermes Agent plugin for safe Headroom context reduction: CCR retrieval, /headroom status/smoke/audit, loopback-first proxy guardrails, and OS/Python runtime smoke.
 
@@ -120,6 +133,7 @@ Hermes Agent plugin for safe Headroom context reduction: CCR retrieval, /headroo
 ---
 
 ### anatolijlaptev1991-ctrl/hermes-self-harness
+`Python` · [github.com/anatolijlaptev1991-ctrl/hermes-self-harness](https://github.com/anatolijlaptev1991-ctrl/hermes-self-harness)
 
 Governance layer for Hermes Agent - session pinning, static guard, SLO, audits, reproducible builds
 
@@ -130,6 +144,7 @@ Governance layer for Hermes Agent - session pinning, static guard, SLO, audits, 
 ---
 
 ### TLLABS-dev/daemonaudit
+`Python` · [github.com/TLLABS-dev/daemonaudit](https://github.com/TLLABS-dev/daemonaudit)
 
 Red/blue security audit for self-hosted AI agent daemons - finds the secrets, the open doors, and the blast radius.
 
@@ -140,6 +155,7 @@ Red/blue security audit for self-hosted AI agent daemons - finds the secrets, th
 ---
 
 ### IT-Help-San-Diego/calibration-scope
+`Rust` · [github.com/IT-Help-San-Diego/calibration-scope](https://github.com/IT-Help-San-Diego/calibration-scope)
 
 Test local AI models like a scientist: ground-truth benchmarks for LM Studio + cloud LLMs. Vision/tools/reasoning/security, N=3 trials, SHA3-sealed evidence, live Rust+SSE dashboard. No marketing numbers - your hardware, your proof.
 
@@ -148,6 +164,7 @@ Test local AI models like a scientist: ground-truth benchmarks for LM Studio + c
 ---
 
 ### vsj4394/hermes-health-apollo
+`Python` · [github.com/vsj4394/hermes-health-apollo](https://github.com/vsj4394/hermes-health-apollo)
 
 Sync Oura, calendar, and email data to provide local-first health insights for the Hermes agent.
 
@@ -156,6 +173,7 @@ Sync Oura, calendar, and email data to provide local-first health insights for t
 ---
 
 ### revenium/hermes-revenium
+`Python` · [github.com/revenium/hermes-revenium](https://github.com/revenium/hermes-revenium)
 
 [Labs] Budget enforcement and token metering skill for Hermes agents. Tracks AI spend via Revenium, enforces configurable budget guardrails, and reports usage automatically, so agents never silently blow through your token budget.
 
@@ -164,6 +182,7 @@ Sync Oura, calendar, and email data to provide local-first health insights for t
 ---
 
 ### prsnex/prsn-id-hermes
+`Python` · [github.com/prsnex/prsn-id-hermes](https://github.com/prsnex/prsn-id-hermes)
 
 Gives a Hermes agent its digital ID and enables AI agents to seal emails and files.
 
@@ -174,6 +193,7 @@ Gives a Hermes agent its digital ID and enables AI agents to seal emails and fil
 ---
 
 ### Infisical/agent-vault
+`Go` · [github.com/Infisical/agent-vault](https://github.com/Infisical/agent-vault)
 
 A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
 
@@ -183,6 +203,7 @@ A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Herm
 ---
 
 ### kenryu42/cc-safety-net
+`TypeScript` · [github.com/kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)
 
 An AI coding agent guardrail - a CLI hook that blocks destructive git and filesystem commands and secret file access before they execute. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Copilot CLI, Cursor, Gemini CLI, Hermes Agent, Kimi Code, OpenClaw, OpenCode, and Pi.
 
@@ -192,6 +213,7 @@ An AI coding agent guardrail - a CLI hook that blocks destructive git and filesy
 ---
 
 ### Strategic-Automation/violin
+`Python` · [github.com/Strategic-Automation/violin](https://github.com/Strategic-Automation/violin)
 
 Supervised agentic Hermes Agent pentest profile with 31 playbooks and 10 reference documents.
 
@@ -202,12 +224,14 @@ Supervised agentic Hermes Agent pentest profile with 31 playbooks and 10 referen
 ---
 
 ### jnMetaCode/shellward
+`Python` · [github.com/jnMetaCode/shellward](https://github.com/jnMetaCode/shellward)
 
 AI Agent Security Middleware - 8-layer defense, DLP data flow, prompt injection protection. Hermes-compatible security layer.
 
 ---
 
 ### ThreatDefence/agentic-attack-detections
+`Python` · [github.com/ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)
 
 Detection rules and IOCs for AI agent attack frameworks - ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero. KQL hunts for Microsoft Sentinel and Defender XDR, plus Sigma, Suricata, Zeek, YARA, Splunk, Elastic and STIX 2.1 exports.
 
@@ -217,6 +241,7 @@ Detection rules and IOCs for AI agent attack frameworks - ARTEX, Cairn, PentAGI,
 ---
 
 ### SECBLOK/belay
+`Rust` · [github.com/SECBLOK/belay](https://github.com/SECBLOK/belay)
 
 Open-source local-first security layer for AI coding agents (Claude Code, Codex and compatible harnesses).
 
@@ -227,6 +252,7 @@ Open-source local-first security layer for AI coding agents (Claude Code, Codex 
 ---
 
 ### agentveil-protocol/agentveil-sdk
+`Python` · [github.com/agentveil-protocol/agentveil-sdk](https://github.com/agentveil-protocol/agentveil-sdk)
 
 Independent AI agent security SDK: risky actions on configured routes require an external check before they proceed.
 
@@ -237,6 +263,7 @@ Independent AI agent security SDK: risky actions on configured routes require an
 ---
 
 ### codegraphtheory/chainforge
+`Python` · github.com/codegraphtheory/chainforge (repo no longer public)
 
 Installable Hermes Agent profile for a security-first blockchain architect specializing in smart contracts, Solidity, Solana, DeFi, audits, governance, and tokenomics.
 
@@ -274,6 +301,7 @@ OAuth lifecycle management with refresh automation, expiration monitoring, and a
 ---
 
 ### aiconnai/agentshield
+`Rust` · [github.com/aiconnai/agentshield](https://github.com/aiconnai/agentshield)
 
 🛡️ Offline Rust security scanner for AI agent tools & MCP servers - MCP, Hermes Agent, CrewAI, LangChain/LangGraph, GPT Actions, Cursor Rules. Catches command injection, credential exfiltration, SSRF & unsafe file access; a typical MCP server scans in <50 ms. CLI, GitHub Action, VS Code, SARIF.
 
@@ -282,6 +310,7 @@ OAuth lifecycle management with refresh automation, expiration monitoring, and a
 
 ---
 ### dmmeteo/hermes-secret-drop
+`Python` · [github.com/dmmeteo/hermes-secret-drop](https://github.com/dmmeteo/hermes-secret-drop)
 
 Ask for a secret without putting it in chat. Self-hosted broker + Hermes plugin with origin-bound one-shot links, browser HPKE, and one-time claims for Discord and Telegram. Not security-audited.
 
@@ -290,6 +319,7 @@ Ask for a secret without putting it in chat. Self-hosted broker + Hermes plugin 
 ---
 
 ### mahope/hermes-passiv
+`HTML` · [github.com/mahope/hermes-passiv](https://github.com/mahope/hermes-passiv)
 
 Passiv - stifter af en selvkørende indtægt. Clean Copy, compliance-værktøjer, e-bøger, API og mere. Bygget af Hermes Agent.
 
@@ -298,6 +328,7 @@ Passiv - stifter af en selvkørende indtægt. Clean Copy, compliance-værktøjer
 ---
 
 ### Amsal1/autonomous-oss-contributor
+`Python` · [github.com/Amsal1/autonomous-oss-contributor](https://github.com/Amsal1/autonomous-oss-contributor)
 
 Self-hosted AI agent that finds, implements and validates open-source contributions from your own GitHub account. Every public action needs your two-tap approval on Telegram. Deterministic gatekeeper, sandboxed LLM runs, dry-run by default.
 
@@ -306,6 +337,7 @@ Self-hosted AI agent that finds, implements and validates open-source contributi
 ---
 
 ### jdavis-cyber/lliam-gov
+`Python` · [github.com/jdavis-cyber/lliam-gov](https://github.com/jdavis-cyber/lliam-gov)
 
 Lliam-GOV - a personal AI agent with enterprise-grade governance built in. Multi-provider local-CLI inference, append-only hash-chained audit, encryption at rest, ISO/IEC 42001-aligned. Built on Hermes (Nous Research, MIT).
 
@@ -314,6 +346,7 @@ Lliam-GOV - a personal AI agent with enterprise-grade governance built in. Multi
 ---
 
 ### kfairley9999/hermes-phone-agent
+`Python` · [github.com/kfairley9999/hermes-phone-agent](https://github.com/kfairley9999/hermes-phone-agent)
 
 Guarded phone and SMS skills for Nous Research's Hermes Agent: allowlist, confirmation, spend caps, audit log, and a no-cost mock mode · Python
 
@@ -322,6 +355,7 @@ Guarded phone and SMS skills for Nous Research's Hermes Agent: allowlist, confir
 ---
 
 ### adithyakuruva007/red_agent
+`Kotlin` · [github.com/adithyakuruva007/red_agent](https://github.com/adithyakuruva007/red_agent)
 
 A local-first AI agent that grows with you. Essentially a Hermes agent in your pocket, connecting directly to your Obsidian vault to act as your Second Brain. Offline-capable, sandboxed, and built with absolute privacy.
 
@@ -330,6 +364,7 @@ A local-first AI agent that grows with you. Essentially a Hermes agent in your p
 ---
 
 ### swanandapps/hermes-agent-exercise
+`Python` · [github.com/swanandapps/hermes-agent-exercise](https://github.com/swanandapps/hermes-agent-exercise)
 
 Trade-compliance research agent on the Nous Research Hermes runtime - single tool-using agent, 2-agent handoff, and open-weight model swap by config
 
@@ -338,6 +373,7 @@ Trade-compliance research agent on the Nous Research Hermes runtime - single too
 ---
 
 ### dribulotta/Hermes-DOHAA
+`Python` · [github.com/dribulotta/Hermes-DOHAA](https://github.com/dribulotta/Hermes-DOHAA)
 
 Evidence-gated governance and self-improvement layer for Hermes Agent, implementing DOHAA.
 
@@ -346,6 +382,7 @@ Evidence-gated governance and self-improvement layer for Hermes Agent, implement
 ---
 
 ### aeoess/hermes-audit-walker
+`Python` · [github.com/aeoess/hermes-audit-walker](https://github.com/aeoess/hermes-audit-walker)
 
 Offline audit walker for the APS x hermes-decision-receipts reference integration (NousResearch/hermes-agent#11692)
 

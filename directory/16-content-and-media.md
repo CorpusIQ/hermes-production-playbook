@@ -7,6 +7,7 @@ Part of the [Hermes production playbook](../README.md) directory. 17 entries.
 Video generation, content creation, and media processing with Hermes.
 
 ### TechFlipsi/FlipsiBridge
+`Kotlin` · [github.com/TechFlipsi/FlipsiBridge](https://github.com/TechFlipsi/FlipsiBridge)
 
 FlipsiBridge - Android device node for J.A.R.V.I.S. (forked from raulvidis/hermes-android, MIT). Voice, camera, screen & device control for the Hermes Agent.
 
@@ -15,6 +16,7 @@ FlipsiBridge - Android device node for J.A.R.V.I.S. (forked from raulvidis/herme
 ---
 
 ### mertkayacs/postkitty
+`Python` · [github.com/mertkayacs/postkitty](https://github.com/mertkayacs/postkitty)
 
 One post in, every platform out. A Hermes Agent plugin that turns text, photos and landscape video into checked, ready-to-post files for every platform. Local, no API keys. One of the best free and open source plugins for Hermes Agent on automatic multi social media content editing.
 
@@ -23,6 +25,7 @@ One post in, every platform out. A Hermes Agent plugin that turns text, photos a
 ---
 
 ### RezaHarirchian/hermes-tallyhand
+`Python` · [github.com/RezaHarirchian/hermes-tallyhand](https://github.com/RezaHarirchian/hermes-tallyhand)
 
 Twitch chat for Hermes Agent: roles enforced in code, bans wait for the owner's approval.
 
@@ -33,6 +36,7 @@ Twitch chat for Hermes Agent: roles enforced in code, bans wait for the owner's 
 ---
 
 ### Kuazzymyzay/Rohit-Ghumare-rohitg00
+[github.com/Kuazzymyzay/Rohit-Ghumare-rohitg00](https://github.com/Kuazzymyzay/Rohit-Ghumare-rohitg00)
 
 https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh
 
@@ -55,6 +59,7 @@ Cross-platform publishing: X, LinkedIn, TikTok, Instagram, YouTube. Postiz-power
 ---
 
 ### hollisorg/iv-studio
+`JavaScript` · [github.com/hollisorg/iv-studio](https://github.com/hollisorg/iv-studio)
 
 Free, open-source AI film studio on your own PC. Recurring characters, MiniMax H3 and Seedance shots, voices, music, a short-film wizard and a real editor, running on your own ComfyUI or your own cloud GPU. Windows, Mac and Linux, with 216 MCP tools so Claude Code, Codex or Hermes can drive it end to end.
 
@@ -72,12 +77,14 @@ Production-grade content extraction agent for YouTube and Web. Hermes-compatible
 ---
 
 ### smfworks/smf-notebooklm-video-pipeline
+[github.com/smfworks/smf-notebooklm-video-pipeline](https://github.com/smfworks/smf-notebooklm-video-pipeline)
 
 Google NotebookLM to social content pipeline. Create compelling social content from NotebookLM audio overviews. Hermes-integrated.
 
 ---
 
 ### aiunlocked1412/hermes-agent-pixel
+`JavaScript` · [github.com/aiunlocked1412/hermes-agent-pixel](https://github.com/aiunlocked1412/hermes-agent-pixel)
 
 Watch your Hermes agent work live as a character in the Pixel Agents online world. Visual representation of agent activity.
 
@@ -91,6 +98,7 @@ Help-first community engagement: 6x daily commenting, cross-platform monitoring,
 ---
 
 ### locomoki/tomorrows-front-page
+`Python` · [github.com/locomoki/tomorrows-front-page](https://github.com/locomoki/tomorrows-front-page)
 
 Turn any topic into tomorrow's front page with MiroFish simulation - AI-powered front page generation that transforms trending topics into newspaper-style editorial layouts. Creative content generation skill for Hermes Agent that visualizes what matters as professional front pages with automated layout and typography.
 
@@ -100,6 +108,7 @@ Turn any topic into tomorrow's front page with MiroFish simulation - AI-powered 
 ---
 
 ### Delibread0601/askaipods
+`TypeScript` · [github.com/Delibread0601/askaipods](https://github.com/Delibread0601/askaipods)
 
 Search AI podcast quotes by topic across Lex Fridman, Dwarkesh Patel, No Priors, Latent Space, and more - semantic search engine for AI podcast knowledge discovery. Discover expert insights by topic across the top AI and tech podcast ecosystem, Hermes-compatible for research workflows and content curation.
 
@@ -108,6 +117,7 @@ Search AI podcast quotes by topic across Lex Fridman, Dwarkesh Patel, No Priors,
 
 ---
 ### Kuazzymyzay/hermes-setup
+[github.com/Kuazzymyzay/hermes-setup](https://github.com/Kuazzymyzay/hermes-setup)
 
 https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh
 
@@ -116,6 +126,7 @@ https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install
 ---
 
 ### JoaoMarcos44/hermes-agent-pr-assets
+[github.com/JoaoMarcos44/hermes-agent-pr-assets](https://github.com/JoaoMarcos44/hermes-agent-pr-assets)
 
 Public image assets embedded in hermes-agent PR/issue descriptions (not part of the codebase).
 
@@ -124,6 +135,7 @@ Public image assets embedded in hermes-agent PR/issue descriptions (not part of 
 ---
 
 ### Fedirino/Mori
+`HTML` · [github.com/Fedirino/Mori](https://github.com/Fedirino/Mori)
 
 Voice-first AI assistant. Talk to it through a web app, routes to a private Hermes Agent backend.
 
@@ -132,6 +144,7 @@ Voice-first AI assistant. Talk to it through a web app, routes to a private Herm
 ---
 
 ### Talkingoxo/hermes-render-free
+`Python` · [github.com/Talkingoxo/hermes-render-free](https://github.com/Talkingoxo/hermes-render-free)
 
 Minimal Render compatibility wrapper for the official NousResearch Hermes Agent image
 
@@ -142,6 +155,7 @@ Minimal Render compatibility wrapper for the official NousResearch Hermes Agent 
 Deepfake detection and media verification for autonomous agents.
 
 ### resemble-ai/detect-skill
+`Python` · [github.com/resemble-ai/detect-skill](https://github.com/resemble-ai/detect-skill)
 
 Deepfake detection for agents. Verify media authenticity before agents act on content.
 
