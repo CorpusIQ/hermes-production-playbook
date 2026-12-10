@@ -2,14 +2,14 @@
 
 # Hermes Agent, in production
 
-**The operator's repository: 3,917 documents, 2,096 skill pages, 1,566 MCP servers and 1,402 ecosystem repositories, plus the playbook for running all of it unattended.**
+**The operator's repository: 3,917 documents, 2,096 skill pages, 1,566 MCP servers and 1,399 ecosystem repositories, plus the playbook for running all of it unattended.**
 
 [![Stars](https://img.shields.io/github/stars/CorpusIQ/hermes-production-playbook?style=flat-square&color=0aa)](https://github.com/CorpusIQ/hermes-production-playbook/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-0aa.svg?style=flat-square)](LICENSE)
 [![Docs](https://img.shields.io/badge/documents-3%2C917-1f6feb.svg?style=flat-square)](#whats-inside)
 [![Skills](https://img.shields.io/badge/skill_pages-2%2C096-8b5cf6.svg?style=flat-square)](skills/catalog/index.md)
 [![MCP](https://img.shields.io/badge/mcp_servers-1%2C566-d97706.svg?style=flat-square)](mcp/servers/index.md)
-[![Repos](https://img.shields.io/badge/ecosystem_repos-1%2C402-059669.svg?style=flat-square)](directory/README.md)
+[![Repos](https://img.shields.io/badge/ecosystem_repos-1%2C399-059669.svg?style=flat-square)](directory/README.md)
 
 [**The playbook**](playbook/README.md) · [**The kit**](kit/README.md) · [**The directory**](directory/README.md) · [**Skills**](skills/catalog/index.md) · [**MCP servers**](mcp/servers/index.md) · [**Setup**](setup/index.md) · [**Troubleshooting**](troubleshooting/index.md)
 
@@ -27,7 +27,7 @@ you find out at 3 am that something stopped three weeks ago.
 This repository is that literature, plus the map of everything everyone else has built.
 
 It is deliberately large. There are 3,917 documents here and none of them is padding: 2,096 skill pages,
-1,566 MCP server pages, 1,402 ecosystem repositories in 16 categories, 8 production documents, a copy-in
+1,566 MCP server pages, 1,399 ecosystem repositories in 16 categories, 8 production documents, a copy-in
 kit, and the setup, architecture, governance, security and troubleshooting material that the rest of the
 ecosystem assumes you already read.
 
@@ -37,7 +37,7 @@ ecosystem assumes you already read.
 |---|---|---|
 | **Playbook** | 8 documents | The parts that break, and what to do about each |
 | **Kit** | 9 files | 6 skills, 3 tested scripts, 3 templates you can copy in |
-| **Directory** | 1,402 repos | The ecosystem, in 16 categories, with what each one does |
+| **Directory** | 1,399 repos | The ecosystem, in 16 categories, with what each one does |
 | **Skills** | 2,096 pages | Every skill pack in the ecosystem, with install steps and gotchas |
 | **MCP** | 1,566 pages | Every server, what it exposes, how to reach it |
 | **Setup** | 12 guides | Install, VPS, cloud, backup and restore, cron patterns |
@@ -119,7 +119,7 @@ Every section below is browsable. Each folder has an `index.md` that lists its c
 |---|---|---|
 | [**playbook/**](playbook/README.md) | 11 | The eight production documents, plus the operational playbooks and level-up blueprints collected from the ecosystem |
 | [**kit/**](kit/README.md) | 9 | Six portable skills, three reference scripts, three templates, `.env.example` |
-| [**directory/**](directory/README.md) | 17 | 1,402 ecosystem repositories in 16 categories, each with a description of what it does |
+| [**directory/**](directory/README.md) | 17 | 1,399 ecosystem repositories in 16 categories, each with a description of what it does |
 | [**skills/**](skills/catalog/index.md) | 2,096 | 1,861 skill catalog pages plus 235 marketplace entries: what it does, how to install it, what breaks |
 | [**mcp/**](mcp/servers/index.md) | 1,566 | Server pages, spec notes, connector notes and the directory listing |
 | [**setup/**](setup/index.md) | 12 | Local install, VPS, cloud, backup and restore, and the cron patterns that survive a reboot |
@@ -191,7 +191,7 @@ Templates: [SOUL](kit/templates/SOUL.template.md), [AGENTS](kit/templates/AGENTS
 
 ## The directory
 
-1,402 repositories in 16 categories. No ranking, no sponsorship, no star counts: they drift within weeks
+1,399 repositories in 16 categories. No ranking, no sponsorship, no star counts: they drift within weeks
 and a stale number is worse than none.
 
 | Category | Entries |
@@ -205,7 +205,7 @@ and a stale number is worse than none.
 | [MCP and integrations](directory/07-mcp-and-integrations.md) | 281 |
 | [UI and dashboards](directory/08-ui-and-dashboards.md) | 133 |
 | [Tools and utilities](directory/09-tools-and-utilities.md) | 217 |
-| [Community and awesome lists](directory/10-community-and-awesome-lists.md) | 35 |
+| [Community and awesome lists](directory/10-community-and-awesome-lists.md) | 32 |
 | [Documentation and learning](directory/11-documentation-and-learning.md) | 17 |
 | [Domain applications](directory/13-domain-applications.md) | 35 |
 | [Platform specific](directory/14-platform-specific.md) | 34 |

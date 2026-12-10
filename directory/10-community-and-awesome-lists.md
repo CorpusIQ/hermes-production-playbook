@@ -1,6 +1,6 @@
 # Community & Awesome Lists
 
-Part of the [Hermes production playbook](../README.md) directory. 35 entries.
+Part of the [Hermes production playbook](../README.md) directory. 32 entries.
 
 <!-- generated from the curated ecosystem index -->
 
@@ -10,13 +10,6 @@ Curated resource collections maintained by the Hermes community.
 [github.com/0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent)
 
 Curated list of awesome skills, tools, integrations, and resources for Hermes Agent. The most comprehensive community-maintained awesome list. Active updates.
-
----
-
-### SamurAIGPT/awesome-hermes-agent
-[github.com/SamurAIGPT/awesome-hermes-agent](https://github.com/SamurAIGPT/awesome-hermes-agent)
-
-Curated collection of skills, plugins, tools, integrations, and resources. Includes ecosystem snapshot reviews and maturity labels (production/beta/experimental).
 
 ---
 
@@ -54,16 +47,6 @@ Chinese-language curated list of skills, tools, integrations for Hermes Agent. (
 Beginner-friendly awesome list and guides for Hermes Agent by Nous Research. Install, skills, memory, MCP, cron, workflows, security, and curated ecosystem links. Independent community guide, not official.
 
 **Key capabilities:** agentskills, ai-agents, ai-assistant, awesome, awesome-list, beginner-guide, cron, devtools
-
----
-
-### daodao97/Awesome-AI-Agent-Skills
-github.com/daodao97/Awesome-AI-Agent-Skills (repo no longer public)
-
-Curated awesome list of AI agent skills across platforms - a comprehensive collection of agent skills, plugins, and extensions compatible with Hermes Agent, Claude Code, Cursor, and other AI coding platforms. Community-driven resource for discovering and sharing agent capabilities.
-
-**Key capabilities:** Curated skill list, multi-platform agent skills, community-driven, Hermes-compatible, skill discovery
-**Related:** [Skills Catalog →](https://www.corpusiq.io/docs/hermes/skills/catalog)
 
 ---
 
@@ -115,13 +98,6 @@ Mount advanced routing, circuit breaker, and self-healing safety layers onto Her
 
 ---
 
-### SamurAIGPT/awesome-openclaw
-[github.com/SamurAIGPT/awesome-openclaw](https://github.com/SamurAIGPT/awesome-openclaw)
-
-Curated resources for OpenClaw (Hermes predecessor) with native Hermes migration path.
-
----
-
 ### ksimback/hermes-ecosystem
 [github.com/ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem)
 
@@ -142,8 +118,8 @@ Hermes Atlas - community map of every tool, skill, and integration for Hermes Ag
 
 ---
 
-### sickn33/antigravity-awesome-skills
-github.com/sickn33/antigravity-awesome-skills
+### sickn33/agentic-awesome-skills
+github.com/sickn33/agentic-awesome-skills
 
 1,500+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, and Hermes Agent - the largest independently curated skill collection in the agent ecosystem. Massive library spanning development, content creation, automation, data analysis, and business operations. Regularly updated with new skills from the broader AI coding community. A go-to resource for Hermes users seeking proven, cross-compatible agent capabilities.
 
@@ -218,8 +194,8 @@ Curated hub for Claude Skills, Agents, Commands, Hooks, and Plugins. The definit
 
 ---
 
-### jeremylongshore/claude-code-plugins-plus-skills
-[github.com/jeremylongshore/claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills)
+### jeremylongshore/tons-of-skills-marketplace
+[github.com/jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace)
 
 Open-source marketplace with 425 plugins, 2,810 skills, and 200 agents - the largest unified repository of cross-compatible Hermes Agent extensions. Browse, discover, and install production-ready skills and plugins with verified Hermes compatibility. A one-stop marketplace for exponentially expanding your agent's toolbox with community-built capabilities spanning every domain.
 
