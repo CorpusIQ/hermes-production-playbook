@@ -191,8 +191,8 @@ Production-grade Kubernetes operator for nousresearch/hermes-agent: declarative 
 
 ---
 
-### paperclipinc/hermes-operator
-`Go` · [github.com/paperclipinc/hermes-operator](https://github.com/paperclipinc/hermes-operator)
+### stubbi/hermes-operator
+`Go` · [github.com/stubbi/hermes-operator](https://github.com/stubbi/hermes-operator)
 
 Production-grade Kubernetes operator for Hermes Agent - deploy, scale, and manage Hermes agents as K8s resources.
 
@@ -219,8 +219,8 @@ Desktop customization via Hermes - let your agent configure your Linux desktop e
 
 ---
 
-### anomaliagent007-hue/hermes-mimo-bridge
-`Python` · [github.com/anomaliagent007-hue/hermes-mimo-bridge](https://github.com/anomaliagent007-hue/hermes-mimo-bridge)
+### knoxfinder/hermes-mimo-bridge
+`Python` · [github.com/knoxfinder/hermes-mimo-bridge](https://github.com/knoxfinder/hermes-mimo-bridge)
 
 Production bridge between Hermes Agent and Xiaomi MiMo API - long-chain reasoning for IoT device control.
 
@@ -279,16 +279,6 @@ Production Docker template for cloud deployment. Battle-tested container configu
 
 **Status:** Beta 
 **Key capabilities:** Production Docker, cloud deployment, container template
-
----
-
-### ellickjohnson/portainer-stack-hermes
-`Dockerfile` · github.com/ellickjohnson/portainer-stack-hermes
-
-Docker Compose + Portainer stack for Hermes. One-click deployment with management UI.
-
-**Status:** Experimental 
-**Key capabilities:** Docker Compose, Portainer, one-click deployment
 
 ---
 

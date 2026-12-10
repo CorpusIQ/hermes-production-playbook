@@ -811,8 +811,8 @@ Self-hosted Hermes agents for a team: one curl install, isolated agents, a permi
 
 ---
 
-### Stxyu-p/trimtok
-`Python` · [github.com/Stxyu-p/trimtok](https://github.com/Stxyu-p/trimtok)
+### StxyuP/trimtok
+`Python` · [github.com/StxyuP/trimtok](https://github.com/StxyuP/trimtok)
 
 Universal, deterministic context compressor for AI coding agents & IDEs (Claude Code, Cursor, Antigravity, Codex, Gemini, Hermes) - 88.3% token reduction, lossless TOON v2 JSON tables, AST code skeletonization, and SQLite WAL + Zstd CCR (#c1) recovery over stdio MCP.
 
@@ -1561,8 +1561,8 @@ Miniverse pixel worlds bridge for Hermes. Connect agents to interactive pixel ar
 
 ---
 
-### vectorize-io/hindsight
-`Python` · [github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+### hindsightai/hindsight
+`Python` · [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 
 Long-term memory: retain, recall, reflect. Persistent agent memory with reflection cycles.
 
@@ -1590,16 +1590,6 @@ Autonomous agent for the Crustocean platform. Hermes-powered autonomous operatio
 
 **Status:** Beta 
 **Key capabilities:** Crustocean platform, autonomous agent, operations
-
----
-
-### Rainhoole/hermes-agent-acp-skill
-`Python` · github.com/Rainhoole/hermes-agent-acp-skill
-
-Multi-agent delegation via ACP (Hermes/Codex/Claude Code). Agent Communication Protocol skill for cross-agent tasks.
-
-**Status:** Beta 
-**Key capabilities:** ACP delegation, multi-agent, cross-framework communication
 
 ---
 
@@ -1650,16 +1640,6 @@ Outlook and Microsoft 365 Graph API integration. Office productivity tools from 
 
 **Status:** Beta 
 **Key capabilities:** Outlook integration, Microsoft 365, Graph API
-
----
-
-### aivanelabs/agent-android
-`Python` · github.com/aivanelabs/agent-android
-
-LAN-first Android control without USB/ADB. Wireless Android device management for Hermes.
-
-**Status:** Beta 
-**Key capabilities:** Android control, LAN-first, wireless, no ADB
 
 ---
 
@@ -1765,16 +1745,6 @@ AI agents + MCPs + workflow automation platform with ~400 MCP servers. Open-sour
 
 ---
 
-### mystx-ai/mystx-skill-mcp
-github.com/mystx-ai/mystx-skill-mcp (repo no longer public)
-
-MCP server for agent skill management and discovery - Mystx AI's Model Context Protocol server enabling seamless skill installation, execution, and management across Hermes Agent and compatible platforms. Provides standardized skill lifecycle management through MCP with discovery, versioning, and cross-platform compatibility.
-
-**Key capabilities:** MCP server, skill management, skill discovery, cross-platform, skill lifecycle, Hermes-compatible
-**Related:** [MCP Guide →](https://www.corpusiq.io/docs/hermes/mcp) · [Skills Catalog →](https://www.corpusiq.io/docs/hermes/skills/catalog)
-
----
-
 ### cohnen/mcp-google-ads
 `TypeScript` · [github.com/cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads)
 
@@ -1825,8 +1795,8 @@ Code graph context for AI coding agents - provides structured code knowledge gra
 
 ---
 
-### getsentry/XcodeBuildMCP
-[github.com/getsentry/XcodeBuildMCP](https://github.com/getsentry/XcodeBuildMCP)
+### getsentry/MobileBuildMCP
+[github.com/getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)
 
 Sentry Xcode Build MCP - Model Context Protocol server connecting autonomous agents to Xcode build systems and Sentry error monitoring. Enables Hermes Agent to trigger Xcode builds, monitor build status, retrieve build logs, and correlate build failures with Sentry error reports through standardized MCP tool calls.
 
@@ -1869,8 +1839,8 @@ Connect Hermes Agent to WebsitePublisher.ai via MCP - 59 tools for AI-powered we
 
 ---
 
-### wottz-inc/shopify-hermes-oauth
-`TypeScript` · [https://github.com/wottz-inc/shopify-hermes-oauth](https://github.com/wottz-inc/shopify-hermes-oauth)
+### wottz/shopify-hermes-oauth
+`TypeScript` · [https://github.com/wottz/shopify-hermes-oauth](https://github.com/wottz/shopify-hermes-oauth)
 
 Hermes-first Shopify OAuth connector for agent-safe multi-store access, read-only reporting, guardrails, audit logging, and MCP integration.
 
@@ -2059,16 +2029,6 @@ Teach your AI agent to run SEO & AI-search visibility through Sightkick - SKILL.
 Ülkücü Baba - Hermes Agent kişisel fork’u: mg paneli, USD maliyet tavanı, kademe onay kapısı. Amateur project built with AI agents (Claude Code, Codex, Z.ai) - feedback welcome! 🙏
 
 **Key capabilities:** agent-framework, ai-agent, autonomous-agent, claude, cli, discord-bot, hermes-agent, llm
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
-### phamviet86/hermes-a2a-gateway
-`Python` · [github.com/phamviet86/hermes-a2a-gateway](https://github.com/phamviet86/hermes-a2a-gateway)
-
-A durable A2A gateway connecting Hermes with AI agents. Codex Desktop is the first verified integration.
-
-**Key capabilities:** a2a, agent-to-agent, ai-agents, codex, gateway, hermes-agent, mcp, model-context-protocol
 **Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
 
 ---
@@ -2423,8 +2383,8 @@ Universal zero-dependency Skylight Calendar 2 Connector & MCP Server for AI agen
 
 ---
 
-### Stxyu-p/memcore
-`Python` · [github.com/Stxyu-p/memcore](https://github.com/Stxyu-p/memcore)
+### StxyuP/memcore
+`Python` · [github.com/StxyuP/memcore](https://github.com/StxyuP/memcore)
 
 Global, governed, bitemporal memory engine for autonomous AI coding agents & IDEs - shared ~/.memcore brain across Claude Code, Cursor, Antigravity, Codex, Gemini & Hermes with SQLite WAL + FTS5 + sqlite-vec SIMD + model2vec hybrid RRF recall over stdio MCP.
 

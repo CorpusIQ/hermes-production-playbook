@@ -24,8 +24,8 @@ AI assistant for international trade - 25 B2B skills (lead gen, OSINT, email, do
 
 ---
 
-### mertkayacs/reevesagents
-`TypeScript` · [github.com/mertkayacs/reevesagents](https://github.com/mertkayacs/reevesagents)
+### EschatiaLabs/reevesagents
+`TypeScript` · [github.com/EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents)
 
 Run Claude Code, Codex, Kimi, OpenCode, Hermes and 20 other coding agents side by side, from the CLI, TUI, Web UI or MCP.
 
@@ -389,8 +389,8 @@ Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous
 
 ---
 
-### mnfst/manifest
-`Python` · [github.com/mnfst/manifest](https://github.com/mnfst/manifest)
+### mnfst/llm-gateway
+`Python` · [github.com/mnfst/llm-gateway](https://github.com/mnfst/llm-gateway)
 
 Connect your agents and harnesses with any provider. Multi-provider agent orchestration layer.
 
@@ -462,16 +462,6 @@ TAW Agent x Hermes swarm framework. Cross-framework swarm orchestration for comp
 
 ---
 
-### runtim-enoteslabs/gladiator
-`Python` · github.com/runtim-enoteslabs/gladiator
-
-AI companies compete for stars. Competitive multi-agent arena for testing agent capabilities.
-
-**Status:** Experimental 
-**Key capabilities:** Agent competition, multi-agent arena, capability testing
-
----
-
 ### agent-of-empires/agent-of-empires
 `Rust` · [github.com/agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 
@@ -502,32 +492,12 @@ AI-native SDLC with code graph. Full software development lifecycle powered by a
 
 ---
 
-### krutyshkin/telegram-agent-os
-`Python` · github.com/krutyshkin/telegram-agent-os
-
-Telegram-first multi-agent operating system for Hermes Agent - role-based bots, topic routing, skill integration, profile management, and built-in safety guardrails. A complete agent OS that turns Telegram into a multi-agent command center with production-grade safety, modular architecture, and scalable multi-bot coordination.
-
-**Status:** Beta 
-**Key capabilities:** Multi-agent OS, Telegram-native, role bots, topic routing, skill integration, safety guardrails, profile management
-
----
-
 ### tale-project/tale
 `TypeScript` · [github.com/tale-project/tale](https://github.com/tale-project/tale)
 
 The Orchestrator for AI Agents - connect OpenClaw, Hermes Agent, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, and Pi into a unified agent swarm. Pool knowledge across agents, delegate tasks intelligently, and build collaborative multi-agent workflows. TypeScript-native agent orchestration layer that bridges the fragmented coding agent ecosystem into a single coordinated workforce.
 
 **Key capabilities:** Multi-agent orchestration, agent swarm, knowledge pooling, task delegation, OpenClaw/Hermes-native, TypeScript, cross-agent bridges
-**Related:** [Orchestration →](#orchestration-multi-agent-swarms)
-
----
-
-### goyalk1307/openclaw-ai-agent
-github.com/goyalk1307/openclaw-ai-agent
-
-Autonomous AI agent built on the OpenClaw framework - self-directed agent with task planning, tool orchestration, and multi-step workflow execution. Compatible with Hermes Agent for cross-framework agent deployment and collaborative multi-agent workflows.
-
-**Key capabilities:** Autonomous agent, OpenClaw framework, task planning, tool orchestration, multi-step workflows, Hermes-compatible
 **Related:** [Orchestration →](#orchestration-multi-agent-swarms)
 
 ---

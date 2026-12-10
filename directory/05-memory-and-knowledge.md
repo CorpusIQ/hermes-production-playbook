@@ -428,17 +428,6 @@ Long-term memory for Hermes agents via 7 structured Notion databases. Heuristic 
 
 ---
 
-### stennyc/filemem
-`Python` · [github.com/stennyc/filemem](https://github.com/stennyc/filemem)
-
-File-based memory provider plugin for Hermes Agent - zero-dependency, local-first L0-L2 tiered memory with keyword-overlap search, auto-extract/retrieve, offline consolidation, and cross-device shared pool
-
-**Maintainer:** stennyc
-**Topics:** agent, context, file-based, hermes-agent, llm, memory, plugin, semantic-search, zero-dependency
-**Status:** Active · **Last push:** 2026-11-24
-
----
-
 ### thedotmack/claude-mem
 `TypeScript` · [github.com/thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
 
@@ -536,17 +525,6 @@ Open-source cross-agent memory layer for coding agents via MCP. Compatible with 
 Hermes-style persistent memory and learning loop for Pi coding agent
 
 **Key capabilities:** context-engineering, harness, harness-engineering, memory, pi
-
----
-
-### 410979729/scope-recall-hermes
-`Python` · [github.com/410979729/scope-recall-hermes](https://github.com/410979729/scope-recall-hermes)
-
-Bounded local memory core with SQLite as the sole fact authority and rebuildable vector companions (LanceDB by default, sqlite-bruteforce fallback). Hermes, Codex, Claude Code, WorkBuddy and DeepSeek Harness attach to one shared store as entries, and each memory records which agent it came in through. Facts are drawn from accumulated evidence, and only the owner's explicit correction or confirmation changes one.
-
-**Maintainer:** Scope Recall (PyPI package `hermes-scope-recall`, MIT) 
-**Key capabilities:** Single SQLite store, source-backed recall, scope isolation, hybrid retrieval, owner-only fact correction, local management CLI (browse/search/history/correct/mute/delete), portable export with hashes, reproducible recall-quality benchmark 
-**Related:** [Memory Stack →](https://www.corpusiq.io/docs/hermes/knowledge) · [Knowledge Architecture →](https://www.corpusiq.io/docs/hermes/knowledge)
 
 ---
 
@@ -729,15 +707,15 @@ Local-first SQLite memory for Hermes with authority lanes, recall snippets, audi
 
 ---
 
-### luluthehermeticcrabBot/phronesis
-`JavaScript` · [https://github.com/luluthehermeticcrabBot/phronesis](https://github.com/luluthehermeticcrabBot/phronesis)
+### luluthehungrycat/phronesis
+`JavaScript` · [https://github.com/luluthehungrycat/phronesis](https://github.com/luluthehungrycat/phronesis)
 
 Practical wisdom from agent experience. Auto-skill creation, FTS5 session search, persona system, memory consolidation, and Telegram notifications - bridging Hermes Agent's adaptive learning loop into OpenCode's plugin ecosystem.
 
 ---
 
-### samrusani/AliceBot
-`Python` · [https://github.com/samrusani/AliceBot](https://github.com/samrusani/AliceBot)
+### samrusani/AliceMemory
+`Python` · [https://github.com/samrusani/AliceMemory](https://github.com/samrusani/AliceMemory)
 
 Local-first AI agent memory and second-brain runtime with MCP, governed scheduler, live capture connectors, dogfood telemetry, OpenClaw, and Hermes integrations.
 
@@ -751,13 +729,6 @@ Local-first AI agent memory and second-brain runtime with MCP, governed schedule
 Model-agnostic memory substrate for AI agents
 
 **Topics:** `ai-agents`, `knowledge-graph`, `memory`, `python`
-
----
-
-### Aphelios01-sdk/hermes-brain
-`Python` · Aphelios01-sdk/hermes-brain (repo no longer public)
-
-Hermes Agent skills and memories - AI training knowledge base
 
 ---
 
@@ -776,16 +747,6 @@ Persistent code memory for AI coding agents, kept in your project on your machin
 **Maintainer:** dfrostar
 **Topics:** `agent-memory`, `knowledge-graph`, `persistent-memory`, `local-first`, `mcp`
 **Key capabilities:** Prompt-scoped file retrieval, next-file prediction, file co-usage learning, local-first project storage, MCP support for Claude Code / Cursor / Cline / Hermes-Agent, benchmarks published with misses
-
----
-
-### yun520-1/mark-heartflow-skill
-`JavaScript` · github.com/yun520-1/mark-heartflow-skill (repo no longer public)
-
-心虫 (HeartFlow) - Cognitive state encoder + autonomous decision engine. 60 modules encode raw text into structured cognitive data, judgment engine handles multi-path decisions, decision routing does field tracking, self-healing RL learns from errors. Invoked by Hermes Agent via MCP, providing structured cognitive snapshots to LLMs.
-
-**Key capabilities:** Cognitive state encoding, multi-path decision engine, field tracking, self-healing reinforcement learning, MCP-native integration, structured cognitive snapshots
-**Maintainer:** yun520-1
 
 ---
 

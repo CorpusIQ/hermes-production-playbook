@@ -77,24 +77,10 @@ Continuous evaluation and benchmarking pipeline for Nous Research open-source mo
 
 ---
 
-### am423/hermesbenchv0_1
-`Python` · [github.com/am423/hermesbenchv0_1](https://github.com/am423/hermesbenchv0_1)
+### am423/hermes-bench-tool-call
+`Python` · [github.com/am423/hermes-bench-tool-call](https://github.com/am423/hermes-bench-tool-call)
 
 Hermes Agent benchmark v0.1 - evaluate local models on actual tool-calling performance within Hermes.
-
----
-
-### CogalNocloz/Hermes_evaluation
-`Vue` · github.com/CogalNocloz/Hermes_evaluation (repo no longer public)
-
-Benchmark Hermes - Hello World Nuxt 4 style evaluation framework.
-
----
-
-### Panoramar8046/hermes-agent-metaharness
-`Python` · github.com/Panoramar8046/hermes-agent-metaharness
-
-Optimize LLM system quality using an outer-loop meta-harness to auto-tune Hermes agent configurations.
 
 ---
 
@@ -116,13 +102,6 @@ Source code for SANER 2022 research paper "HERMES: Using Commit Message Analysis
 [github.com/devghori1264/Hermes_Research_Paper_arxive_preprint](https://github.com/devghori1264/Hermes_Research_Paper_arxive_preprint)
 
 arXiv preprint for Hermes research.
-
----
-
-### izillionways/academic-research-skills-hermes
-github.com/izillionways/academic-research-skills-hermes (repo no longer public)
-
-Hermes-compatible adaptation of Academic Research Skills for deep research workflows.
 
 ---
 

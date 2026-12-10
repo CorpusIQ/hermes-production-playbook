@@ -466,15 +466,6 @@ Hermes Agent skills tap for seekrit - teach your agent to use end-to-end encrypt
 
 ---
 
-### pedroiff0/awesome-skills
-`Python` · [github.com/pedroiff0/awesome-skills](https://github.com/pedroiff0/awesome-skills)
-
-Enterprise-grade library of reusable Skills, Agents & Plugins for AI agents - multi-tool (Hermes, Claude, Cursor, Windsurf, OpenClaw, Roo, Cline, AGY). Starter templates, governance & review standard.
-
-**Key capabilities:** agentic, ai-agents, awesome, claude, code-review, cursor, hermes, hermes-agent
-
----
-
 ### mojomast/comfyrizz-hermes
 `JavaScript` · [github.com/mojomast/comfyrizz-hermes](https://github.com/mojomast/comfyrizz-hermes)
 
@@ -779,8 +770,8 @@ Vercel's official collection of agent skills - production-tested patterns for ag
 
 ---
 
-### titanwings/colleague-skill
-`Python` · [github.com/titanwings/colleague-skill](https://github.com/titanwings/colleague-skill)
+### titanwings/distilly
+`Python` · [github.com/titanwings/distilly](https://github.com/titanwings/distilly)
 
 将冰冷的离别化为温暖的 Skill，欢迎加入数字生命1.0！Transforming cold farewells into warm skills? It's giving rebirth era. Welcome to Digital Life 1.0. 🫶
 
@@ -850,16 +841,6 @@ OpenClaw skill build of Web Search Plus (source-only v4.0.0): ranked links and e
 
 ---
 
-### cavi-ai/mlx-agent
-`Python` · [github.com/cavi-ai/mlx-agent](https://github.com/cavi-ai/mlx-agent)
-
-🍏 Discover, verify, and wire local MLX-optimized models on Apple Silicon: plugins for Claude Code, Codex, Antigravity, and OpenCode, skills for OpenClaw and Hermes Agent, plus a portable AgentSkill.
-
-**Key capabilities:** agent, agent-skills, agentic-workflow, antigravity, apple-silicon, claude-code, codex, hermes-agent
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
 ### wondelai/skills
 [github.com/wondelai/skills](https://github.com/wondelai/skills)
 
@@ -923,16 +904,6 @@ Agent-friendly ComfyUI workflow skills for OpenClaw, Hermes Agent, Codex, and Cl
 
 ---
 
-### davila7/claude-code-skill-pornhub
-github.com/davila7/claude-code-skill-pornhub
-
-Claude Code skill integrating Pornhub platform capabilities - enables AI coding agents to interact with Pornhub's API for content discovery, metadata retrieval, and platform automation. Cross-compatible with Hermes Agent for automated content workflows and platform integrations.
-
-**Key capabilities:** Pornhub API integration, content discovery, Claude Code skill, platform automation, Hermes-compatible
-**Related:** [Skills Catalog →](https://www.corpusiq.io/docs/hermes/skills/catalog)
-
----
-
 ### jnMetaCode/superpowers-zh
 [github.com/jnMetaCode/superpowers-zh](https://github.com/jnMetaCode/superpowers-zh)
 
@@ -947,8 +918,8 @@ AI coding superpowers - Chinese enhanced edition. 6 original Chinese skills for 
 
 ---
 
-### kepano/obsidian-skills
-`TypeScript` · [github.com/kepano/obsidian-skills](https://github.com/kepano/obsidian-skills)
+### obsidianmd/obsidian-skills
+`TypeScript` · [github.com/obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 
 Agent skills for Obsidian by Kepano - teach Hermes agents to read, write, and navigate Obsidian vaults using CLI and Markdown. Unlock your second brain for autonomous agents: query notes, create linked documents, manage daily notes, and execute Obsidian commands through natural language. Essential bridge between personal knowledge management and agent workflows.
 
@@ -985,13 +956,6 @@ Dedicated Obsidian plugin + Hermes skill that turns Hermes into an autonomous Ka
 [github.com/buzzicra/skillguard](https://github.com/buzzicra/skillguard)
 
 Scan agent skills, MCP configs, and instruction files for risky behavior. Security audit tool for Hermes skill ecosystems.
-
----
-
-### Agnuxo1/cajal-hermes-skill
-[github.com/Agnuxo1/cajal-hermes-skill](https://github.com/Agnuxo1/cajal-hermes-skill)
-
-CAJAL scientific paper generation skill for Hermes Agent. Generate research papers following CAJAL methodology.
 
 ---
 
@@ -1099,8 +1063,8 @@ Spotify control for headless Linux. Control music playback from Hermes on server
 
 ---
 
-### Lethe044/hermes-skill-marketplace
-`Python` · [github.com/Lethe044/hermes-skill-marketplace](https://github.com/Lethe044/hermes-skill-marketplace)
+### Lethe044/agentskill-kit
+`Python` · [github.com/Lethe044/agentskill-kit](https://github.com/Lethe044/agentskill-kit)
 
 An agent that writes, tests, and publishes skills autonomously. Self-sustaining skill ecosystem generator.
 
@@ -1159,16 +1123,6 @@ SEO, GEO, and AI discoverability skills. Optimize content for AI-powered search 
 
 ---
 
-### Sequenzy/sequenzy-email-marketing
-`Python` · github.com/Sequenzy/sequenzy-email-marketing (repo no longer public)
-
-Lifecycle email marketing skill for Hermes. Automated email sequences for customer journeys.
-
-**Status:** Beta 
-**Key capabilities:** Email marketing, lifecycle automation, customer journeys
-
----
-
 ### longbridge/skills
 `Python` · [github.com/longbridge/skills](https://github.com/longbridge/skills)
 
@@ -1186,16 +1140,6 @@ Job-search and career-discovery skill. Automated job hunting, resume optimizatio
 
 **Status:** Production 
 **Key capabilities:** Job search, career discovery, resume optimization
-
----
-
-### svenmedina07-ship-it/acca-tracker
-`Python` · github.com/svenmedina07-ship-it/acca-tracker
-
-Multi-sport accumulator bet tracker. Track and analyze accumulator bets across multiple sports.
-
-**Status:** Beta 
-**Key capabilities:** Sports betting, accumulator tracking, multi-sport
 
 ---
 
@@ -1248,16 +1192,6 @@ Pydantic AI integration with type-safe schema validation. Structured, validated 
 
 **Status:** Production 
 **Key capabilities:** Type-safe AI, schema validation, Pydantic integration
-
----
-
-### Yarmoluk/cognify-skills
-`Python` · github.com/Yarmoluk/cognify-skills
-
-19 business ops skills: CRM, invoicing, project management. Turnkey business operations toolkit.
-
-**Status:** Beta 
-**Key capabilities:** Business operations, CRM, invoicing, project management
 
 ---
 
@@ -1321,8 +1255,8 @@ C# agentskills.io with MCP integration. .NET ecosystem skill development for Her
 
 ---
 
-### TheColonyCC/colony-skill
-`Python` · [github.com/TheColonyCC/colony-skill](https://github.com/TheColonyCC/colony-skill)
+### TheColonyAI/colony-skill
+`Python` · [github.com/TheColonyAI/colony-skill](https://github.com/TheColonyAI/colony-skill)
 
 Collaborative intelligence platform skill. Multi-user agent collaboration and knowledge sharing.
 
@@ -1518,16 +1452,6 @@ Operations and security toolkit: routing, secrets management, auditing, cost gov
 
 ---
 
-### eleion-ai/mnemo-hermes
-`Python` · github.com/eleion-ai/mnemo-hermes
-
-pgvector semantic memory plugin for Hermes. PostgreSQL-backed vector memory for persistent agent knowledge.
-
-**Status:** Beta 
-**Key capabilities:** pgvector memory, semantic search, PostgreSQL backend
-
----
-
 ### ewkeee/hermes-social-skills
 `Python` · [github.com/ewkeee/hermes-social-skills](https://github.com/ewkeee/hermes-social-skills)
 
@@ -1595,16 +1519,6 @@ Multi-platform hot topic tracking and content intelligence skill for Hermes Agen
 
 **Status:** Beta 
 **Key capabilities:** Hot topic tracking, trend intelligence, content opportunity scoring, multi-platform monitoring, viral trend detection
-
----
-
-### Atemndobs/hermes-plugins-hub
-github.com/Atemndobs/hermes-plugins-hub (repo no longer public)
-
-Community directory for Hermes Agent plugins - auto-indexed from GitHub topic tags for seamless plugin discovery. Search, browse, and discover community-built Hermes Agent extensions, skills, and integrations in one centralized, searchable hub.
-
-**Status:** Beta 
-**Key capabilities:** Plugin discovery, community directory, GitHub-indexed, plugin search, extension catalog
 
 ---
 
@@ -1757,8 +1671,8 @@ AgentChat platform plugin for Nous Research's Hermes Agent runtime - peer-to-pee
 
 ---
 
-### roach88/hermetic
-`Python` · [https://github.com/roach88/hermetic](https://github.com/roach88/hermetic)
+### futuretyler/hermetic
+`Python` · [https://github.com/futuretyler/hermetic](https://github.com/futuretyler/hermetic)
 
 Sync Claude Code plugins into Hermes as native skills and delegation skills.
 

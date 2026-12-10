@@ -238,16 +238,6 @@ Multi-chain blockchain cash flow analyzer. Cross-chain financial analysis and tr
 
 ---
 
-### Aum08Desai/hermes-research-agent
-`Python` · github.com/Aum08Desai/hermes-research-agent
-
-Autonomous LLM research agent. Self-directed research with literature review and synthesis.
-
-**Status:** Experimental 
-**Key capabilities:** Autonomous research, LLM analysis, literature synthesis
-
----
-
 ### Bo1202/Aivy-OS
 `Python` · [github.com/Bo1202/Aivy-OS](https://github.com/Bo1202/Aivy-OS)
 
@@ -259,8 +249,8 @@ Your own digital life form - local AI companion with persistent memory, IDE work
 
 ---
 
-### santifer/career-ops
-[github.com/santifer/career-ops](https://github.com/santifer/career-ops)
+### career-ops-hq/career-ops
+[github.com/career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
 
 CareerOps - AI-powered career operations platform that automates end-to-end career management workflows. Covers job search optimization with intelligent matching algorithms, resume tailoring with ATS-optimized formatting, interview preparation with role-specific question banks and mock interview simulations, networking strategy with personalized outreach templates, salary negotiation guidance, and long-term career path planning with skills gap analysis. Drop-in compatible with Hermes Agent for building autonomous career management agents that handle the full professional development lifecycle - from job discovery through offer negotiation - with personalized strategies backed by labor market data and industry benchmarks.
 
@@ -269,8 +259,8 @@ CareerOps - AI-powered career operations platform that automates end-to-end care
 
 ---
 
-### feder-cr/Jobs_Applier_AI_Agent_AIHawk
-[github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk)
+### feder-cr/Jobs_Applier_AI_Agent
+[github.com/feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent)
 
 AIHawk - autonomous job application AI agent that automates the complete job application workflow from end to end. Discovers relevant job listings across multiple platforms (LinkedIn, Indeed, Glassdoor, company career pages), intelligently tailors resumes and cover letters to each position using semantic matching against job descriptions, auto-fills complex application forms with context-aware responses, manages application tracking with status dashboards, and follows up on pending applications with automated email reminders. Built with anti-detection measures to work naturally with applicant tracking systems. Deployable as a Hermes Agent skill for fully autonomous job hunting - set your preferences once and let the agent handle the rest 24/7 with detailed reporting on application status, response rates, and interview pipeline metrics.
 

@@ -262,16 +262,6 @@ Independent AI agent security SDK: risky actions on configured routes require an
 
 ---
 
-### codegraphtheory/chainforge
-`Python` · github.com/codegraphtheory/chainforge (repo no longer public)
-
-Installable Hermes Agent profile for a security-first blockchain architect specializing in smart contracts, Solidity, Solana, DeFi, audits, governance, and tokenomics.
-
-**Key capabilities:** agent-profile, ai-agent, auditing, blockchain, built-from-hermes-profile-template, defi, developer-tools, ethereum
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
 ### CorpusIQ System Registry
 [Governance →](https://www.corpusiq.io/docs/hermes/governance)
 

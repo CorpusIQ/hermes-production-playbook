@@ -168,19 +168,6 @@ Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-pl
 
 ---
 
-### dongsheng123132/u-hermes
-`HTML` · [github.com/dongsheng123132/u-hermes](https://github.com/dongsheng123132/u-hermes)
-
-Windows portable AI USB edition of Hermes Agent built for Chinese-speaking developers. The engine unpacks to a local cache on the host machine while conversations, config, skills and memory stay on the stick, so the same working setup moves between computers without re-setup. A server-issued device wallet supplies usable quota before any key is entered. The Linux Live USB builder in the repo is archived and no longer maintained.
-
-**Maintainer:** dongsheng123132 
-**License:** MIT 
-**Topics:** ai-agent, chinese, hermes-agent, linux-live, offline-ai, portable, usb, windows 
-**Status:** Only the open-source shell is published here (website, docs, archived Linux builder); the launcher, device wallet client and cloud billing are closed-source. 
-**Related:** [Core & Official →](#core-official) · [Platform-Specific →](#platform-specific)
-
----
-
 ### operatecenter/operate-hermes-plugin
 `Python` · [github.com/operatecenter/operate-hermes-plugin](https://github.com/operatecenter/operate-hermes-plugin)
 

@@ -596,8 +596,8 @@ Desktop Companion for Hermes Agent. Native desktop application with system tray 
 
 ---
 
-### EKKOLearnAI/hermes-studio
-`TypeScript` · [github.com/EKKOLearnAI/hermes-studio](https://github.com/EKKOLearnAI/hermes-studio)
+### EKKOLearnAI/ekko-studio
+`TypeScript` · [github.com/EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio)
 
 Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs overview, skills browser, and agent configuration. MCP-native.
 
@@ -712,8 +712,8 @@ AI-native office suite (Docs, Sheets, Slides, PDF) where the Hermes Agent is the
 
 ---
 
-### rusty4444/hermes-android
-`Dart` · [github.com/rusty4444/hermes-android](https://github.com/rusty4444/hermes-android)
+### rusty4444/ares
+`Dart` · [github.com/rusty4444/ares](https://github.com/rusty4444/ares)
 
 Android client for Hermes Agent - chat with your Hermes sessions from a phone or tablet over local Wi-Fi or a private Tailscale network.
 
