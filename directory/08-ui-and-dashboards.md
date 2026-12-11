@@ -165,15 +165,6 @@ Local web UI to inspect Claude Code, Codex, GitHub Copilot, OpenCode and Hermes 
 
 ---
 
-### anatolijlaptev1991-ctrl/hermes-ru
-`TypeScript` · [github.com/anatolijlaptev1991-ctrl/hermes-ru](https://github.com/anatolijlaptev1991-ctrl/hermes-ru)
-
-🇷🇺 Русская локализация Hermes Agent Desktop (Windows). defineLocale + build: нативная система i18n, ничего не ломает. Alpha-тестирование.
-
-**Key capabilities:** alpha, beta, electron, hermes-agent, hermes-desktop, locale, localization, npm
-
----
-
 ### bdhhsx/hermes-companion
 `HTML` · [github.com/bdhhsx/hermes-companion](https://github.com/bdhhsx/hermes-companion)
 

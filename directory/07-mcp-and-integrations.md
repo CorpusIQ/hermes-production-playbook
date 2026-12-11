@@ -661,16 +661,6 @@ Estándar QA 11X para Agentes de IA (Hermes, Claude, Antigravity, etc.) y humano
 
 ---
 
-### DaBinBinah/dia-bridge
-`JavaScript` · [github.com/DaBinBinah/dia-bridge](https://github.com/DaBinBinah/dia-bridge)
-
-这是Dia 反代magpie插件，把 Dia 浏览器内置 AI 变成 MCP 工具，给 ClaudeCode、Hermes、DSH、Codex用（支持 macOS / Windows，Linux 可远程连）模型是：Claude opus5.5 | Bridge Dia browser AI into MCP tools for Claude Code & Magpie
-
-**Key capabilities:** dia, macos, magpie-plugin, mcp, windows
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
 ### JS-PACKAGE/WebChatMCP.js
 `JavaScript` · [github.com/JS-PACKAGE/WebChatMCP.js](https://github.com/JS-PACKAGE/WebChatMCP.js)
 

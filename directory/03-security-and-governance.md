@@ -132,17 +132,6 @@ Hermes Agent plugin for safe Headroom context reduction: CCR retrieval, /headroo
 
 ---
 
-### anatolijlaptev1991-ctrl/hermes-self-harness
-`Python` · [github.com/anatolijlaptev1991-ctrl/hermes-self-harness](https://github.com/anatolijlaptev1991-ctrl/hermes-self-harness)
-
-Governance layer for Hermes Agent - session pinning, static guard, SLO, audits, reproducible builds
-
-**Maintainer:** anatolijlaptev1991-ctrl
-**Topics:** alpha, governance, hermes-agent, hermes-desktop, npm, python, reproducible-build, security, session-pinning, slo
-**Status:** Active · **Last push:** 2026-07-14
-
----
-
 ### TLLABS-dev/daemonaudit
 `Python` · [github.com/TLLABS-dev/daemonaudit](https://github.com/TLLABS-dev/daemonaudit)
 
