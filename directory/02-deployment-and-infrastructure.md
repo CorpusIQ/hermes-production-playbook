@@ -1,6 +1,6 @@
 # Deployment & Infrastructure
 
-Part of the [Hermes production playbook](../README.md) directory. 58 entries.
+Part of the [Hermes production playbook](../README.md) directory. 54 entries.
 
 <!-- generated from the curated ecosystem index -->
 

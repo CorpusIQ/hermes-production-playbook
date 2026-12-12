@@ -1,6 +1,6 @@
 # Domain Applications
 
-Part of the [Hermes production playbook](../README.md) directory. 35 entries.
+Part of the [Hermes production playbook](../README.md) directory. 34 entries.
 
 <!-- generated from the curated ecosystem index -->
 

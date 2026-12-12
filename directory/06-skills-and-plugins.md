@@ -1,6 +1,6 @@
 # Skills & Plugins
 
-Part of the [Hermes production playbook](../README.md) directory. 254 entries.
+Part of the [Hermes production playbook](../README.md) directory. 240 entries.
 
 <!-- generated from the curated ecosystem index -->
 
@@ -1889,15 +1889,6 @@ Signet for Hermes Agent: an email leaves your agent only with your seal on that 
 OneHaus plugins, skills and MCP config for AI assistants (ChatGPT, Claude, Cursor, Hermes and more)
 
 **Key capabilities:** ai-agents, chatgpt, claude, family-organizer, household, mcp, mcp-server, model-context-protocol
-
----
-
-### Satyenderparihar/hermes-agent
-`Shell` · [github.com/Satyenderparihar/hermes-agent](https://github.com/Satyenderparihar/hermes-agent)
-
-⚡ 273 Free Tools, Skills, Cockpits & Plugins for Nous Research Hermes Agent (Multi-OS Vault: Mac, Windows, Mobile)
-
-**Key capabilities:** ai-agents, awesome-hermes-agent, hermes-agent, nous-research, plugins, skills
 
 ---
 

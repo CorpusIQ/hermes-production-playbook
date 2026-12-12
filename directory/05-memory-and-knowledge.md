@@ -1,6 +1,6 @@
 # Memory & Knowledge
 
-Part of the [Hermes production playbook](../README.md) directory. 120 entries.
+Part of the [Hermes production playbook](../README.md) directory. 114 entries.
 
 <!-- generated from the curated ecosystem index -->
 

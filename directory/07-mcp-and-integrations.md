@@ -1,6 +1,6 @@
 # MCP & Integrations
 
-Part of the [Hermes production playbook](../README.md) directory. 281 entries.
+Part of the [Hermes production playbook](../README.md) directory. 273 entries.
 
 <!-- generated from the curated ecosystem index -->
 
@@ -2159,16 +2159,6 @@ Tapline plugin for Hermes Agent: public data from YouTube, Google Maps, TikTok, 
 Local-first memory for Hermes Agent backed by 1AIVault. Bounded recall, scoped memory writes, and one shared vault for Claude Code and Codex.
 
 **Key capabilities:** 1aivault, ai-agents, claude-code, codex, hermes-agent, local-first, mcp, memory
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
-### OleMurpho/wetnoodle
-`Python` · [github.com/OleMurpho/wetnoodle](https://github.com/OleMurpho/wetnoodle)
-
-Local, session-aware memory archive for Hermes Agent: numpy + sqlite + local Ollama embeddings, served to agents over MCP.
-
-**Key capabilities:** agent-memory, embeddings, hermes, mcp, memory, ollama, rag, sqlite
 **Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
 
 ---

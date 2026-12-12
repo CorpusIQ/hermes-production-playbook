@@ -1,6 +1,6 @@
 # Tools & Utilities
 
-Part of the [Hermes production playbook](../README.md) directory. 217 entries.
+Part of the [Hermes production playbook](../README.md) directory. 212 entries.
 
 <!-- generated from the curated ecosystem index -->
 

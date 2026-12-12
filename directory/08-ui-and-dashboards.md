@@ -1,6 +1,6 @@
 # UI & Dashboards
 
-Part of the [Hermes production playbook](../README.md) directory. 133 entries.
+Part of the [Hermes production playbook](../README.md) directory. 132 entries.
 
 <!-- generated from the curated ecosystem index -->
 

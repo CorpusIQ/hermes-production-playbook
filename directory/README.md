@@ -1,6 +1,6 @@
 # The directory
 
-1,365 repositories in the Hermes ecosystem, sorted by what you would be trying to do when you go
+1,338 repositories in the Hermes ecosystem, sorted by what you would be trying to do when you go
 looking for them.
 
 Every entry has a description of what the project actually does. There are no star counts here on
@@ -21,20 +21,20 @@ no sponsorship.
 | See what everybody else has already built | [Community and awesome lists](10-community-and-awesome-lists.md) |
 
 **All categories:** [Core and official](01-core-and-official.md) 17 ·
-[Deployment](02-deployment-and-infrastructure.md) 57 ·
-[Security](03-security-and-governance.md) 39 ·
+[Deployment](02-deployment-and-infrastructure.md) 54 ·
+[Security](03-security-and-governance.md) 35 ·
 [Orchestration](04-orchestration-multi-agent-and-swarms.md) 91 ·
-[Memory](05-memory-and-knowledge.md) 116 ·
-[Skills](06-skills-and-plugins.md) 245 ·
-[MCP](07-mcp-and-integrations.md) 276 ·
+[Memory](05-memory-and-knowledge.md) 114 ·
+[Skills](06-skills-and-plugins.md) 240 ·
+[MCP](07-mcp-and-integrations.md) 273 ·
 [UI](08-ui-and-dashboards.md) 132 ·
-[Tools](09-tools-and-utilities.md) 213 ·
+[Tools](09-tools-and-utilities.md) 212 ·
 [Awesome lists](10-community-and-awesome-lists.md) 32 ·
-[Learning](11-documentation-and-learning.md) 17 ·
+[Learning](11-documentation-and-learning.md) 13 ·
 [Domain apps](13-domain-applications.md) 34 ·
-[Platforms](14-platform-specific.md) 34 ·
+[Platforms](14-platform-specific.md) 32 ·
 [Research](15-research-and-benchmarks.md) 14 ·
-[Content and media](16-content-and-media.md) 18 ·
+[Content and media](16-content-and-media.md) 15 ·
 [Forks](17-forks-and-derivatives.md) 30
 
 ---

@@ -1,6 +1,6 @@
 # Security & Governance
 
-Part of the [Hermes production playbook](../README.md) directory. 41 entries.
+Part of the [Hermes production playbook](../README.md) directory. 35 entries.
 
 <!-- generated from the curated ecosystem index -->
 

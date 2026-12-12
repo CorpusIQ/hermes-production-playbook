@@ -1,6 +1,6 @@
 # Platform-Specific
 
-Part of the [Hermes production playbook](../README.md) directory. 34 entries.
+Part of the [Hermes production playbook](../README.md) directory. 32 entries.
 
 <!-- generated from the curated ecosystem index -->
 

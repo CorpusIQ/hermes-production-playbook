@@ -1,6 +1,6 @@
 # Research & Benchmarks
 
-Part of the [Hermes production playbook](../README.md) directory. 17 entries.
+Part of the [Hermes production playbook](../README.md) directory. 14 entries.
 
 <!-- generated from the curated ecosystem index -->
 

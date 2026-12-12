@@ -1,6 +1,6 @@
 # Documentation & Learning
 
-Part of the [Hermes production playbook](../README.md) directory. 16 entries.
+Part of the [Hermes production playbook](../README.md) directory. 13 entries.
 
 <!-- generated from the curated ecosystem index -->
 

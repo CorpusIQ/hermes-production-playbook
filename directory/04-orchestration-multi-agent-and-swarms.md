@@ -1,6 +1,6 @@
 # Orchestration, Multi-Agent & Swarms
 
-Part of the [Hermes production playbook](../README.md) directory. 94 entries.
+Part of the [Hermes production playbook](../README.md) directory. 91 entries.
 
 <!-- generated from the curated ecosystem index -->
 
