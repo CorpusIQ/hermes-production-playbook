@@ -637,8 +637,8 @@ Log every LLM API call for Hermes Agent
 
 ---
 
-### ruiatelsevier/codex-project-manager
-`Python` · [github.com/ruiatelsevier/codex-project-manager](https://github.com/ruiatelsevier/codex-project-manager)
+### ruilifa/codex-project-manager
+`Python` · [github.com/ruilifa/codex-project-manager](https://github.com/ruilifa/codex-project-manager)
 
 Codex Project Manager is a Codex plugin for preserving repository context. It helps initialize project rules, locate project memories, review completed work for durable knowledge, and manage project-local skills. This repo is inspired by Hermes Agent, with the goal of helping Codex become an agent assistant that gets smarter the more it is used.
 

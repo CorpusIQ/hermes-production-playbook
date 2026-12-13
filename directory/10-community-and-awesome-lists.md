@@ -108,8 +108,8 @@ Hermes Atlas - community map of every tool, skill, and integration for Hermes Ag
 
 ---
 
-### VoltAgent/awesome-agent-skills
-[github.com/VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
+### VoltAgent/claude-code-skills
+[github.com/VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)
 
 1,000+ agent skills from official dev teams and community - the most comprehensive cross-platform agent skills directory. Curated collection of production-grade skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Hermes Agent, and other AI coding agents. Official team-verified skills alongside community contributions with quality ratings and compatibility matrices. Essential resource for discovering battle-tested skills that work across the agent ecosystem.
 
