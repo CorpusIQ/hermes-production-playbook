@@ -1773,17 +1773,6 @@ Connect a personal Zalo account to the Hermes Agent gateway via zca-js (unoffici
 
 ---
 
-### shisan12323/giky-api-visual-planner
-[github.com/shisan12323/giky-api-visual-planner](https://github.com/shisan12323/giky-api-visual-planner)
-
-Twenty portable planning skills for commercial image and video work on the Giky API, packaged as a Gemini CLI extension. Each skill turns a brief into a production plan, an itemised USD and credit quote and review criteria, resolved against the vendor's live model catalogue. Generation is deliberately out of scope here and hands off to a separately authorised client holding an API key and prepaid credits. The vendor also runs a hosted Streamable HTTP MCP endpoint at `https://gikyapi.com/mcp` whose two read-only tools, `list_models` and `get_model`, answer without a key, so Hermes can quote a job before anything is spent. The public source declares no redistribution licence; link upstream only.
-
-**Maintainer:** shisan12323
-**Topics:** `gemini-cli-extension`, `image-generation`, `mcp`, `video-generation`
-**Status:** Active · **Last push:** 2026-12-02
-
----
-
 ### TKaxv-7S/superpowers-zh
 `JavaScript` · [github.com/TKaxv-7S/superpowers-zh](https://github.com/TKaxv-7S/superpowers-zh)
 
