@@ -916,8 +916,8 @@ A four-layer, proposal-gated memory harness for Hermes Agent - the agent propose
 
 ---
 
-### rubyrayjuntos/hermes-memory
-`Python` · [github.com/rubyrayjuntos/hermes-memory](https://github.com/rubyrayjuntos/hermes-memory)
+### rubyrayjuntos/hermes-librarian
+`Python` · [github.com/rubyrayjuntos/hermes-librarian](https://github.com/rubyrayjuntos/hermes-librarian)
 
 📜The Hermes Librarian📜 Hybrid memory provider for Hermes Agent - Postgres + pgvector + Apache AGE knowledge graph with prompt context injection
 
@@ -1030,15 +1030,6 @@ Minimal modular AI agent loop + pluggable skills + long-term memory + self-impro
 3V0 Agent - a fully autonomous, self-evolving AI agent forked from Hermes Agent (Nous Research). Sovereign repo: native core (3v0/), memory store, self-analytics, and the Matt Pocock deepening loop.
 
 **Key capabilities:** 3V0 Agent - a fully autonomous, self-evolving AI agent forked from Hermes Agent (Nous Research). Sovereign repo: native 
-
----
-
-### Suo-commerce/memory-hermes
-`Python` · [github.com/Suo-commerce/memory-hermes](https://github.com/Suo-commerce/memory-hermes)
-
-A completely offline learning memory for Hermes agent taking advantage of Astral Core memory server that does more than just optimise how to fetch the data
-
-**Key capabilities:** A completely offline learning memory for Hermes agent taking advantage of Astral Core memory server that does more than 
 
 ---
 

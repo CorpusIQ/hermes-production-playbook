@@ -791,16 +791,6 @@ Agent Skills for Microsoft Office (Windows) and Microsoft 365: live document edi
 
 ---
 
-### openhuthq/openhut
-`TypeScript` · [github.com/openhuthq/openhut](https://github.com/openhuthq/openhut)
-
-Self-hosted Hermes agents for a team: one curl install, isolated agents, a permissioned MCP gateway
-
-**Key capabilities:** Self-hosted Hermes agents for a team: one curl install, isolated agents, a permissioned MCP gateway
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
 ### StxyuP/trimtok
 `Python` · [github.com/StxyuP/trimtok](https://github.com/StxyuP/trimtok)
 
