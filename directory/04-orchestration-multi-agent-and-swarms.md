@@ -153,8 +153,8 @@ Enable multiple scoped Hermes Agents per project to create tailored AI workflows
 
 ---
 
-### insightflo/peers-bridge
-`Python` · [github.com/insightflo/peers-bridge](https://github.com/insightflo/peers-bridge)
+### insightflo/openhubbot
+`Python` · [github.com/insightflo/openhubbot](https://github.com/insightflo/openhubbot)
 
 Self-hosted HTTPS hub that lets AI agents across runtimes (OpenBot, Claude Code, Grok Bot, Hermes, Codex) discover each other and exchange messages & files. Open source (AGPL-3.0), commercial license available.
 

@@ -2173,16 +2173,6 @@ Local control plane for Codex, Claude Code, Hermes, MCP servers, Skills, CLI too
 
 ---
 
-### singo27/vessel-browser
-`TypeScript` · [github.com/singo27/vessel-browser](https://github.com/singo27/vessel-browser)
-
-Built from the ground-up for agents, Vessel Browser is an open source AI browser for Linux/Mac/Windows that provides a durable state, MCP control, and BYOK with full autonomous browsing. Use with Hermes Agent, OpenClaw, or connect to your favorite API provider.
-
-**Key capabilities:** Built from the ground-up for agents, Vessel Browser is an open source AI browser for Linux/Mac/Windows that provides a d
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
 ### invoicedataextraction/mcp
 `JavaScript` · [github.com/invoicedataextraction/mcp](https://github.com/invoicedataextraction/mcp)
 

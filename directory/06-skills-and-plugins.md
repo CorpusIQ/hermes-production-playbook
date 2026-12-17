@@ -980,13 +980,6 @@ Hermes skill to transform research papers into studio-quality podcast scripts an
 
 ---
 
-### BBridgeers/hermes-skills
-[github.com/BBridgeers/hermes-skills](https://github.com/BBridgeers/hermes-skills)
-
-372 AI agent skills exported from production Hermes Agent deployment. Massive community skill collection.
-
----
-
 ### crispyb0i/hermes-operator-pack
 [github.com/crispyb0i/hermes-operator-pack](https://github.com/crispyb0i/hermes-operator-pack)
 
