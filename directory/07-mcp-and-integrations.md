@@ -399,8 +399,8 @@ The open authority layer + SDKs for AI-agent payments. Thin Python/TS clients, a
 
 ---
 
-### qualixar/jev-decision-layer
-`Python` · [github.com/qualixar/jev-decision-layer](https://github.com/qualixar/jev-decision-layer)
+### qualixar/decision-layer
+`Python` · [github.com/qualixar/decision-layer](https://github.com/qualixar/decision-layer)
 
 Open-source AI agent decision layer for Codex, Claude Code, Hermes, Antigravity and VS Code. TypeSafe Jev MCP routing, 38 recipes, local gates and receipts; optional Laya-MLX on Apple Silicon.
 

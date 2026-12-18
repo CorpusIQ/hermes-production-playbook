@@ -1574,16 +1574,6 @@ Coding Agent + OpenClaw + Hermes Support
 
 ---
 
-### elliottwaves-20/agent-guard
-`Python` · [github.com/elliottwaves-20/agent-guard](https://github.com/elliottwaves-20/agent-guard)
-
-Scan AI agent skills, plugins, MCP servers, and CLI tools (npm/PyPI/Go, cargo, release binaries, curl|bash installers) for malicious code before installation - one scan, every agent (Claude Code, Code
-
-**Maintainer:** elliottwaves-20
-**Topics:** agent-skills, ai-agents, ai-security, claude, claude-code, claude-skills, code-scanner, llm-security, malware-detection, mcp
-
----
-
 ### nideta231/hermes-mobile-remote
 `Kotlin` · [github.com/nideta231/hermes-mobile-remote](https://github.com/nideta231/hermes-mobile-remote)
 
@@ -1694,8 +1684,8 @@ Proof-backed code audit engine: AST code map, interprocedural taint analysis, an
 
 ---
 
-### atukunare/wiki-knowledge-agent
-`Python` · [github.com/atukunare/wiki-knowledge-agent](https://github.com/atukunare/wiki-knowledge-agent)
+### atukunare/Ywiky
+`Python` · [github.com/atukunare/Ywiky](https://github.com/atukunare/Ywiky)
 
 Your AI forgets. A wiki doesn't. Turn chat-pasted text/links into a verified, translated, searchable wiki knowledge base - verify links, filter ads, summarize in your language, save to a wiki, and ale
 
