@@ -1,6 +1,6 @@
 # UI & Dashboards
 
-Part of the [Hermes production playbook](../README.md) directory. 132 entries.
+Part of the [Hermes production playbook](../README.md) directory. 131 entries.
 
 <!-- generated from the curated ecosystem index -->
 
@@ -883,15 +883,6 @@ Private bilingual Android 16 workspace for Hermes Agent with live UI customizati
 Free, local, open-source 24/7 Cowork app for OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI and 20+ more CLI | Customize your assistants | Star if you like it!
 
 **Key capabilities:** Free, local, open-source 24/7 Cowork app for OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI and 20+ mo
-
----
-
-### robertlee2014/hermes-tos
-`Shell` · [github.com/robertlee2014/hermes-tos](https://github.com/robertlee2014/hermes-tos)
-
-Hermes AI Agent (NousResearch/hermes-agent) + Hermes WebUI (nesquena/hermes-webui) - 整合打包为 TOS 原生 .tpk 应用，纯原生无 Docker，支持在线自升级
-
-**Key capabilities:** Hermes AI Agent (NousResearch/hermes-agent) + Hermes WebUI (nesquena/hermes-webui) - 整合打包为 TOS 原生 .tpk 应用，纯原生无 Docker，支持
 
 ---
 

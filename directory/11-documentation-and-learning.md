@@ -1,21 +1,10 @@
 # Documentation & Learning
 
-Part of the [Hermes production playbook](../README.md) directory. 13 entries.
+Part of the [Hermes production playbook](../README.md) directory. 12 entries.
 
 <!-- generated from the curated ecosystem index -->
 
 Tutorials, guides, and educational resources for mastering Hermes Agent.
-
-### MlkBlk-IT/hermes-environment
-`Text` · [github.com/MlkBlk-IT/hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)
-
-Complete technical documentation of Hermes agent installation: 19 providers, 58 MCP servers, 596 active skills, 26 plugins, CPU-only inference on Dell Latitude 5420. Verified from live config.
-
-**Maintainer:** MlkBlk-IT
-**Topics:** ai-agents, cpu-inference, documentation, free-tier, hermes, llm, local-llm, mcp, mcp-server, open-source
-**Status:** Active · **Last push:** 2026-12-02
-
----
 
 ### tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents
 `Python` · [github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents](https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents)
