@@ -124,15 +124,6 @@ Maintained offline architecture reference for Hermes Agent, synced weekly from o
 
 ---
 
-### krika2810/qwen-obsidian-explained
-`HTML` · [github.com/krika2810/qwen-obsidian-explained](https://github.com/krika2810/qwen-obsidian-explained)
-
-A complete plain-English explainer of the qwen.courseoss.com course: local Qwen on an ASUS GX10, Hermes Agent, Obsidian second brain, Self-hosted LiveSync. Slide-deck format, same visual identity as the source.
-
-**Key capabilities:** A complete plain-English explainer of the qwen.courseoss.com course: local Qwen on an ASUS GX10, Hermes Agent, Obsidian 
-
----
-
 ### lexybarton/hermes-docs-files
 `Python` · [github.com/lexybarton/hermes-docs-files](https://github.com/lexybarton/hermes-docs-files)
 
