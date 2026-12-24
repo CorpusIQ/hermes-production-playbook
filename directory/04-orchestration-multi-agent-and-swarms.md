@@ -144,8 +144,8 @@ Multi-agent orchestration and Codex governance for OpenCode, Hermes, Grok Build,
 
 ---
 
-### Markwayneclarkgeorgesbraque941/Ankh.md
-[github.com/Markwayneclarkgeorgesbraque941/Ankh.md](https://github.com/Markwayneclarkgeorgesbraque941/Ankh.md)
+### Markwayneclarkgeorgesbraque941/skein
+[github.com/Markwayneclarkgeorgesbraque941/skein](https://github.com/Markwayneclarkgeorgesbraque941/skein)
 
 Enable multiple scoped Hermes Agents per project to create tailored AI workflows with local configs, skills, and tools for better agent control.
 

@@ -349,15 +349,6 @@ Ambient mode for Hermes Agent - a self-hosted Claude Tag alternative. Watches a 
 
 ---
 
-### carboy285/hermes-agent-showcase-site
-`HTML` · [github.com/carboy285/hermes-agent-showcase-site](https://github.com/carboy285/hermes-agent-showcase-site)
-
-A modern showcase of the Nous Research Hermes Agent agentic use cases.
-
-**Key capabilities:** A modern showcase of the Nous Research Hermes Agent agentic use cases.
-
----
-
 ### M11808008/hermes
 `HTML` · [github.com/M11808008/hermes](https://github.com/M11808008/hermes)
 

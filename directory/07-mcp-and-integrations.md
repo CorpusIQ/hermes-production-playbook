@@ -1828,13 +1828,6 @@ Hermes-first Shopify OAuth connector for agent-safe multi-store access, read-onl
 
 ---
 
-### LordVaderXIII/grok-connectors
-`Unknown` · [https://github.com/LordVaderXIII/grok-connectors](https://github.com/LordVaderXIII/grok-connectors)
-
-Collection of Grok/xAI tool connectors, MCP integrations, browser-to-api workflows, and utilities for agent systems like Hermes and OpenClaw. Self-hosted Unraid/Home Assistant compatible examples and docs.
-
----
-
 ### davidmosiah/google-health-mcp
 `TypeScript` · [github.com/davidmosiah/google-health-mcp](https://github.com/davidmosiah/google-health-mcp)
 

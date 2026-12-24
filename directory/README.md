@@ -1,6 +1,6 @@
 # The directory
 
-1,329 repositories in the Hermes ecosystem, sorted by what you would be trying to do when you go
+1,327 repositories in the Hermes ecosystem, sorted by what you would be trying to do when you go
 looking for them.
 
 Every entry has a description of what the project actually does. There are no star counts here on
@@ -26,9 +26,9 @@ no sponsorship.
 [Orchestration](04-orchestration-multi-agent-and-swarms.md) 91 ·
 [Memory](05-memory-and-knowledge.md) 113 ·
 [Skills](06-skills-and-plugins.md) 238 ·
-[MCP](07-mcp-and-integrations.md) 271 ·
+[MCP](07-mcp-and-integrations.md) 270 ·
 [UI](08-ui-and-dashboards.md) 131 ·
-[Tools](09-tools-and-utilities.md) 211 ·
+[Tools](09-tools-and-utilities.md) 210 ·
 [Awesome lists](10-community-and-awesome-lists.md) 32 ·
 [Learning](11-documentation-and-learning.md) 11 ·
 [Domain apps](13-domain-applications.md) 34 ·
