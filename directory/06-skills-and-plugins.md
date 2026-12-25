@@ -1964,15 +1964,6 @@ Hermes Agent plugin: delegate ALL code work to OpenCode. Auto-approve permission
 
 ---
 
-### AzamatSafarov/hermes-optimizer
-[github.com/AzamatSafarov/hermes-optimizer](https://github.com/AzamatSafarov/hermes-optimizer)
-
-Provider-agnostic Hermes Agent optimization skill with autodiscovery, provenance, and publication-ready docs.
-
-**Key capabilities:** Provider-agnostic Hermes Agent optimization skill with autodiscovery, provenance, and publication-ready docs.
-
----
-
 ### zcxGGmu/awesome-openclaw-hermes-agents
 `Python` · [github.com/zcxGGmu/awesome-openclaw-hermes-agents](https://github.com/zcxGGmu/awesome-openclaw-hermes-agents)
 

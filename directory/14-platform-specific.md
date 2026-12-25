@@ -243,15 +243,6 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 
 ---
 
-### xb18/cc-switch
-`Rust` · [github.com/xb18/cc-switch](https://github.com/xb18/cc-switch)
-
-A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io
-
-**Key capabilities:** A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Onl
-
----
-
 ### LoveDoLove-Forked-Projects/cc-switch
 `Rust` · [github.com/LoveDoLove-Forked-Projects/cc-switch](https://github.com/LoveDoLove-Forked-Projects/cc-switch)
 
