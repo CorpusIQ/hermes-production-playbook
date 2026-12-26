@@ -1323,8 +1323,8 @@ MCP control-plane for Hermes Agent (NousResearch): manage agents, prompts, API a
 
 ---
 
-### score-technologies/score-studio-agent-plugins
-`TypeScript` · [github.com/score-technologies/score-studio-agent-plugins](https://github.com/score-technologies/score-studio-agent-plugins)
+### webuildautonomy/score-studio-agent-plugins
+`TypeScript` · [github.com/webuildautonomy/score-studio-agent-plugins](https://github.com/webuildautonomy/score-studio-agent-plugins)
 
 Score Studio MCP server and agent plugins for ChatGPT, Claude, Gemini, Cursor, and Hermes Agent.
 
