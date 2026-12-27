@@ -1555,16 +1555,6 @@ world-model-mcp is a signed audit memory server for AI coding agents, delivered 
 
 ---
 
-### memcode-ai/memcode
-`Go` · [github.com/memcode-ai/memcode](https://github.com/memcode-ai/memcode)
-
-Coding Agent + OpenClaw + Hermes Support
-
-**Maintainer:** memcode-ai
-**Topics:** agent, ai, ai-agent, ai-memory, claude, cli, code-assistant, coding-agent, developer-tools, golang
-
----
-
 ### nideta231/hermes-mobile-remote
 `Kotlin` · [github.com/nideta231/hermes-mobile-remote](https://github.com/nideta231/hermes-mobile-remote)
 
