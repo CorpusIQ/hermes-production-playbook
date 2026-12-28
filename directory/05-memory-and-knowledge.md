@@ -916,8 +916,8 @@ A four-layer, proposal-gated memory harness for Hermes Agent - the agent propose
 
 ---
 
-### rubyrayjuntos/hermes-librarian
-`Python` · [github.com/rubyrayjuntos/hermes-librarian](https://github.com/rubyrayjuntos/hermes-librarian)
+### rubyrayjuntos/castellan-mem
+`Python` · [github.com/rubyrayjuntos/castellan-mem](https://github.com/rubyrayjuntos/castellan-mem)
 
 📜The Hermes Librarian📜 Hybrid memory provider for Hermes Agent - Postgres + pgvector + Apache AGE knowledge graph with prompt context injection
 
