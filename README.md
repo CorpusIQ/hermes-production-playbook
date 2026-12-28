@@ -2,34 +2,28 @@
 
 # Hermes Agent, in production
 
-**The operator's repository: 3,917 documents, 2,096 skill pages, 1,566 MCP servers and 1,323 ecosystem repositories, plus the playbook for running all of it unattended.**
+**A working agent in a chat window is a weekend. An agent that runs your operations is a systems problem. This repository is the manual for the second one.**
 
 [![Stars](https://img.shields.io/github/stars/CorpusIQ/hermes-production-playbook?style=flat-square&color=0aa)](https://github.com/CorpusIQ/hermes-production-playbook/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-0aa.svg?style=flat-square)](LICENSE)
-[![Docs](https://img.shields.io/badge/documents-3%2C917-1f6feb.svg?style=flat-square)](#whats-inside)
-[![Skills](https://img.shields.io/badge/skill_pages-2%2C096-8b5cf6.svg?style=flat-square)](skills/catalog/index.md)
-[![MCP](https://img.shields.io/badge/mcp_servers-1%2C566-d97706.svg?style=flat-square)](mcp/servers/index.md)
-[![Repos](https://img.shields.io/badge/ecosystem_repos-1%2C323-059669.svg?style=flat-square)](directory/README.md)
 
-[**The playbook**](playbook/README.md) · [**The kit**](kit/README.md) · [**The directory**](directory/README.md) · [**Skills**](skills/catalog/index.md) · [**MCP servers**](mcp/servers/index.md) · [**Setup**](setup/index.md) · [**Troubleshooting**](troubleshooting/index.md)
+[**The playbook**](playbook/README.md) · [**The kit**](kit/README.md) · [**Failure modes**](playbook/08-failure-modes.md) · [**Directory**](directory/README.md) · [**Skills**](skills/catalog/index.md) · [**MCP servers**](mcp/servers/index.md) · [**Setup**](setup/index.md)
 
 </div>
 
 ---
 
-Most Hermes resources end at the install. This one starts there.
+## Start here
 
-A working agent in a chat window is a weekend. An agent that runs your operations is a systems problem,
-and it has its own literature: what happens to memory at the cap, what a schedule does when it overlaps
-itself, which gates a message must pass before it leaves, how a model choice becomes an invoice, and how
-you find out at 3 am that something stopped three weeks ago.
+Three things, in the order they pay off:
 
-This repository is that literature, plus the map of everything everyone else has built.
+1. **[Playbook 8: failure modes](playbook/08-failure-modes.md).** Find your symptom, then the fix that worked.
+2. **[The kit](kit/README.md).** Six skills and three tested scripts you copy into your own agent: cron doctrine, approval gate, verification discipline, secrets hygiene, cost ceilings, worker briefs.
+3. **[The readiness checklist](#production-readiness-checklist).** Twelve items every production setup has before you trust it with a schedule.
 
-It is deliberately large. There are 3,917 documents here and none of them is padding: 2,096 skill pages,
-1,566 MCP server pages, 1,323 ecosystem repositories in 16 categories, 8 production documents, a copy-in
-kit, and the setup, architecture, governance, security and troubleshooting material that the rest of the
-ecosystem assumes you already read.
+What breaks in production has its own literature: what happens to memory at the cap, what a schedule does when it overlaps itself, which gates a message must pass before it leaves, how a model choice becomes an invoice, and how you find out at 3 am that something stopped three weeks ago.
+
+Most Hermes resources end at the install. This one starts there. Behind the playbook sit 8 production documents, 12 setup guides and 11 architecture docs, plus the map of everything the ecosystem built: 2,096 skill pages, 1,566 MCP server pages and 1,323 repositories. All of it is browsable in [What's inside](#whats-inside).
 
 ## At a glance
 
@@ -50,6 +44,7 @@ ecosystem assumes you already read.
 <details>
 <summary><b>Contents</b> (click to expand)</summary>
 
+- [Start here](#start-here)
 - [Pick your path](#pick-your-path)
 - [Production readiness checklist](#production-readiness-checklist)
 - [What's inside](#whats-inside)
