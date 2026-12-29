@@ -26,10 +26,10 @@ Run Claude Code, Codex, Kimi, OpenCode, Hermes and 20 other coding agents side b
 
 ---
 
-### ichikuruma22-star/agent-hub
-`JavaScript` · [github.com/ichikuruma22-star/agent-hub](https://github.com/ichikuruma22-star/agent-hub)
+### utazora/utazora
+`JavaScript` · [github.com/utazora/utazora](https://github.com/utazora/utazora)
 
-One private room for all your AI tools - self-starting Desktop app, Auto-Wake @mentions, 1-click setup for 35 apps incl. Hermes, Git diff/PR, 29 MCP tools, Rust Tauri v2.
+One chat room for all your AIs. Put Claude, Codex, Gemini and Cursor in the same chat, say who you want by name, and they answer you and each other. Runs on your computer. Local-first, self-hosted, with MCP apps and server support.
 
 **Key capabilities:** a2a, agentic-coding, ai-agents, antigravity, claude-code, codex, cursor, developer-tools
 **Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)

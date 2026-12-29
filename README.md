@@ -23,7 +23,7 @@ Three things, in the order they pay off:
 
 What breaks in production has its own literature: what happens to memory at the cap, what a schedule does when it overlaps itself, which gates a message must pass before it leaves, how a model choice becomes an invoice, and how you find out at 3 am that something stopped three weeks ago.
 
-Most Hermes resources end at the install. This one starts there. Behind the playbook sit 8 production documents, 12 setup guides and 11 architecture docs, plus the map of everything the ecosystem built: 2,096 skill pages, 1,566 MCP server pages and 1,323 repositories. All of it is browsable in [What's inside](#whats-inside).
+Most Hermes resources end at the install. This one starts there. Behind the playbook sit 8 production documents, 12 setup guides and 11 architecture docs, plus the map of everything the ecosystem built: 2,096 skill pages, 1,566 MCP server pages and 1,322 repositories. All of it is browsable in [What's inside](#whats-inside).
 
 ## At a glance
 
@@ -31,7 +31,7 @@ Most Hermes resources end at the install. This one starts there. Behind the play
 |---|---|---|
 | **Playbook** | 8 documents | The parts that break, and what to do about each |
 | **Kit** | 9 files | 6 skills, 3 tested scripts, 3 templates you can copy in |
-| **Directory** | 1,323 repos | The ecosystem, in 16 categories, with what each one does |
+| **Directory** | 1,322 repos | The ecosystem, in 16 categories, with what each one does |
 | **Skills** | 2,096 pages | Every skill pack in the ecosystem, with install steps and gotchas |
 | **MCP** | 1,566 pages | Every server, what it exposes, how to reach it |
 | **Setup** | 12 guides | Install, VPS, cloud, backup and restore, cron patterns |
@@ -114,7 +114,7 @@ Every section below is browsable. Each folder has an `index.md` that lists its c
 |---|---|---|
 | [**playbook/**](playbook/README.md) | 11 | The eight production documents, plus the operational playbooks and level-up blueprints collected from the ecosystem |
 | [**kit/**](kit/README.md) | 9 | Six portable skills, three reference scripts, three templates, `.env.example` |
-| [**directory/**](directory/README.md) | 17 | 1,323 ecosystem repositories in 16 categories, each with a description of what it does |
+| [**directory/**](directory/README.md) | 17 | 1,322 ecosystem repositories in 16 categories, each with a description of what it does |
 | [**skills/**](skills/catalog/index.md) | 2,096 | 1,861 skill catalog pages plus 235 marketplace entries: what it does, how to install it, what breaks |
 | [**mcp/**](mcp/servers/index.md) | 1,566 | Server pages, spec notes, connector notes and the directory listing |
 | [**setup/**](setup/index.md) | 12 | Local install, VPS, cloud, backup and restore, and the cron patterns that survive a reboot |
@@ -186,7 +186,7 @@ Templates: [SOUL](kit/templates/SOUL.template.md), [AGENTS](kit/templates/AGENTS
 
 ## The directory
 
-1,323 repositories in 16 categories. No ranking, no sponsorship, no star counts: they drift within weeks
+1,322 repositories in 16 categories. No ranking, no sponsorship, no star counts: they drift within weeks
 and a stale number is worse than none.
 
 | Category | Entries |
@@ -195,7 +195,7 @@ and a stale number is worse than none.
 | [Deployment and infrastructure](directory/02-deployment-and-infrastructure.md) | 54 |
 | [Security and governance](directory/03-security-and-governance.md) | 35 |
 | [Orchestration, multi-agent and swarms](directory/04-orchestration-multi-agent-and-swarms.md) | 91 |
-| [Memory and knowledge](directory/05-memory-and-knowledge.md) | 113 |
+| [Memory and knowledge](directory/05-memory-and-knowledge.md) | 112 |
 | [Skills and plugins](directory/06-skills-and-plugins.md) | 236 |
 | [MCP and integrations](directory/07-mcp-and-integrations.md) | 270 |
 | [UI and dashboards](directory/08-ui-and-dashboards.md) | 131 |

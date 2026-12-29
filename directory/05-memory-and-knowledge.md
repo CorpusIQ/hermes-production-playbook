@@ -750,17 +750,6 @@ Persistent code memory for AI coding agents, kept in your project on your machin
 
 ---
 
-### cx2002302-lang/zettelkasten-second-memory
-`TypeScript` · [github.com/cx2002302-lang/zettelkasten-second-memory](https://github.com/cx2002302-lang/zettelkasten-second-memory)
-
-An OpenClaw (2026.4/2026.6+) and Hermes Agent plugin that turns AI conversations into a permanent Zettelkasten knowledge base - atomic notes, bi-directional links, knowledge distillation, and MCP tool exposure. Converts agent dialogue into structured, interlinked knowledge artifacts with SQLite persistence.
-
-**Maintainer:** cx2002302-lang
-**Topics:** `knowledge-management`, `zettelkasten`, `mcp-server`, `note-taking`, `second-memory`, `knowledge-graph`
-**Key capabilities:** AI conversation → Zettelkasten, bi-directional linking, MCP tool exposure, SQLite persistence, atomic notes, knowledge distillation
-
----
-
 ### louis030195/hyperconsciousness
 `Rust` · [github.com/louis030195/hyperconsciousness](https://github.com/louis030195/hyperconsciousness)
 
