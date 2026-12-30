@@ -1,6 +1,6 @@
 # UI & Dashboards
 
-Part of the [Hermes production playbook](../README.md) directory. 131 entries.
+Part of the [Hermes production playbook](../README.md) directory. 130 entries.
 
 <!-- generated from the curated ecosystem index -->
 
@@ -334,15 +334,6 @@ The Hermes Agent Accelerated Business Hackathon presented by @NVIDIA × @stripe 
 A voice AI companion for Windows and Linux. Create characters with ComfyUI, give them voices, emotions and memories. Local models, cloud APIs or your Hermes agent; speech powered by VoiceStudio.
 
 **Key capabilities:** ai-companion, comfyui, desktop-companion, hermes-agent, image-generation, linux, llm, llm-agent
-
----
-
-### jtenniswood/athena
-`JavaScript` · [github.com/jtenniswood/athena](https://github.com/jtenniswood/athena)
-
-Athena is a web app and installable PWA for using Hermes Agent in a browser. It uses the Hermes Desktop as the engine, creating a web interface optimised for desktop and mobile.
-
-**Key capabilities:** hermes-agent, mobile, tablet, web
 
 ---
 

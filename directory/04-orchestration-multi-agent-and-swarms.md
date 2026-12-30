@@ -389,8 +389,8 @@ Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous
 
 ---
 
-### mnfst/llm-gateway
-`Python` · [github.com/mnfst/llm-gateway](https://github.com/mnfst/llm-gateway)
+### mnfst/manifest
+`Python` · [github.com/mnfst/manifest](https://github.com/mnfst/manifest)
 
 Connect your agents and harnesses with any provider. Multi-provider agent orchestration layer.
 
