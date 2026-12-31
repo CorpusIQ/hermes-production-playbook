@@ -1132,16 +1132,6 @@ AI Agent (Hermes) 驱动的 KiCad PCB 设计自动化技能集：三条管线（
 
 ---
 
-### itswl/agent-session-query
-`Go` · [github.com/itswl/agent-session-query](https://github.com/itswl/agent-session-query)
-
-Read-only query tool for the session records left behind by agent CLIs on your machine: a web UI, an HTTP API, and an MCP server for agents to call. Supports Hermes / OpenClaw / Pi / Claude Code / Codex / Gemini CLI. Single static binary, no cgo.
-
-**Key capabilities:** agent-runtime, ai-agent, claude-code, codex, docker, gemini-cli, go, hermes
-**Related:** [MCP Ecosystem →](https://www.corpusiq.io/docs/hermes/mcp-ecosystem)
-
----
-
 ### RohiRIK/jobsearch-plugin
 `TypeScript` · [github.com/RohiRIK/jobsearch-plugin](https://github.com/RohiRIK/jobsearch-plugin)
 

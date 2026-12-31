@@ -409,15 +409,6 @@ Production Docker Compose stack for NousResearch/hermes-agent with Nginx reverse
 
 ---
 
-### yyyyymmmmm/oneday-app
-`Swift` · [github.com/yyyyymmmmm/oneday-app](https://github.com/yyyyymmmmm/oneday-app)
-
-OneDay - a native iOS client for your self-hosted Hermes AI agent: streaming chat, tool calls, in-chat approvals, files, work ledger and model management on your own server. SwiftUI · iOS 26 · MIT · open for community maintenance
-
-**Key capabilities:** ai-agent, ai-assistant, chatbot, hermes, ios, ios26, llm, self-hosted
-
----
-
 ### Anquietas86/hermes-meshcore
 `Python` · [github.com/Anquietas86/hermes-meshcore](https://github.com/Anquietas86/hermes-meshcore)
 
@@ -670,17 +661,6 @@ Native macOS and iOS App for the Hermes AI agent - multi-window, multi-profile, 
 
 **Maintainer:** awizemann 
 **Key capabilities:** Native macOS/iOS, multi-window, multi-profile, Apple design language
-
----
-
-### bytedance/UI-TARS-desktop
-`TypeScript` · [github.com/bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)
-
-Open-Source Multimodal AI Agent Stack - ByteDance's desktop-native agent framework with vision-language understanding, GUI automation, and multi-step task execution. Combines computer vision, natural language processing, and action execution into a unified desktop agent that can see, understand, and interact with any GUI application. Production-grade infrastructure for building autonomous desktop agents that navigate interfaces, fill forms, extract data, and execute complex workflows across applications.
-
-**Maintainer:** ByteDance
-**Key capabilities:** Multimodal agent, vision-language, GUI automation, desktop agent, cross-application, production-grade
-**Related:** [UI & Dashboards →](#ui-dashboards)
 
 ---
 
