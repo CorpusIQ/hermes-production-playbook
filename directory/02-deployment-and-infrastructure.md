@@ -461,8 +461,8 @@ Production-grade autonomous AI agent infrastructure; 46+ cron-driven workflows, 
 
 ---
 
-### ivansslo/hermes-agent-api
-`Python` · [github.com/ivansslo/hermes-agent-api](https://github.com/ivansslo/hermes-agent-api)
+### NaN-000/hermes-agent-api
+`Python` · [github.com/NaN-000/hermes-agent-api](https://github.com/NaN-000/hermes-agent-api)
 
 Hermes Agent API - Wrapper API for NousResearch Hermes models, deployable on Render.com
 

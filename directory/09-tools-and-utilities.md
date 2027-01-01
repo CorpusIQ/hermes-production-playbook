@@ -896,16 +896,6 @@ Autonomous agent loop system with episodic memory, FAISS vector store, and topic
 
 ---
 
-### mz-club/agent-sessions-classify
-`Python` · [github.com/mz-club/agent-sessions-classify](https://github.com/mz-club/agent-sessions-classify)
-
-Classify, rename, and tidy Hermes Agent session titles into coherent topic groups - automated session organization that turns messy chat histories into a well-structured, searchable knowledge base. Perfect for agents handling dozens of concurrent conversations across multiple topics.
-
-**Status:** Beta 
-**Key capabilities:** Session classification, topic grouping, auto-renaming, session organization, knowledge structuring
-
----
-
 ### lecharles/hermes-framework-lab
 `Python` · [github.com/lecharles/hermes-framework-lab](https://github.com/lecharles/hermes-framework-lab)
 
