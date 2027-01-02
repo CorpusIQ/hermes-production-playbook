@@ -1348,12 +1348,12 @@ Unofficial Android client for self-hosted Hermes Agent - streaming chat, approva
 
 ---
 
-### RiggdAI/uniqent
-`TypeScript` · [github.com/RiggdAI/uniqent](https://github.com/RiggdAI/uniqent)
+### maxlibin/uniqent
+`TypeScript` · [github.com/maxlibin/uniqent](https://github.com/maxlibin/uniqent)
 
 Any brain, any agent. Package an AI agent's brain - persona, MCP stack, skills, memory, config - into one open, signed bundle and install it into any framework (OpenClaw, Hermes, Claude Code) in one c
 
-**Maintainer:** RiggdAI
+**Maintainer:** maxlibin
 **Topics:** agent-framework, agent-memory, ai-agents, ai-skills, claude, claude-code, cli, developer-tools, llm, mcp
 
 ---
